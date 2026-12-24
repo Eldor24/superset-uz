@@ -1,0 +1,4740 @@
+# Uzbek (Latin) translation for Apache Superset.
+# Licensed under the Apache License, Version 2.0. See the LICENSE file.
+#
+# The English source strings come from Apache Superset,
+# Copyright The Apache Software Foundation, Apache License 2.0.
+#
+# First draft written with Claude (claude-opus-5-6). Every string needs a check
+# by a native speaker; see the "Status" section of README.md.
+msgid ""
+msgstr ""
+"Project-Id-Version: superset-uz 0.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Eldor24/superset-uz/issues\n"
+"POT-Creation-Date: 2026-12-23 03:09+0000\n"
+"PO-Revision-Date: 2026-12-24 11:41+0500\n"
+"Last-Translator: Eldor Khurramov\n"
+"Language-Team: Uzbek\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid " (excluded)"
+msgstr " (chiqarib tashlangan)"
+
+#, python-format
+msgid "%(chart)s (%(range)s)"
+msgstr "%(chart)s (%(range)s)"
+
+#, python-format
+msgid "%s column(s)"
+msgstr "%s ta ustun"
+
+#, python-format
+msgid "%s Error"
+msgstr "%s xatosi"
+
+#, python-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] "%s ta element"
+msgstr[1] "%s ta element"
+
+#, python-format
+msgid "%s item(s)"
+msgstr "%s ta element"
+
+#, python-format
+msgid "%s option"
+msgid_plural "%s options"
+msgstr[0] "%s ta variant"
+msgstr[1] "%s ta variant"
+
+#, python-format
+msgid "%s PASSWORD"
+msgstr "%s PAROLI"
+
+#, python-format
+msgid "%s record"
+msgid_plural "%s records..."
+msgstr[0] "%s ta yozuv"
+msgstr[1] "%s ta yozuv"
+
+#, python-format
+msgid "%s record..."
+msgid_plural "%s records..."
+msgstr[0] "%s ta yozuv..."
+msgstr[1] "%s ta yozuv..."
+
+#, python-format
+msgid "%s row"
+msgid_plural "%s rows"
+msgstr[0] "%s ta qator"
+msgstr[1] "%s ta qator"
+
+#, python-format
+msgid "%s Selected"
+msgstr "%s ta tanlandi"
+
+#, python-format
+msgid "%s Selected (%s Physical, %s Virtual)"
+msgstr "%s ta tanlandi (%s fizik, %s virtual)"
+
+#, python-format
+msgid "%s Selected (Physical)"
+msgstr "%s ta tanlandi (fizik)"
+
+#, python-format
+msgid "%s Selected (Virtual)"
+msgstr "%s ta tanlandi (virtual)"
+
+#, python-format
+msgid "%s SSH TUNNEL PASSWORD"
+msgstr "%s SSH TUNNEL PAROLI"
+
+#, python-format
+msgid "%s SSH TUNNEL PRIVATE KEY"
+msgstr "%s SSH TUNNEL MAXFIY KALITI"
+
+#, python-format
+msgid "%s SSH TUNNEL PRIVATE KEY PASSWORD"
+msgstr "%s SSH TUNNEL MAXFIY KALITI PAROLI"
+
+#, python-format
+msgid "%s updated"
+msgstr "%s yangilandi"
+
+msgid "(Removed)"
+msgstr "(Olib tashlangan)"
+
+#, python-format
+msgid "+ %s more"
+msgstr "+ yana %s ta"
+
+#, python-format
+msgid "... and %s others"
+msgstr "... va yana %s ta"
+
+msgid "0 Selected"
+msgstr "Hech narsa tanlanmagan"
+
+msgid "1 day"
+msgstr "1 kun"
+
+msgid "1 day ago"
+msgstr "1 kun oldin"
+
+msgid "1 hour"
+msgstr "1 soat"
+
+msgid "1 minute"
+msgstr "1 daqiqa"
+
+msgid "1 month ago"
+msgstr "1 oy oldin"
+
+msgid "1 week"
+msgstr "1 hafta"
+
+msgid "1 week ago"
+msgstr "1 hafta oldin"
+
+msgid "1 year"
+msgstr "1 yil"
+
+msgid "1 year ago"
+msgstr "1 yil oldin"
+
+msgid "10 minute"
+msgstr "10 daqiqa"
+
+msgid "10 seconds"
+msgstr "10 soniya"
+
+msgid "104 weeks"
+msgstr "104 hafta"
+
+msgid "104 weeks ago"
+msgstr "104 hafta oldin"
+
+msgid "12 hours"
+msgstr "12 soat"
+
+msgid "15 minute"
+msgstr "15 daqiqa"
+
+msgid "156 weeks"
+msgstr "156 hafta"
+
+msgid "156 weeks ago"
+msgstr "156 hafta oldin"
+
+msgid "2 years"
+msgstr "2 yil"
+
+msgid "2 years ago"
+msgstr "2 yil oldin"
+
+msgid "24 hours"
+msgstr "24 soat"
+
+msgid "28 days"
+msgstr "28 kun"
+
+msgid "28 days ago"
+msgstr "28 kun oldin"
+
+msgid "3 years"
+msgstr "3 yil"
+
+msgid "3 years ago"
+msgstr "3 yil oldin"
+
+msgid "30 days"
+msgstr "30 kun"
+
+msgid "30 days ago"
+msgstr "30 kun oldin"
+
+msgid "30 minute"
+msgstr "30 daqiqa"
+
+msgid "30 minutes"
+msgstr "30 daqiqa"
+
+msgid "30 second"
+msgstr "30 soniya"
+
+msgid "30 seconds"
+msgstr "30 soniya"
+
+msgid "5 minute"
+msgstr "5 daqiqa"
+
+msgid "5 minutes"
+msgstr "5 daqiqa"
+
+msgid "5 second"
+msgstr "5 soniya"
+
+msgid "5 seconds"
+msgstr "5 soniya"
+
+msgid "52 weeks"
+msgstr "52 hafta"
+
+msgid "52 weeks ago"
+msgstr "52 hafta oldin"
+
+msgid "6 hour"
+msgstr "6 soat"
+
+msgid "6 hours"
+msgstr "6 soat"
+
+msgid "60 days"
+msgstr "60 kun"
+
+msgid "7 days"
+msgstr "7 kun"
+
+msgid "90 days"
+msgstr "90 kun"
+
+msgid "<new column>"
+msgstr "<yangi ustun>"
+
+msgid "<new metric>"
+msgstr "<yangi koʻrsatkich>"
+
+msgid "<no type>"
+msgstr "<turi yoʻq>"
+
+msgid "[ untitled dashboard ]"
+msgstr "[ nomsiz dashbord ]"
+
+msgid "[dashboard name]"
+msgstr "[dashbord nomi]"
+
+msgid "[Untitled]"
+msgstr "[Nomsiz]"
+
+msgid "About"
+msgstr "Dastur haqida"
+
+msgid "Access"
+msgstr "Kirish huquqi"
+
+msgid "Access & ownership"
+msgstr "Kirish huquqi va egalik"
+
+msgid "Account"
+msgstr "Hisob"
+
+msgid "Action"
+msgstr "Amal"
+
+msgid "Action Log"
+msgstr "Amallar jurnali"
+
+msgid "Actions"
+msgstr "Amallar"
+
+msgid "Active"
+msgstr "Faol"
+
+msgid "Actual time range"
+msgstr "Haqiqiy vaqt oraligʻi"
+
+msgid "Actual values"
+msgstr "Haqiqiy qiymatlar"
+
+msgid "Adaptive formatting"
+msgstr "Moslashuvchan formatlash"
+
+msgid "Add"
+msgstr "Qoʻshish"
+
+msgid "Add a new tab"
+msgstr "Yangi varaq qoʻshish"
+
+msgid "Add a new tab to create SQL Query"
+msgstr "SQL soʻrov yaratish uchun yangi varaq qoʻshing"
+
+msgid "Add annotation"
+msgstr "Izoh qoʻshish"
+
+msgid "Add annotation layer"
+msgstr "Izoh qatlami qoʻshish"
+
+msgid "Add colors to cell bars for +/-"
+msgstr "Katak ustunchalarini +/- boʻyicha ranglash"
+
+msgid "Add colors to cell bars for +/- for all columns"
+msgstr "Barcha ustunlarda katak ustunchalarini +/- boʻyicha ranglash"
+
+msgid "Add cross-filter"
+msgstr "Kross-filtr qoʻshish"
+
+msgid "Add custom scoping"
+msgstr "Maxsus qamrov qoʻshish"
+
+msgid "Add description of your tag"
+msgstr "Teg tavsifini kiriting"
+
+msgid "Add display control"
+msgstr "Koʻrinish boshqaruvi qoʻshish"
+
+msgid "Add divider"
+msgstr "Ajratgich qoʻshish"
+
+msgid "Add filter"
+msgstr "Filtr qoʻshish"
+
+msgid "Add folder"
+msgstr "Papka qoʻshish"
+
+msgid "Add item"
+msgstr "Element qoʻshish"
+
+msgid "Add or edit display controls"
+msgstr "Koʻrinish boshqaruvlarini qoʻshish yoki tahrirlash"
+
+msgid "Add or edit filters and controls"
+msgstr "Filtr va boshqaruvlarni qoʻshish yoki tahrirlash"
+
+msgid "Add required control values to preview chart"
+msgstr "Diagrammani oldindan koʻrish uchun majburiy qiymatlarni kiriting"
+
+msgid "Add Tag"
+msgstr "Teg qoʻshish"
+
+msgid "Add the name of the dashboard"
+msgstr "Dashbord nomini kiriting"
+
+msgid "Add to favorites"
+msgstr "Sevimlilarga qoʻshish"
+
+msgid "Added"
+msgstr "Qoʻshilgan"
+
+#, python-format
+msgid "Added to 1 dashboard"
+msgid_plural "Added to %s dashboards"
+msgstr[0] "1 ta dashbordga qoʻshilgan"
+msgstr[1] "%s ta dashbordga qoʻshilgan"
+
+msgid "Additive"
+msgstr "Additiv"
+
+msgid "Adjust time ranges?"
+msgstr "Vaqt oraliqlari moslashtirilsinmi?"
+
+msgid "Advanced"
+msgstr "Kengaytirilgan"
+
+msgid "Advanced analytics"
+msgstr "Kengaytirilgan tahlil"
+
+msgid "Advanced data type"
+msgstr "Kengaytirilgan maʼlumot turi"
+
+msgid "Advanced settings"
+msgstr "Kengaytirilgan sozlamalar"
+
+msgid "Advanced-Analytics"
+msgstr "Kengaytirilgan tahlil"
+
+msgid "Affected Charts"
+msgstr "Taʼsir koʻradigan diagrammalar"
+
+msgid "Affected Dashboards"
+msgstr "Taʼsir koʻradigan dashbordlar"
+
+msgid "After"
+msgstr "Keyin"
+
+msgid "Alert"
+msgstr "Ogohlantirish"
+
+msgid "Alerts"
+msgstr "Ogohlantirishlar"
+
+msgid "alerts"
+msgstr "ogohlantirishlar"
+
+msgid "Alerts & reports"
+msgstr "Ogohlantirishlar va hisobotlar"
+
+msgid "Align +/- for all columns"
+msgstr "Barcha ustunlarda +/- ni tekislash"
+
+msgid "All"
+msgstr "Barchasi"
+
+msgid "all"
+msgstr "barchasi"
+
+msgid "All charts"
+msgstr "Barcha diagrammalar"
+
+msgid "All charts/global scoping"
+msgstr "Barcha diagrammalar / umumiy qamrov"
+
+msgid "All filters"
+msgstr "Barcha filtrlar"
+
+msgid "All panels"
+msgstr "Barcha panellar"
+
+msgid "All records"
+msgstr "Barcha yozuvlar"
+
+msgid "All selected tables already have datasets."
+msgstr "Tanlangan barcha jadvallarda maʼlumotlar toʻplami allaqachon bor."
+
+msgid "Allow columns to be rearranged"
+msgstr "Ustunlar tartibini oʻzgartirishga ruxsat berish"
+
+msgid "Alphabetical"
+msgstr "Alifbo boʻyicha"
+
+msgid "also copy (duplicate) charts"
+msgstr "diagrammalardan ham nusxa olish"
+
+msgid "Altered"
+msgstr "Oʻzgartirilgan"
+
+msgid "An error has occurred"
+msgstr "Xato yuz berdi"
+
+msgid "An Error Occurred"
+msgstr "Xato yuz berdi"
+
+msgid "An error occurred"
+msgstr "Xato yuz berdi"
+
+#, python-format
+msgid "An error occurred while fetching %s values: %s"
+msgstr "%s qiymatlarini olishda xato yuz berdi: %s"
+
+#, python-format
+msgid "An error occurred while fetching %ss: %s"
+msgstr "%s obyektlarini olishda xato yuz berdi: %s"
+
+#, python-format
+msgid "An error occurred while fetching created by values: %s"
+msgstr "“Yaratgan” qiymatlarini olishda xato yuz berdi: %s"
+
+#, python-format
+msgid "An error occurred while fetching dashboard editor values: %s"
+msgstr "Dashbord muharrirlari roʻyxatini olishda xato yuz berdi: %s"
+
+#, python-format
+msgid "An error occurred while fetching dashboard viewer values: %s"
+msgstr "Dashbord koʻruvchilari roʻyxatini olishda xato yuz berdi: %s"
+
+#, python-format
+msgid "An error occurred while fetching dashboards: %s"
+msgstr "Dashbordlarni olishda xato yuz berdi: %s"
+
+#, python-format
+msgid "An error occurred while fetching dataset datasource values: %s"
+msgstr "Maʼlumotlar toʻplami manbalarini olishda xato yuz berdi: %s"
+
+#, python-format
+msgid "An error occurred while fetching datasets: %s"
+msgstr "Maʼlumotlar toʻplamlarini olishda xato yuz berdi: %s"
+
+#, python-format
+msgid "An error occurred while fetching schema values: %s"
+msgstr "Sxema qiymatlarini olishda xato yuz berdi: %s"
+
+#, python-format
+msgid "An error occurred while importing %s: %s"
+msgstr "%s ni import qilishda xato yuz berdi: %s"
+
+msgid "An error occurred while loading the SQL"
+msgstr "SQL ni yuklashda xato yuz berdi"
+
+#, python-format
+msgid "An error occurred while rendering the visualization: %s"
+msgstr "Vizuallashtirishni chizishda xato yuz berdi: %s"
+
+msgid "An export for this dashboard is already in progress."
+msgstr "Bu dashbord eksporti allaqachon bajarilmoqda."
+
+msgid "Anchor to"
+msgstr "Tayanch nuqta"
+
+msgid "Annotation"
+msgstr "Izoh"
+
+msgid "annotation"
+msgstr "izoh"
+
+msgid "Annotation layer"
+msgstr "Izoh qatlami"
+
+msgid "Annotation Layers"
+msgstr "Izoh qatlamlari"
+
+msgid "Annotation layers"
+msgstr "Izoh qatlamlari"
+
+msgid "Annotation layers are still loading."
+msgstr "Izoh qatlamlari hali yuklanmoqda."
+
+msgid "Annotations and Layers"
+msgstr "Izohlar va qatlamlar"
+
+msgid "Any"
+msgstr "Istalgan"
+
+msgid "Any additional detail to show in the certification tooltip."
+msgstr "Tasdiq maslahatida koʻrsatiladigan qoʻshimcha maʼlumot."
+
+msgid ""
+"Any color palette selected here will override the colors applied to this "
+"dashboard's individual charts"
+msgstr ""
+"Bu yerda tanlangan ranglar palitrasi dashborddagi alohida diagrammalarga "
+"berilgan ranglar oʻrniga qoʻllanadi"
+
+#, python-format
+msgid "Applied cross-filters (%d)"
+msgstr "Qoʻllangan kross-filtrlar (%d)"
+
+#, python-format
+msgid "Applied filters (%d)"
+msgstr "Qoʻllangan filtrlar (%d)"
+
+#, python-format
+msgid "Applied filters (%s)"
+msgstr "Qoʻllangan filtrlar (%s)"
+
+#, python-format
+msgid "Applied filters: %s"
+msgstr "Qoʻllangan filtrlar: %s"
+
+msgid "APPLY"
+msgstr "QOʻLLASH"
+
+msgid "Apply"
+msgstr "Qoʻllash"
+
+msgid "Apply Filter"
+msgstr "Filtrni qoʻllash"
+
+msgid "Apply filters"
+msgstr "Filtrlarni qoʻllash"
+
+msgid "APR"
+msgstr "APR"
+
+msgid "April"
+msgstr "Aprel"
+
+msgid "Archive selected dashboards?"
+msgstr "Tanlangan dashbordlar arxivlansinmi?"
+
+msgid "Archived"
+msgstr "Arxivlangan"
+
+#, python-format
+msgid "Archived %s item(s)"
+msgstr "%s ta element arxivlandi"
+
+msgid "Are you sure you want to cancel?"
+msgstr "Rostdan ham bekor qilmoqchimisiz?"
+
+msgid "Are you sure you want to delete"
+msgstr "Quyidagini rostdan ham oʻchirmoqchimisiz:"
+
+#, python-format
+msgid "Are you sure you want to delete the selected %s?"
+msgstr "Tanlangan %s rostdan ham oʻchirilsinmi?"
+
+msgid "Are you sure you want to delete the selected dashboards?"
+msgstr "Tanlangan dashbordlar rostdan ham oʻchirilsinmi?"
+
+msgid "Are you sure you want to proceed?"
+msgstr "Rostdan ham davom etmoqchimisiz?"
+
+msgid "Area Chart"
+msgstr "Sohali diagramma"
+
+msgid "Area chart"
+msgstr "Sohali diagramma"
+
+msgid "Ascending"
+msgstr "Oʻsish boʻyicha"
+
+msgid "Asynchronous query execution"
+msgstr "Asinxron soʻrov bajarish"
+
+msgid "AUG"
+msgstr "AVG"
+
+msgid "August"
+msgstr "Avgust"
+
+msgid "Average"
+msgstr "Oʻrtacha"
+
+msgid "Awaiting filter selection"
+msgstr "Filtr tanlanishi kutilmoqda"
+
+msgid "Back"
+msgstr "Orqaga"
+
+msgid "Back to all"
+msgstr "Barchasiga qaytish"
+
+msgid "Back to sign in"
+msgstr "Kirish sahifasiga qaytish"
+
+msgid "background"
+msgstr "fon"
+
+msgid "Bar Chart"
+msgstr "Ustunli diagramma"
+
+msgid "Basic"
+msgstr "Asosiy"
+
+msgid "Basic conditional formatting"
+msgstr "Asosiy shartli formatlash"
+
+msgid "Be careful."
+msgstr "Ehtiyot boʻling."
+
+msgid "Before"
+msgstr "Oldin"
+
+msgid "Big Number"
+msgstr "Katta raqam"
+
+msgid "Blanks"
+msgstr "Boʻsh qiymatlar"
+
+msgid "Both"
+msgstr "Ikkalasi"
+
+msgid "Bubble Chart"
+msgstr "Pufakchali diagramma"
+
+msgid "Bulk select"
+msgstr "Ommaviy tanlash"
+
+msgid "Business"
+msgstr "Biznes"
+
+msgid "Cache timeout"
+msgstr "Kesh muddati"
+
+msgid "Cached"
+msgstr "Keshlangan"
+
+#, python-format
+msgid "Cached %s"
+msgstr "Keshlangan: %s"
+
+#, python-format
+msgid "Cached %s, expires %s"
+msgstr "Keshlangan: %s, muddati tugaydi: %s"
+
+#, python-format
+msgid "Cached %s, no expiry set"
+msgstr "Keshlangan: %s, muddat belgilanmagan"
+
+msgid "Calculated columns"
+msgstr "Hisoblangan ustunlar"
+
+msgid "Calculation type"
+msgstr "Hisoblash turi"
+
+msgid "Can select multiple values"
+msgstr "Bir nechta qiymat tanlash mumkin"
+
+msgid "CANCEL"
+msgstr "BEKOR QILISH"
+
+msgid "Cancel"
+msgstr "Bekor qilish"
+
+msgid "cannot be empty"
+msgstr "boʻsh boʻlishi mumkin emas"
+
+msgid "Cannot load filter"
+msgstr "Filtrni yuklab boʻlmadi"
+
+msgid "Cannot nest folders in default folders"
+msgstr "Standart papkalar ichiga papka joylab boʻlmaydi"
+
+msgid "Canvas title"
+msgstr "Kanvas nomi"
+
+msgid "Catalog"
+msgstr "Katalog"
+
+msgid "Cell content"
+msgstr "Katak mazmuni"
+
+msgid "Certification"
+msgstr "Tasdiq"
+
+msgid "Certification details"
+msgstr "Tasdiq tafsilotlari"
+
+msgid "Certified"
+msgstr "Tasdiqlangan"
+
+msgid "Certified By"
+msgstr "Tasdiqlagan"
+
+msgid "Certified by"
+msgstr "Tasdiqlagan"
+
+#, python-format
+msgid "Certified by %s"
+msgstr "Tasdiqlagan: %s"
+
+#, python-format
+msgid "Changed '%s'"
+msgstr "“%s” oʻzgartirildi"
+
+msgid "Changed by"
+msgstr "Oʻzgartirgan"
+
+msgid "Changed on"
+msgstr "Oʻzgartirilgan sana"
+
+msgid "Changes saved."
+msgstr "Oʻzgarishlar saqlandi."
+
+msgid "Chart"
+msgstr "Diagramma"
+
+msgid "chart"
+msgstr "diagramma"
+
+msgid "Chart changes"
+msgstr "Diagrammadagi oʻzgarishlar"
+
+#, python-format
+msgid "Chart Data: %s"
+msgstr "Diagramma maʼlumotlari: %s"
+
+msgid "Chart description"
+msgstr "Diagramma tavsifi"
+
+#, python-format
+msgid "Chart Editor: %s"
+msgid_plural "Chart Editors: %s"
+msgstr[0] "Diagramma muharriri: %s"
+msgstr[1] "Diagramma muharrirlari: %s"
+
+msgid "Chart height"
+msgstr "Diagramma balandligi"
+
+msgid "Chart ID"
+msgstr "Diagramma ID raqami"
+
+msgid "Chart imported"
+msgstr "Diagramma import qilindi"
+
+msgid "Chart name"
+msgstr "Diagramma nomi"
+
+msgid "Chart name is required"
+msgstr "Diagramma nomini kiritish shart"
+
+msgid "Chart not found"
+msgstr "Diagramma topilmadi"
+
+msgid "Chart Options"
+msgstr "Diagramma parametrlari"
+
+msgid "Chart options"
+msgstr "Diagramma parametrlari"
+
+#, python-format
+msgid "Chart Owner: %s"
+msgid_plural "Chart Owners: %s"
+msgstr[0] "Diagramma egasi: %s"
+msgstr[1] "Diagramma egasi: %s"
+
+msgid "Chart owners"
+msgstr "Diagramma egalari"
+
+msgid "Chart properties"
+msgstr "Diagramma xususiyatlari"
+
+msgid "Chart size"
+msgstr "Diagramma oʻlchami"
+
+msgid "Chart Source"
+msgstr "Diagramma manbai"
+
+msgid "Chart Title"
+msgstr "Diagramma sarlavhasi"
+
+msgid "Chart title"
+msgstr "Diagramma sarlavhasi"
+
+msgid "Chart Type"
+msgstr "Diagramma turi"
+
+msgid "Chart type"
+msgstr "Diagramma turi"
+
+msgid "Chart width"
+msgstr "Diagramma kengligi"
+
+msgid "Charts"
+msgstr "Diagrammalar"
+
+msgid "charts"
+msgstr "diagrammalar"
+
+msgid "Check out this chart in dashboard:"
+msgstr "Dashborddagi bu diagrammani koʻring:"
+
+msgid "Check out this chart: "
+msgstr "Bu diagrammani koʻring: "
+
+msgid "Check out this dashboard: "
+msgstr "Bu dashbordni koʻring: "
+
+msgid "Checking for affected charts and dashboards…"
+msgstr "Taʼsir koʻradigan diagramma va dashbordlar tekshirilmoqda…"
+
+msgid "Choose a dataset"
+msgstr "Maʼlumotlar toʻplamini tanlang"
+
+msgid "Choose a start and an end date. Time range limits are on."
+msgstr ""
+"Boshlanish va tugash sanasini tanlang. Vaqt oraligʻi cheklovlari yoqilgan."
+
+msgid "Choose chart type"
+msgstr "Diagramma turini tanlang"
+
+msgid "Choose current semantic filter fields"
+msgstr "Joriy semantik filtr maydonlarini tanlang"
+
+msgid ""
+"Choose layers to hide from all deck.gl Multiple Layer charts in this "
+"dashboard."
+msgstr ""
+"Bu dashborddagi barcha deck.gl Multiple Layer diagrammalarida yashiriladigan "
+"qatlamlarni tanlang."
+
+msgid "Choose..."
+msgstr "Tanlang..."
+
+msgid "Clause"
+msgstr "Shart"
+
+msgid "Clear"
+msgstr "Tozalash"
+
+#, python-format
+msgid "Clear %s filter"
+msgstr "%s filtrini tozalash"
+
+msgid "Clear all"
+msgstr "Hammasini tozalash"
+
+msgid "Clear all data"
+msgstr "Barcha maʼlumotlarni tozalash"
+
+msgid "Clear all filters"
+msgstr "Barcha filtrlarni tozalash"
+
+msgid "Clear Sort"
+msgstr "Saralashni bekor qilish"
+
+msgid "click here"
+msgstr "shu yerni bosing"
+
+msgid ""
+"Click on \"Add or edit filters and controls\" option in Settings to create "
+"new dashboard filters"
+msgstr ""
+"Yangi dashbord filtrlarini yaratish uchun Sozlamalarda “Filtr va "
+"boshqaruvlarni qoʻshish yoki tahrirlash” bandini bosing"
+
+msgid ""
+"Click on \"Create chart\" button in the control panel on the left to preview "
+"a visualization or"
+msgstr ""
+"Vizuallashtirishni oldindan koʻrish uchun chapdagi boshqaruv panelida "
+"“Diagramma yaratish” tugmasini bosing yoki"
+
+msgid "Click to cancel sorting"
+msgstr "Saralashni bekor qilish uchun bosing"
+
+msgid "Click to edit"
+msgstr "Tahrirlash uchun bosing"
+
+#, python-format
+msgid "Click to edit %s."
+msgstr "%s ni tahrirlash uchun bosing."
+
+msgid "Click to edit chart."
+msgstr "Diagrammani tahrirlash uchun bosing."
+
+msgid "Click to edit label"
+msgstr "Yorliqni tahrirlash uchun bosing"
+
+msgid "Click to favorite/unfavorite"
+msgstr "Sevimlilarga qoʻshish yoki olib tashlash uchun bosing"
+
+msgid "Click to force-refresh"
+msgstr "Majburiy yangilash uchun bosing"
+
+msgid "Click to see difference"
+msgstr "Farqni koʻrish uchun bosing"
+
+msgid "Click to sort ascending"
+msgstr "Oʻsish boʻyicha saralash uchun bosing"
+
+msgid "Click to sort descending"
+msgstr "Kamayish boʻyicha saralash uchun bosing"
+
+msgid "Close"
+msgstr "Yopish"
+
+msgid "Code"
+msgstr "Kod"
+
+#, python-format
+msgid "Collapse %s"
+msgstr "%s ni yigʻish"
+
+msgid "Collapse All"
+msgstr "Hammasini yigʻish"
+
+msgid "Collapse all"
+msgstr "Hammasini yigʻish"
+
+msgid "Collapse row"
+msgstr "Qatorni yigʻish"
+
+msgid "Color"
+msgstr "Rang"
+
+msgid "Color Scheme"
+msgstr "Ranglar sxemasi"
+
+msgid "Color scheme"
+msgstr "Ranglar sxemasi"
+
+msgid "color type"
+msgstr "rang turi"
+
+msgid "Column"
+msgstr "Ustun"
+
+msgid "column"
+msgstr "ustun"
+
+msgid "Column groups"
+msgstr "Ustun guruhlari"
+
+msgid "Column Settings"
+msgstr "Ustun sozlamalari"
+
+msgid "Columns"
+msgstr "Ustunlar"
+
+msgid "Columns to display"
+msgstr "Koʻrsatiladigan ustunlar"
+
+msgid "Condition"
+msgstr "Shart"
+
+msgid "Configuration"
+msgstr "Konfiguratsiya"
+
+msgid "Configure Advanced Time Range "
+msgstr "Kengaytirilgan vaqt oraligʻini sozlash "
+
+msgid "Configure chart title"
+msgstr "Diagramma nomini sozlash"
+
+msgid "Configure custom time range"
+msgstr "Maxsus vaqt oraligʻini sozlash"
+
+msgid "Configure Time Range: Current..."
+msgstr "Vaqt oraligʻini sozlash: joriy..."
+
+msgid "Configure Time Range: Last..."
+msgstr "Vaqt oraligʻini sozlash: oxirgi..."
+
+msgid "Configure Time Range: Previous..."
+msgstr "Vaqt oraligʻini sozlash: oldingi..."
+
+#, python-format
+msgid ""
+"Configured time grain %(value)s is no longer available. Select a supported "
+"unit."
+msgstr ""
+"Sozlangan vaqt birligi (%(value)s) endi mavjud emas. Qoʻllab-quvvatlanadigan "
+"birlikni tanlang."
+
+msgid "Confirm"
+msgstr "Tasdiqlash"
+
+msgid "Confirm overwrite"
+msgstr "Ustiga yozishni tasdiqlash"
+
+msgid "Confirm Password"
+msgstr "Parolni tasdiqlang"
+
+msgid "Confirm password"
+msgstr "Parolni tasdiqlang"
+
+msgid "Confirm save"
+msgstr "Saqlashni tasdiqlash"
+
+msgid "Connect"
+msgstr "Ulash"
+
+msgid "Connect a database"
+msgstr "Maʼlumotlar bazasini ulash"
+
+msgid "Connect data"
+msgstr "Maʼlumotlarni ulash"
+
+msgid "Connect database"
+msgstr "Maʼlumotlar bazasini ulash"
+
+msgid "Connect Google Sheet"
+msgstr "Google Sheet ulash"
+
+msgid "Connection"
+msgstr "Ulanish"
+
+msgid "Contains"
+msgstr "Oʻz ichiga oladi"
+
+#, python-format
+msgid "Contains text (ILIKE %x%)"
+msgstr "Matnni oʻz ichiga oladi (ILIKE %x%)"
+
+msgid "Continue"
+msgstr "Davom etish"
+
+msgid "Contribution Mode"
+msgstr "Ulush rejimi"
+
+msgid "Control"
+msgstr "Boshqaruv"
+
+msgid "Copied"
+msgstr "Nusxalandi"
+
+#, python-format
+msgid "Copied link to the \"%s\" tab"
+msgstr "“%s” varagʻiga havola nusxalandi"
+
+msgid "Copied to clipboard!"
+msgstr "Buferga nusxalandi!"
+
+msgid "Copied!"
+msgstr "Nusxalandi!"
+
+msgid "Copy"
+msgstr "Nusxalash"
+
+msgid "Copy link to this tab"
+msgstr "Shu varaqqa havolani nusxalash"
+
+msgid "Copy link with current filters"
+msgstr "Joriy filtrlar bilan havolani nusxalash"
+
+#, python-format
+msgid "Copy of %s"
+msgstr "%s nusxasi"
+
+msgid "Copy permalink to clipboard"
+msgstr "Doimiy havolani buferga nusxalash"
+
+msgid "Copy the current data"
+msgstr "Joriy maʼlumotlarni nusxalash"
+
+msgid "Copy to Clipboard"
+msgstr "Buferga nusxalash"
+
+msgid "Copy to clipboard"
+msgstr "Buferga nusxalash"
+
+msgid "Copy URL"
+msgstr "Havolani nusxalash"
+
+msgid "Could not fetch all saved charts"
+msgstr "Saqlangan diagrammalarning hammasini olib boʻlmadi"
+
+#, python-format
+msgid "Could not find %s"
+msgstr "%s topilmadi"
+
+msgid "Count"
+msgstr "Soni"
+
+msgid "Create"
+msgstr "Yaratish"
+
+msgid "Create a dataset"
+msgstr "Maʼlumotlar toʻplami yaratish"
+
+msgid "Create a new chart"
+msgstr "Yangi diagramma yaratish"
+
+msgid "create a new chart"
+msgstr "yangi diagramma yarating"
+
+msgid "Create a new Tag"
+msgstr "Yangi teg yaratish"
+
+msgid "Create canvas from dashboard"
+msgstr "Dashborddan kanvas yaratish"
+
+msgid "Create chart"
+msgstr "Diagramma yaratish"
+
+msgid "Create dataset"
+msgstr "Maʼlumotlar toʻplami yaratish"
+
+msgid "Create new chart"
+msgstr "Yangi diagramma yaratish"
+
+msgid "Create Tag"
+msgstr "Teg yaratish"
+
+msgid "Created"
+msgstr "Yaratilgan"
+
+msgid "Created by"
+msgstr "Yaratgan"
+
+msgid "Created on"
+msgstr "Yaratilgan sana"
+
+msgid ""
+"Cross-filter will be applied to the charts in this chart's cross-filtering "
+"scope."
+msgstr ""
+"Kross-filtr shu diagrammaning kross-filtr qamroviga kirgan diagrammalarga "
+"qoʻllanadi."
+
+msgid "Cross-filtering is not enabled for this dashboard."
+msgstr "Bu dashbord uchun kross-filtr yoqilmagan."
+
+msgid "Cross-filtering is not enabled in this dashboard"
+msgstr "Bu dashbordda kross-filtr yoqilmagan"
+
+msgid "Cross-filtering scoping"
+msgstr "Kross-filtr qamrovi"
+
+msgid "Cross-filters"
+msgstr "Kross-filtrlar"
+
+msgid "CSS Templates"
+msgstr "CSS shablonlari"
+
+msgid "CSS templates"
+msgstr "CSS shablonlari"
+
+msgid "CSV Export"
+msgstr "CSV ga eksport"
+
+msgid "CSV file downloaded successfully"
+msgstr "CSV fayl yuklab olindi"
+
+msgid "Currency code column"
+msgstr "Valyuta kodi ustuni"
+
+msgid "Currency format"
+msgstr "Valyuta formati"
+
+msgid "Current"
+msgstr "Joriy"
+
+msgid "Current day"
+msgstr "Joriy kun"
+
+msgid "Current month"
+msgstr "Joriy oy"
+
+msgid "Current quarter"
+msgstr "Joriy chorak"
+
+msgid "Current week"
+msgstr "Joriy hafta"
+
+msgid "Current year"
+msgstr "Joriy yil"
+
+msgid "CUSTOM"
+msgstr "MAXSUS"
+
+msgid "Custom"
+msgstr "Maxsus"
+
+msgid "Custom color palettes"
+msgstr "Maxsus ranglar palitralari"
+
+msgid "Custom conditional formatting"
+msgstr "Maxsus shartli formatlash"
+
+msgid "Custom SQL"
+msgstr "Maxsus SQL"
+
+msgid "Custom time presets"
+msgstr "Maxsus vaqt shablonlari"
+
+#, python-format
+msgid "Customizations out of scope (%d)"
+msgstr "Qamrovdan tashqari moslashtirishlar (%d)"
+
+msgid "Customize"
+msgstr "Moslashtirish"
+
+msgid "Customize columns"
+msgstr "Ustunlarni moslashtirish"
+
+msgid "D3 format"
+msgstr "D3 formati"
+
+msgid "D3 time format for datetime columns"
+msgstr "Sana va vaqt ustunlari uchun D3 vaqt formati"
+
+msgid ""
+"Dark mode is turned off for this deployment, so a dark theme cannot be "
+"applied"
+msgstr ""
+"Bu oʻrnatmada tungi rejim oʻchirilgan, shuning uchun tungi mavzuni qoʻllab "
+"boʻlmaydi"
+
+msgid "Dashboard"
+msgstr "Dashbord"
+
+msgid "dashboard"
+msgstr "dashbord"
+
+msgid "Dashboard data exported to Excel"
+msgstr "Dashbord maʼlumotlari Excel ga eksport qilindi"
+
+msgid "Dashboard exported as example successfully"
+msgstr "Dashbord namuna sifatida eksport qilindi"
+
+msgid "Dashboard exported successfully"
+msgstr "Dashbord eksport qilindi"
+
+msgid "Dashboard imported"
+msgstr "Dashbord import qilindi"
+
+msgid "Dashboard name is required"
+msgstr "Dashbord nomini kiritish shart"
+
+msgid "Dashboard properties"
+msgstr "Dashbord xususiyatlari"
+
+msgid "Dashboard properties updated"
+msgstr "Dashbord xususiyatlari yangilandi"
+
+msgid "Dashboard title"
+msgstr "Dashbord nomi"
+
+msgid "Dashboard usage"
+msgstr "Dashbordlarda ishlatilishi"
+
+msgid "Dashboards"
+msgstr "Dashbordlar"
+
+msgid "dashboards"
+msgstr "dashbordlar"
+
+msgid "Data"
+msgstr "Maʼlumotlar"
+
+msgid "Data error"
+msgstr "Maʼlumot xatosi"
+
+msgid "Data preview"
+msgstr "Maʼlumotlarni oldindan koʻrish"
+
+msgid "Data refreshed"
+msgstr "Maʼlumotlar yangilandi"
+
+msgid "Data type"
+msgstr "Maʼlumot turi"
+
+msgid "Database"
+msgstr "Maʼlumotlar bazasi"
+
+msgid "database"
+msgstr "maʼlumotlar bazasi"
+
+msgid "Database connected"
+msgstr "Maʼlumotlar bazasi ulandi"
+
+msgid "Database Connections"
+msgstr "Maʼlumotlar bazasi ulanishlari"
+
+msgid "Databases"
+msgstr "Maʼlumotlar bazalari"
+
+msgid "Dataset"
+msgstr "Maʼlumotlar toʻplami"
+
+msgid "dataset"
+msgstr "maʼlumotlar toʻplami"
+
+msgid "Dataset imported"
+msgstr "Maʼlumotlar toʻplami import qilindi"
+
+msgid "Dataset is required"
+msgstr "Maʼlumotlar toʻplamini tanlash shart"
+
+msgid "Dataset Name"
+msgstr "Maʼlumotlar toʻplami nomi"
+
+msgid "Dataset name"
+msgstr "Maʼlumotlar toʻplami nomi"
+
+msgid "dataset name"
+msgstr "maʼlumotlar toʻplami nomi"
+
+msgid "Datasets"
+msgstr "Maʼlumotlar toʻplamlari"
+
+msgid "Datasource"
+msgstr "Maʼlumot manbai"
+
+msgid "Date format"
+msgstr "Sana formati"
+
+msgid "Date/Time"
+msgstr "Sana/vaqt"
+
+msgid "Datetime format"
+msgstr "Sana va vaqt formati"
+
+msgid "Day"
+msgstr "Kun"
+
+msgid "day"
+msgstr "kun"
+
+msgid "day of the month"
+msgstr "oy kuni"
+
+msgid "day of the week"
+msgstr "hafta kuni"
+
+#, python-format
+msgid "Days %s"
+msgstr "Kun %s"
+
+msgid "Deactivate"
+msgstr "Faolsizlantirish"
+
+msgid "DEC"
+msgstr "DEK"
+
+msgid "December"
+msgstr "Dekabr"
+
+msgid "Decrease"
+msgstr "Kamayish"
+
+msgid "Default"
+msgstr "Standart"
+
+msgid "default"
+msgstr "standart"
+
+msgid "Default datetime column"
+msgstr "Standart sana va vaqt ustuni"
+
+msgid "Default URL"
+msgstr "Standart URL"
+
+msgid "Default Value"
+msgstr "Standart qiymat"
+
+msgid "Delete"
+msgstr "Oʻchirish"
+
+#, python-format
+msgid "Delete %s?"
+msgstr "%s oʻchirilsinmi?"
+
+msgid "Delete dashboard tab?"
+msgstr "Dashbord varagʻi oʻchirilsinmi?"
+
+msgid "Delete database"
+msgstr "Maʼlumotlar bazasini oʻchirish"
+
+msgid "Delete Database?"
+msgstr "Maʼlumotlar bazasi oʻchirilsinmi?"
+
+msgid "Delete Dataset?"
+msgstr "Maʼlumotlar toʻplami oʻchirilsinmi?"
+
+msgid "Delete email report"
+msgstr "Email hisobotini oʻchirish"
+
+msgid "Delete Query?"
+msgstr "Soʻrov oʻchirilsinmi?"
+
+msgid "Delete Report?"
+msgstr "Hisobot oʻchirilsinmi?"
+
+msgid "Delete template"
+msgstr "Shablonni oʻchirish"
+
+#, python-format
+msgid "Deleted %s item(s)"
+msgstr "%s ta element oʻchirildi"
+
+#, python-format
+msgid "Deleted: %s"
+msgstr "Oʻchirildi: %s"
+
+msgid "Descending"
+msgstr "Kamayish boʻyicha"
+
+msgid "Description"
+msgstr "Tavsif"
+
+msgid "description"
+msgstr "tavsif"
+
+msgid "Deselect all"
+msgstr "Hammasini tanlovdan chiqarish"
+
+msgid "Details"
+msgstr "Tafsilotlar"
+
+msgid "Details of the certification"
+msgstr "Tasdiq tafsilotlari"
+
+msgid "Did you mean:"
+msgstr "Balki shuni nazarda tutgandirsiz:"
+
+msgid "Difference"
+msgstr "Farq"
+
+msgid "Dimension"
+msgstr "Kesim"
+
+msgid "Dimensions"
+msgstr "Kesimlar"
+
+msgid "Discard"
+msgstr "Saqlamaslik"
+
+msgid "Display all"
+msgstr "Hammasini koʻrsatish"
+
+msgid "Display controls"
+msgstr "Koʻrinish boshqaruvlari"
+
+msgid "Display format"
+msgstr "Koʻrsatish formati"
+
+msgid "Display Name"
+msgstr "Koʻrsatiladigan nom"
+
+msgid "Divider"
+msgstr "Ajratgich"
+
+msgid "Documentation"
+msgstr "Hujjatlar"
+
+msgid "Don't refresh"
+msgstr "Yangilamaslik"
+
+msgid "Download"
+msgstr "Yuklab olish"
+
+msgid "Download as Image"
+msgstr "Rasm sifatida yuklab olish"
+
+msgid "Download as image"
+msgstr "Rasm sifatida yuklab olish"
+
+msgid "Download to CSV"
+msgstr "CSV ga yuklab olish"
+
+msgid "Draft"
+msgstr "Qoralama"
+
+msgid "Drag and drop components to this tab"
+msgstr "Komponentlarni shu varaqqa sudrab tashlang"
+
+msgid "Drill by"
+msgstr "Kesim boʻyicha ochish"
+
+msgid "Drill by is not available for this data point"
+msgstr "Bu nuqta uchun kesim boʻyicha ochib boʻlmaydi"
+
+msgid "Drill by is not yet supported for this chart type"
+msgstr "Bu diagramma turida kesim boʻyicha ochish hali qoʻllab-quvvatlanmaydi"
+
+#, python-format
+msgid "Drill by: %s"
+msgstr "Kesim boʻyicha ochish: %s"
+
+msgid "Drill to detail"
+msgstr "Tafsilotlarni ochish"
+
+msgid "Drill to detail by"
+msgstr "Qiymat boʻyicha tafsilotlarni ochish"
+
+msgid "Drill to detail by value is not yet supported for this chart type."
+msgstr ""
+"Bu diagramma turida qiymat boʻyicha tafsilotlarni ochish hali qoʻllab-"
+"quvvatlanmaydi."
+
+msgid ""
+"Drill to detail is disabled because this chart does not group data by "
+"dimension value."
+msgstr ""
+"Tafsilotlarni ochish oʻchirilgan, chunki bu diagramma maʼlumotlarni kesim "
+"qiymati boʻyicha guruhlamaydi."
+
+msgid ""
+"Drill to detail is disabled for this database. Change the database settings "
+"to enable it."
+msgstr ""
+"Bu maʼlumotlar bazasi uchun tafsilotlarni ochish oʻchirilgan. Yoqish uchun "
+"baza sozlamalarini oʻzgartiring."
+
+msgid "Drill to detail is not available for this datasource type."
+msgstr "Bu turdagi maʼlumot manbai uchun tafsilotlarni ochib boʻlmaydi."
+
+#, python-format
+msgid "Drill to detail: %s"
+msgstr "Tafsilotlar: %s"
+
+msgid "Drop a column here or click"
+msgid_plural "Drop columns here or click"
+msgstr[0] "Ustunni shu yerga tashlang yoki bosing"
+msgstr[1] "Ustunni shu yerga tashlang yoki bosing"
+
+msgid "Drop a column/metric here or click"
+msgid_plural "Drop columns/metrics here or click"
+msgstr[0] "Ustun yoki koʻrsatkichni shu yerga tashlang yoki bosing"
+msgstr[1] "Ustun yoki koʻrsatkichni shu yerga tashlang yoki bosing"
+
+msgid "Drop a temporal column here or click"
+msgstr "Vaqt ustunini shu yerga tashlang yoki bosing"
+
+msgid "Drop columns/metrics here or click"
+msgstr "Ustun yoki koʻrsatkichlarni shu yerga tashlang yoki bosing"
+
+msgid "Duplicate"
+msgstr "Nusxa yaratish"
+
+msgid "Duplicate dataset"
+msgstr "Maʼlumotlar toʻplamidan nusxa yaratish"
+
+msgid "Duration"
+msgstr "Davomiylik"
+
+msgid "Dynamic group by"
+msgstr "Dinamik guruhlash"
+
+msgid "e.g. 127.0.0.1"
+msgstr "masalan, 127.0.0.1"
+
+msgid "Each metric's own"
+msgstr "Har bir koʻrsatkichning oʻziniki"
+
+msgid "Edit"
+msgstr "Tahrirlash"
+
+msgid "Edit annotation"
+msgstr "Izohni tahrirlash"
+
+msgid "Edit chart"
+msgstr "Diagrammani tahrirlash"
+
+msgid "Edit dashboard"
+msgstr "Dashbordni tahrirlash"
+
+msgid "Edit dataset"
+msgstr "Maʼlumotlar toʻplamini tahrirlash"
+
+msgid "Edit Dataset "
+msgstr "Maʼlumotlar toʻplamini tahrirlash "
+
+msgid "Edit email report"
+msgstr "Email hisobotini tahrirlash"
+
+msgid "Edit properties"
+msgstr "Xususiyatlarni tahrirlash"
+
+msgid "Edit Role"
+msgstr "Rolni tahrirlash"
+
+msgid "Edit Tag"
+msgstr "Tegni tahrirlash"
+
+msgid "Edit template"
+msgstr "Shablonni tahrirlash"
+
+msgid "Edit the dashboard"
+msgstr "Dashbordni tahrirlash"
+
+msgid "Edit time range"
+msgstr "Vaqt oraligʻini tahrirlash"
+
+msgid "Edit user"
+msgstr "Foydalanuvchini tahrirlash"
+
+msgid "Edited"
+msgstr "Tahrirlangan"
+
+msgid "Editor"
+msgstr "Muharrir"
+
+msgid "Editors"
+msgstr "Muharrirlar"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Embed"
+msgstr "Saytga joylash"
+
+msgid "Embed code"
+msgstr "Saytga joylash kodi"
+
+msgid "Embed dashboard"
+msgstr "Dashbordni saytga joylash"
+
+msgid "Empty column"
+msgstr "Boʻsh ustun"
+
+msgid "Empty row"
+msgstr "Boʻsh qator"
+
+msgid "Enable 'Allow file uploads to database' in any database's settings"
+msgstr ""
+"Istalgan maʼlumotlar bazasi sozlamalarida “Allow file uploads to database” ni"
+" yoqing"
+
+msgid "Enable cross-filtering"
+msgstr "Kross-filtrni yoqish"
+
+msgid "Enable server side pagination of results (experimental feature)"
+msgstr "Natijalarni server tomonida sahifalashni yoqish (sinov funksiyasi)"
+
+msgid "End (exclusive)"
+msgstr "Tugash (kiritilmagan holda)"
+
+msgid "End date excluded from time range"
+msgstr "Tugash sanasi vaqt oraligʻiga kirmaydi"
+
+msgid "Ends With"
+msgstr "Shu bilan tugaydi"
+
+#, python-format
+msgid "Ends with (ILIKE %x)"
+msgstr "Shu bilan tugaydi (ILIKE %x)"
+
+msgid "Enter duration in seconds"
+msgstr "Davomiylikni soniyalarda kiriting"
+
+msgid "Enter fullscreen"
+msgstr "Toʻliq ekranga oʻtish"
+
+msgid "Enter your login and password below:"
+msgstr "Login va parolingizni kiriting:"
+
+msgid "entire row"
+msgstr "butun qator"
+
+msgid "entries"
+msgstr "yozuvlar"
+
+msgid "entries per page"
+msgstr "ta yozuv har sahifada"
+
+msgid "Equals"
+msgstr "Teng"
+
+msgid "ERROR"
+msgstr "XATO"
+
+msgid "Error"
+msgstr "Xato"
+
+msgid "error"
+msgstr "xato"
+
+#, python-format
+msgid "Error disabling fullscreen: %s"
+msgstr "Toʻliq ekran rejimidan chiqishda xato: %s"
+
+#, python-format
+msgid "Error enabling fullscreen: %s"
+msgstr "Toʻliq ekran rejimini yoqishda xato: %s"
+
+#, python-format
+msgid "Error: %s"
+msgstr "Xato: %s"
+
+msgid "Every"
+msgstr "Har"
+
+msgid "every"
+msgstr "har"
+
+msgid "every day of the month"
+msgstr "oyning har kuni"
+
+msgid "every day of the week"
+msgstr "haftaning har kuni"
+
+msgid "every hour"
+msgstr "har soat"
+
+msgid "every minute"
+msgstr "har daqiqa"
+
+msgid "every month"
+msgstr "har oy"
+
+msgid "Exact"
+msgstr "Aniq"
+
+msgid "Exact match (IN)"
+msgstr "Aniq moslik (IN)"
+
+msgid "Example"
+msgstr "Namuna"
+
+msgid "Examples"
+msgstr "Namunalar"
+
+msgid "Excel Export"
+msgstr "Excel ga eksport"
+
+msgid "Exclude selected values"
+msgstr "Tanlangan qiymatlarni chiqarib tashlash"
+
+msgid "Execution log"
+msgstr "Bajarilish jurnali"
+
+msgid "Exit edit mode"
+msgstr "Tahrirlash rejimidan chiqish"
+
+msgid "Exit fullscreen"
+msgstr "Toʻliq ekrandan chiqish"
+
+msgid "Expand"
+msgstr "Yoyish"
+
+#, python-format
+msgid "Expand %s"
+msgstr "%s ni yoyish"
+
+msgid "Expand All"
+msgstr "Hammasini yoyish"
+
+msgid "Expand all"
+msgstr "Hammasini yoyish"
+
+msgid "Expand row"
+msgstr "Qatorni yoyish"
+
+msgid "Experimental"
+msgstr "Sinov"
+
+msgid "Explore"
+msgstr "Tahlil qilish"
+
+msgid "Export"
+msgstr "Eksport"
+
+msgid "Export as Example"
+msgstr "Namuna sifatida eksport qilish"
+
+msgid "Export as PDF"
+msgstr "PDF ga eksport qilish"
+
+msgid "Export cancelled"
+msgstr "Eksport bekor qilindi"
+
+msgid "Export Data to Excel"
+msgstr "Maʼlumotlarni Excel ga eksport qilish"
+
+msgid "Export failed"
+msgstr "Eksport qilib boʻlmadi"
+
+msgid "Export failed - please try again"
+msgstr "Eksport qilib boʻlmadi, qayta urinib koʻring"
+
+msgid "Export Images to Excel"
+msgstr "Rasmlarni Excel ga eksport qilish"
+
+msgid "Export screenshot (jpeg)"
+msgstr "Skrinshotni eksport qilish (jpeg)"
+
+msgid "Export screenshot (png)"
+msgstr "Skrinshotni eksport qilish (png)"
+
+#, python-format
+msgid "Export successful: %s"
+msgstr "Eksport qilindi: %s"
+
+msgid "Export to .CSV"
+msgstr ".CSV ga eksport qilish"
+
+msgid "Export to .JSON"
+msgstr ".JSON ga eksport qilish"
+
+msgid "Export to CSV"
+msgstr "CSV ga eksport qilish"
+
+msgid "Export to Excel"
+msgstr "Excel ga eksport qilish"
+
+msgid "Export to full .CSV"
+msgstr "Toʻliq .CSV ga eksport qilish"
+
+msgid "Export to full Excel"
+msgstr "Toʻliq Excel ga eksport qilish"
+
+msgid "Export to PDF"
+msgstr "PDF ga eksport qilish"
+
+msgid "Export to Pivoted .CSV"
+msgstr "Jamlama .CSV ga eksport qilish"
+
+msgid "Export to Pivoted Excel"
+msgstr "Jamlama Excel ga eksport qilish"
+
+msgid "Export YAML"
+msgstr "YAML ga eksport qilish"
+
+msgid "Fail login count"
+msgstr "Muvaffaqiyatsiz kirishlar soni"
+
+msgid "Failed"
+msgstr "Bajarilmadi"
+
+msgid "failed"
+msgstr "bajarilmadi"
+
+msgid "Failed to create report"
+msgstr "Hisobotni yaratib boʻlmadi"
+
+msgid ""
+"Failed to export chart data. Please try again or contact your administrator."
+msgstr ""
+"Diagramma maʼlumotlarini eksport qilib boʻlmadi. Qayta urinib koʻring yoki "
+"administratorga murojaat qiling."
+
+msgid "Failed to fetch user info:"
+msgstr "Foydalanuvchi maʼlumotlarini olib boʻlmadi:"
+
+msgid "Failed to generate chart edit URL"
+msgstr "Diagrammani tahrirlash havolasini yaratib boʻlmadi"
+
+#, python-format
+msgid "Failed to generate download: %s"
+msgstr "Yuklab olish faylini yaratib boʻlmadi: %s"
+
+msgid "Failed to load chart data."
+msgstr "Diagramma maʼlumotlarini yuklab boʻlmadi."
+
+#, python-format
+msgid "Failed to load columns for %s %s"
+msgstr "%s %s uchun ustunlarni yuklab boʻlmadi"
+
+#, python-format
+msgid "Failed to load dimensions for semantic view %s"
+msgstr "%s semantik koʻrinishi uchun kesimlarni yuklab boʻlmadi"
+
+msgid "Failed to load drill-to-detail rows"
+msgstr "Tafsilot qatorlarini yuklab boʻlmadi"
+
+msgid "Failed to stop query."
+msgstr "Soʻrovni toʻxtatib boʻlmadi."
+
+msgid "Failed to update report"
+msgstr "Hisobotni yangilab boʻlmadi"
+
+msgid "Favorite"
+msgstr "Sevimli"
+
+msgid "Featured"
+msgstr "Tavsiya etilgan"
+
+msgid "Featured color palettes"
+msgstr "Tavsiya etilgan ranglar palitralari"
+
+msgid "FEB"
+msgstr "FEV"
+
+msgid "February"
+msgstr "Fevral"
+
+#, python-format
+msgid "Fetched %s"
+msgstr "Olingan: %s"
+
+msgid "File name"
+msgstr "Fayl nomi"
+
+msgid "File name (optional)"
+msgstr "Fayl nomi (ixtiyoriy)"
+
+msgid "Filter"
+msgstr "Filtr"
+
+msgid "Filter by"
+msgstr "Filtrlash"
+
+msgid "Filter charts"
+msgstr "Diagrammalarni filtrlash"
+
+msgid "Filter Configuration"
+msgstr "Filtr konfiguratsiyasi"
+
+msgid "Filter has default value"
+msgstr "Filtrda standart qiymat bor"
+
+msgid "Filter menu"
+msgstr "Filtr menyusi"
+
+msgid "Filter name"
+msgstr "Filtr nomi"
+
+msgid "Filter options"
+msgstr "Filtr parametrlari"
+
+msgid "Filter Settings"
+msgstr "Filtr sozlamalari"
+
+msgid "Filter Type"
+msgstr "Filtr turi"
+
+msgid "Filter type"
+msgstr "Filtr turi"
+
+msgid "Filter value is required"
+msgstr "Filtr qiymatini kiritish shart"
+
+msgid "Filter your charts"
+msgstr "Diagrammalaringizni filtrlang"
+
+msgid "Filters"
+msgstr "Filtrlar"
+
+msgid "Filters and controls"
+msgstr "Filtrlar va boshqaruvlar"
+
+#, python-format
+msgid "Filters out of scope (%d)"
+msgstr "Qamrovdan tashqari filtrlar (%d)"
+
+msgid "Filters will not be mirrored"
+msgstr "Filtrlar aks ettirilmaydi"
+
+msgid "Find"
+msgstr "Topish"
+
+msgid "Finish"
+msgstr "Yakunlash"
+
+msgid "First"
+msgstr "Birinchi"
+
+msgid "First Name"
+msgstr "Ism"
+
+msgid "First name"
+msgstr "Ism"
+
+msgid "First name is required"
+msgstr "Ismni kiritish shart"
+
+msgid "Folders"
+msgstr "Papkalar"
+
+msgid "Font size"
+msgstr "Shrift oʻlchami"
+
+msgid "Forbidden"
+msgstr "Taqiqlangan"
+
+msgid "Force date format"
+msgstr "Sana formatini majburiy qoʻllash"
+
+msgid "Force refresh"
+msgstr "Majburiy yangilash"
+
+msgid "Force refresh schema list"
+msgstr "Sxemalar roʻyxatini majburiy yangilash"
+
+msgid "Force refresh table list"
+msgstr "Jadvallar roʻyxatini majburiy yangilash"
+
+msgid "Forgot password?"
+msgstr "Parolni unutdingizmi?"
+
+msgid "Format SQL"
+msgstr "SQL ni formatlash"
+
+msgid "Format SQL query"
+msgstr "SQL soʻrovni formatlash"
+
+msgid "Formatted CSV attached in email"
+msgstr "Emailga biriktirilgan CSV"
+
+msgid "Formatted date"
+msgstr "Formatlangan sana"
+
+msgid "Formatted value"
+msgstr "Formatlangan qiymat"
+
+msgid "Formatting"
+msgstr "Formatlash"
+
+msgid "Formula"
+msgstr "Formula"
+
+msgid "FRI"
+msgstr "JUM"
+
+msgid "Friday"
+msgstr "Juma"
+
+msgid "Fullscreen is not supported in this browser."
+msgstr "Bu brauzer toʻliq ekran rejimini qoʻllab-quvvatlamaydi."
+
+msgid "Funnel Chart"
+msgstr "Voronka diagrammasi"
+
+msgid "Further customize how to display each column"
+msgstr "Har bir ustun koʻrinishini qoʻshimcha moslashtirish"
+
+msgid "Gantt Chart"
+msgstr "Gantt diagrammasi"
+
+msgid "Gauge Chart"
+msgstr "Shkalali diagramma"
+
+msgid "General information"
+msgstr "Umumiy maʼlumot"
+
+msgid "General settings"
+msgstr "Umumiy sozlamalar"
+
+msgid "Get the last date by the date unit."
+msgstr "Sana birligi boʻyicha oxirgi sanani oladi."
+
+msgid "Get the specified date for the holiday"
+msgstr "Bayram uchun koʻrsatilgan sanani oladi"
+
+msgid "Get the specify date for the holiday"
+msgstr "Bayram uchun koʻrsatilgan sanani oladi"
+
+msgid "Graph Chart"
+msgstr "Graf diagrammasi"
+
+msgid "Greater Than"
+msgstr "Katta"
+
+msgid "Greater Than or Equal"
+msgstr "Katta yoki teng"
+
+msgid "Green for increase, red for decrease"
+msgstr "Oʻsish yashil, kamayish qizil"
+
+msgid "Grid view"
+msgstr "Kartochkalar koʻrinishi"
+
+msgid "Group"
+msgstr "Guruh"
+
+msgid "Group By"
+msgstr "Guruhlash"
+
+msgid "Group by"
+msgstr "Guruhlash"
+
+msgid "Group By, Metrics or Percentage Metrics must have a value"
+msgstr ""
+"Guruhlash, koʻrsatkichlar yoki foizli koʻrsatkichlardan biri toʻldirilishi "
+"shart"
+
+msgid "Groups"
+msgstr "Guruhlar"
+
+msgid "Header"
+msgstr "Sarlavha"
+
+msgid "Header row"
+msgstr "Sarlavha qatori"
+
+msgid "Height"
+msgstr "Balandlik"
+
+msgid "Hide chart description"
+msgstr "Diagramma tavsifini yashirish"
+
+msgid "Hide Column"
+msgstr "Ustunni yashirish"
+
+msgid "Hide password."
+msgstr "Parolni yashirish."
+
+msgid "Home"
+msgstr "Bosh sahifa"
+
+msgid "Horizontal (Top)"
+msgstr "Gorizontal (yuqorida)"
+
+msgid "Hour"
+msgstr "Soat"
+
+msgid "hour"
+msgstr "soat"
+
+#, python-format
+msgid "Hours %s"
+msgstr "Soat %s"
+
+msgid "Huge"
+msgstr "Juda katta"
+
+msgid "ID column"
+msgstr "ID ustuni"
+
+msgid ""
+"If enabled, this control sorts the results/values descending, otherwise it "
+"sorts the results ascending."
+msgstr ""
+"Yoqilsa, natijalar kamayish tartibida, aks holda oʻsish tartibida saralanadi."
+
+msgid "If you don't save, changes will be lost."
+msgstr "Saqlamasangiz, oʻzgarishlar yoʻqoladi."
+
+msgid "Image (PNG) embedded in email"
+msgstr "Emailga joylangan rasm (PNG)"
+
+msgid "Import"
+msgstr "Import"
+
+#, python-format
+msgid "Import %s"
+msgstr "%s ni import qilish"
+
+msgid "Import charts"
+msgstr "Diagrammalarni import qilish"
+
+msgid "Import CSS templates"
+msgstr "CSS shablonlarini import qilish"
+
+msgid "Import dashboards"
+msgstr "Dashbordlarni import qilish"
+
+msgid "Import datasets"
+msgstr "Maʼlumotlar toʻplamlarini import qilish"
+
+msgid "Import queries"
+msgstr "Soʻrovlarni import qilish"
+
+msgid "In Range"
+msgstr "Oraliqda"
+
+msgid "Increase"
+msgstr "Oʻsish"
+
+msgid "Info"
+msgstr "Maʼlumot"
+
+msgid "Insert token"
+msgstr "Token qoʻyish"
+
+msgid "Invalid expression"
+msgstr "Notoʻgʻri ifoda"
+
+msgid "Invalid input"
+msgstr "Notoʻgʻri qiymat kiritildi"
+
+msgid "Invalid JSON metadata"
+msgstr "Notoʻgʻri JSON metamaʼlumotlari"
+
+msgid "Invalid username or password"
+msgstr "Foydalanuvchi nomi yoki parol notoʻgʻri"
+
+msgid "Inverse selection"
+msgstr "Tanlovni teskari qilish"
+
+msgid "Is Active?"
+msgstr "Faolmi?"
+
+msgid "Is active?"
+msgstr "Faolmi?"
+
+msgid "Is dimension"
+msgstr "Kesimmi"
+
+msgid "is expected to be a number"
+msgstr "son boʻlishi kerak"
+
+msgid "is expected to be an integer"
+msgstr "butun son boʻlishi kerak"
+
+msgid "Is filterable"
+msgstr "Filtrlanadimi"
+
+msgid "Is temporal"
+msgstr "Vaqt ustunimi"
+
+#, python-format
+msgid "Item updated: %s"
+msgstr "Element yangilandi: %s"
+
+msgid "JAN"
+msgstr "YAN"
+
+msgid "January"
+msgstr "Yanvar"
+
+msgid "JSON"
+msgstr "JSON"
+
+msgid "JSON Metadata"
+msgstr "JSON metamaʼlumotlari"
+
+msgid "JSON metadata is invalid!"
+msgstr "JSON metamaʼlumotlari notoʻgʻri!"
+
+msgid "JUL"
+msgstr "IYL"
+
+msgid "July"
+msgstr "Iyul"
+
+msgid "JUN"
+msgstr "IYN"
+
+msgid "June"
+msgstr "Iyun"
+
+msgid "Keep editing"
+msgstr "Tahrirlashda davom etish"
+
+msgid "Keyboard shortcuts"
+msgstr "Tezkor tugmalar"
+
+msgid "KPI"
+msgstr "KPI"
+
+msgid "Label"
+msgstr "Yorliq"
+
+msgid "Label Colors"
+msgstr "Yorliq ranglari"
+
+msgid "Languages"
+msgstr "Tillar"
+
+msgid "Large"
+msgstr "Katta"
+
+msgid "Last"
+msgstr "Oxirgi"
+
+msgid "Last day"
+msgstr "Oxirgi kun"
+
+msgid "Last login"
+msgstr "Oxirgi kirish"
+
+msgid "Last modified"
+msgstr "Oxirgi oʻzgarish"
+
+msgid "Last month"
+msgstr "Oxirgi oy"
+
+msgid "Last Name"
+msgstr "Familiya"
+
+msgid "Last name"
+msgstr "Familiya"
+
+msgid "Last name is required"
+msgstr "Familiyani kiritish shart"
+
+msgid "Last quarter"
+msgstr "Oxirgi chorak"
+
+msgid "Last queried at"
+msgstr "Oxirgi soʻrov vaqti"
+
+msgid "Last run"
+msgstr "Oxirgi ishga tushirish"
+
+#, python-format
+msgid "Last Updated %s"
+msgstr "Oxirgi yangilanish: %s"
+
+#, python-format
+msgid "Last Updated %s by %s"
+msgstr "Oxirgi yangilanish: %s, %s"
+
+msgid "Last week"
+msgstr "Oxirgi hafta"
+
+msgid "Last year"
+msgstr "Oxirgi yil"
+
+msgid "Layout elements"
+msgstr "Joylashuv elementlari"
+
+msgid "Least recently modified"
+msgstr "Eng avval oʻzgartirilgan"
+
+msgid "Left"
+msgstr "Chap"
+
+msgid "Less Than"
+msgstr "Kichik"
+
+msgid "Less Than or Equal"
+msgstr "Kichik yoki teng"
+
+#, python-format
+msgid "Level %(number)s: %(field)s can't be the level's own ID column."
+msgstr ""
+"%(number)s-daraja: %(field)s shu darajaning oʻz ID ustuni boʻla olmaydi."
+
+msgid "Limit"
+msgstr "Chegara"
+
+msgid "Limit type"
+msgstr "Chegara turi"
+
+msgid ""
+"Limits the number of the rows that are computed in the query that is the "
+"source of the data used for this chart."
+msgstr ""
+"Bu diagramma maʼlumotlari olinadigan soʻrovda hisoblanadigan qatorlar sonini "
+"cheklaydi."
+
+msgid "Line Chart"
+msgstr "Chiziqli diagramma"
+
+msgid "Link Copied!"
+msgstr "Havola nusxalandi!"
+
+#, python-format
+msgid "Linked to %(parent)s by"
+msgstr "%(parent)s bilan bogʻlovchi ustun"
+
+msgid "Linked to parent by"
+msgstr "Yuqori daraja bilan bogʻlovchi ustun"
+
+msgid "List Groups"
+msgstr "Guruhlar roʻyxati"
+
+msgid "List Roles"
+msgstr "Rollar roʻyxati"
+
+msgid "List updated"
+msgstr "Roʻyxat yangilandi"
+
+msgid "List Users"
+msgstr "Foydalanuvchilar roʻyxati"
+
+msgid "List view"
+msgstr "Roʻyxat koʻrinishi"
+
+msgid "Loaded data cached"
+msgstr "Yuklangan maʼlumotlar keshlandi"
+
+msgid "Loaded from cache"
+msgstr "Keshdan yuklandi"
+
+msgid "Loaded from semantic cache"
+msgstr "Semantik keshdan yuklandi"
+
+msgid "Loading"
+msgstr "Yuklanmoqda"
+
+msgid "Loading filter values"
+msgstr "Filtr qiymatlari yuklanmoqda"
+
+msgid "Loading timezones..."
+msgstr "Vaqt mintaqalari yuklanmoqda..."
+
+msgid "Loading..."
+msgstr "Yuklanmoqda..."
+
+msgid "Locate the chart"
+msgstr "Diagrammani topish"
+
+msgid "Log retention"
+msgstr "Jurnalni saqlash muddati"
+
+msgid "Login"
+msgstr "Kirish"
+
+msgid "Login count"
+msgstr "Kirishlar soni"
+
+msgid "Logout"
+msgstr "Chiqish"
+
+#, python-format
+msgid "Longer than %(limit)s"
+msgstr "%(limit)s dan uzun"
+
+#, python-format
+msgid "Lower the row limit to SQL_MAX_ROW (%s) or less."
+msgstr "Qatorlar chegarasini SQL_MAX_ROW (%s) yoki undan kamroqqa tushiring."
+
+msgid "Main"
+msgstr "Asosiy"
+
+msgid "Main navigation"
+msgstr "Asosiy navigatsiya"
+
+msgid ""
+"Make sure that the controls are configured properly and the datasource "
+"contains data for the selected time range"
+msgstr ""
+"Boshqaruvlar toʻgʻri sozlanganini va tanlangan vaqt oraligʻida manbada "
+"maʼlumot borligini tekshiring"
+
+msgid "Manage"
+msgstr "Boshqarish"
+
+msgid "Manage dashboard owners and access permissions"
+msgstr "Dashbord egalari va kirish huquqlarini boshqarish"
+
+msgid "Manage email report"
+msgstr "Email hisobotini boshqarish"
+
+msgid "Manage your databases"
+msgstr "Maʼlumotlar bazalarini boshqarish"
+
+msgid "Mandatory"
+msgstr "Majburiy"
+
+msgid "MAR"
+msgstr "MAR"
+
+msgid "March"
+msgstr "Mart"
+
+msgid "Match type"
+msgstr "Moslik turi"
+
+msgid "Matrixify"
+msgstr "Matritsaga aylantirish"
+
+msgid "Max"
+msgstr "Maks."
+
+msgid "Maximum"
+msgstr "Maksimum"
+
+msgid "Maximum folder nesting depth reached"
+msgstr "Papkalar joylashuvining eng chuqur darajasiga yetildi"
+
+msgid "Maximum value"
+msgstr "Maksimal qiymat"
+
+msgid "MAY"
+msgstr "MAY"
+
+msgid "May"
+msgstr "May"
+
+msgid "mean"
+msgstr "oʻrtacha"
+
+msgid "Medium"
+msgstr "Oʻrta"
+
+msgid "Menu"
+msgstr "Menyu"
+
+msgid "Message content"
+msgstr "Xabar matni"
+
+msgid "Metadata has been synced"
+msgstr "Metamaʼlumotlar sinxronlandi"
+
+msgid "Metric"
+msgstr "Koʻrsatkich"
+
+msgid "metric"
+msgstr "koʻrsatkich"
+
+msgid "Metrics"
+msgstr "Koʻrsatkichlar"
+
+msgid "Midnight"
+msgstr "Yarim tun"
+
+msgid "Min"
+msgstr "Min."
+
+msgid "Mine"
+msgstr "Meniki"
+
+msgid "Minimum"
+msgstr "Minimum"
+
+msgid "Minimum must be strictly less than maximum"
+msgstr "Minimum maksimumdan qatʼiy kichik boʻlishi kerak"
+
+msgid "Minimum value"
+msgstr "Minimal qiymat"
+
+msgid "Minute"
+msgstr "Daqiqa"
+
+msgid "minute"
+msgstr "daqiqa"
+
+msgid "minute(s)"
+msgstr "daqiqa"
+
+msgid "minutes"
+msgstr "daqiqa"
+
+#, python-format
+msgid "Minutes %s"
+msgstr "Daqiqa %s"
+
+#, python-format
+msgid "Missing %s"
+msgstr "%s yetishmayapti"
+
+msgid "Mixed Chart"
+msgstr "Aralash diagramma"
+
+msgid "Modified"
+msgstr "Oʻzgartirilgan"
+
+#, python-format
+msgid "Modified %(date)s by %(user)s"
+msgstr "Oʻzgartirilgan: %(date)s, %(user)s"
+
+#, python-format
+msgid "Modified %s"
+msgstr "Oʻzgartirilgan: %s"
+
+msgid "Modified by"
+msgstr "Oʻzgartirgan"
+
+msgid "MON"
+msgstr "DUSH"
+
+msgid "Monday"
+msgstr "Dushanba"
+
+msgid "Month"
+msgstr "Oy"
+
+msgid "month"
+msgstr "oy"
+
+msgid "month to date"
+msgstr "oy boshidan"
+
+#, python-format
+msgid "Months %s"
+msgstr "Oy %s"
+
+msgid "More"
+msgstr "Yana"
+
+msgid "More filters"
+msgstr "Boshqa filtrlar"
+
+msgid "More Options"
+msgstr "Boshqa parametrlar"
+
+msgid "Moves the given set of dates by a specified interval."
+msgstr "Berilgan sanalarni koʻrsatilgan oraliqqa siljitadi."
+
+msgid "Multi-level header"
+msgstr "Koʻp darajali sarlavha"
+
+msgid "must have a value"
+msgstr "qiymati boʻlishi shart"
+
+msgid "N/A"
+msgstr "N/A"
+
+msgid "Name"
+msgstr "Nomi"
+
+msgid "name"
+msgstr "nomi"
+
+msgid "Name is required"
+msgstr "Nomini kiritish shart"
+
+msgid "Network Error"
+msgstr "Tarmoq xatosi"
+
+msgid "Network error"
+msgstr "Tarmoq xatosi"
+
+msgid "Network error while attempting to fetch resource"
+msgstr "Resursni olishda tarmoq xatosi"
+
+msgid "Network error."
+msgstr "Tarmoq xatosi."
+
+msgid "New"
+msgstr "Yangi"
+
+msgid "New chart"
+msgstr "Yangi diagramma"
+
+msgid "New dataset"
+msgstr "Yangi maʼlumotlar toʻplami"
+
+msgid "New dataset name"
+msgstr "Yangi maʼlumotlar toʻplami nomi"
+
+msgid "New header"
+msgstr "Yangi sarlavha"
+
+msgid "New password"
+msgstr "Yangi parol"
+
+msgid "New tab"
+msgstr "Yangi varaq"
+
+msgid "Next"
+msgstr "Keyingi"
+
+msgid "No"
+msgstr "Yoʻq"
+
+#, python-format
+msgid "No %s yet"
+msgstr "Hali %s yoʻq"
+
+msgid "No actions"
+msgstr "Amallar yoʻq"
+
+msgid "No applied filters"
+msgstr "Qoʻllangan filtr yoʻq"
+
+msgid "No available filters."
+msgstr "Mavjud filtr yoʻq."
+
+#, python-format
+msgid "No charts or dashboards depend on the selected %s."
+msgstr "Tanlangan %s ga bogʻliq diagramma yoki dashbord yoʻq."
+
+msgid "No columns found"
+msgstr "Ustun topilmadi"
+
+msgid "No Data"
+msgstr "Maʼlumot yoʻq"
+
+msgid "No data"
+msgstr "Maʼlumot yoʻq"
+
+msgid "No eligible time grains configured"
+msgstr "Mos vaqt birliklari sozlanmagan"
+
+msgid "No filter"
+msgstr "Filtrsiz"
+
+msgid "No filter is selected."
+msgstr "Filtr tanlanmagan."
+
+msgid "No filter isn't offered while time range limits are on."
+msgstr "Vaqt oraligʻi cheklovlari yoqilganda “Filtrsiz” varianti mavjud emas."
+
+msgid "No filters"
+msgstr "Filtr yoʻq"
+
+msgid "No filters applied"
+msgstr "Filtr qoʻllanmagan"
+
+msgid "No filters are currently added to this dashboard."
+msgstr "Bu dashbordga hozircha filtr qoʻshilmagan."
+
+msgid "No global filters are currently added"
+msgstr "Hozircha umumiy filtr qoʻshilmagan"
+
+msgid "No items"
+msgstr "Elementlar yoʻq"
+
+msgid "No limit"
+msgstr "Cheklovsiz"
+
+msgid "No matching records found"
+msgstr "Mos yozuv topilmadi"
+
+msgid "No records found"
+msgstr "Yozuv topilmadi"
+
+msgid "No Results"
+msgstr "Natija yoʻq"
+
+msgid "No results"
+msgstr "Natija yoʻq"
+
+msgid "No results match your filter criteria"
+msgstr "Filtr shartlaringizga mos natija yoʻq"
+
+msgid "No results were returned for this query"
+msgstr "Bu soʻrov natija qaytarmadi"
+
+msgid "No roles"
+msgstr "Rol yoʻq"
+
+#, python-format
+msgid "No rows were returned for this %s"
+msgstr "Bu %s uchun qator qaytmadi"
+
+msgid "No rows were returned for this dataset"
+msgstr "Bu maʼlumotlar toʻplami uchun qator qaytmadi"
+
+msgid "No SQL query found"
+msgstr "SQL soʻrov topilmadi"
+
+msgid "No Tags created"
+msgstr "Teg yaratilmagan"
+
+msgid "No temporal columns found"
+msgstr "Vaqt ustunlari topilmadi"
+
+msgid "No time columns"
+msgstr "Vaqt ustuni yoʻq"
+
+msgid "None"
+msgstr "Hech biri"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Not available"
+msgstr "Mavjud emas"
+
+msgid "Not available while editing. Save or discard your changes to export."
+msgstr ""
+"Tahrirlash vaqtida mavjud emas. Eksport qilish uchun oʻzgarishlarni saqlang "
+"yoki bekor qiling."
+
+msgid "Not Contains"
+msgstr "Oʻz ichiga olmaydi"
+
+msgid "Not defined"
+msgstr "Aniqlanmagan"
+
+msgid "Not Equal"
+msgstr "Teng emas"
+
+msgid "Not set"
+msgstr "Belgilanmagan"
+
+msgid "Nothing here yet"
+msgstr "Hozircha boʻsh"
+
+msgid "Notification method"
+msgstr "Xabar yuborish usuli"
+
+msgid "NOV"
+msgstr "NOY"
+
+msgid "November"
+msgstr "Noyabr"
+
+msgid "Now"
+msgstr "Hozir"
+
+msgid "Number format"
+msgstr "Son formati"
+
+msgid "OCT"
+msgstr "OKT"
+
+msgid "October"
+msgstr "Oktabr"
+
+msgid "Offline"
+msgstr "Oflayn"
+
+msgid "offline"
+msgstr "oflayn"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "On dashboards"
+msgstr "Dashbordlarda"
+
+msgid "One or more annotation layers failed loading."
+msgstr "Bir yoki bir nechta izoh qatlami yuklanmadi."
+
+msgid "Oops! An error occurred!"
+msgstr "Xato yuz berdi!"
+
+msgid "Open filters"
+msgstr "Filtrlarni ochish"
+
+msgid "Open in SQL Lab"
+msgstr "SQL Lab da ochish"
+
+msgid "Open in SQL lab"
+msgstr "SQL Lab da ochish"
+
+msgid "Open SQL Lab in a new tab"
+msgstr "SQL Lab ni yangi varaqda ochish"
+
+msgid "Operator"
+msgstr "Operator"
+
+msgid "Options"
+msgstr "Parametrlar"
+
+msgid "Options outside the time range limit are disabled."
+msgstr "Vaqt oraligʻi cheklovidan tashqaridagi variantlar oʻchirilgan."
+
+msgid "or"
+msgstr "yoki"
+
+msgid "Order results by selected columns"
+msgstr "Natijalarni tanlangan ustunlar boʻyicha tartiblash"
+
+msgid "Ordering"
+msgstr "Tartiblash"
+
+msgid "Orientation of filter bar"
+msgstr "Filtr paneli joylashuvi"
+
+msgid "Original value"
+msgstr "Asl qiymat"
+
+msgid "Other"
+msgstr "Boshqa"
+
+msgid "Other color palettes"
+msgstr "Boshqa ranglar palitralari"
+
+msgid "Overwrite"
+msgstr "Ustiga yozish"
+
+msgid "Owner"
+msgstr "Egasi"
+
+#, python-format
+msgid "Owner: %(names)s"
+msgstr "Egasi: %(names)s"
+
+msgid "Owners"
+msgstr "Egalari"
+
+msgid "owners"
+msgstr "egalari"
+
+msgid "Owners are invalid"
+msgstr "Egalar notoʻgʻri koʻrsatilgan"
+
+msgid "Page"
+msgstr "Sahifa"
+
+msgid "Page length"
+msgstr "Sahifa hajmi"
+
+msgid "Page navigation"
+msgstr "Sahifalar boʻylab oʻtish"
+
+msgid "Page not found"
+msgstr "Sahifa topilmadi"
+
+msgid "Page Size:"
+msgstr "Sahifa hajmi:"
+
+msgid "Pandas resample method"
+msgstr "Pandas qayta namunalash usuli"
+
+msgid "Pandas resample rule"
+msgstr "Pandas qayta namunalash qoidasi"
+
+msgid "Partition column"
+msgstr "Boʻlinma ustuni"
+
+msgid "Partition filter mapping"
+msgstr "Boʻlinma filtri moslamasi"
+
+msgid "Password"
+msgstr "Parol"
+
+msgid "Password is required"
+msgstr "Parolni kiritish shart"
+
+msgid "Password:"
+msgstr "Parol:"
+
+msgid "Passwords do not match!"
+msgstr "Parollar mos kelmadi!"
+
+msgid "Paste"
+msgstr "Joylashtirish"
+
+msgid "Pattern"
+msgstr "Andoza"
+
+msgid "pending"
+msgstr "kutilmoqda"
+
+msgid "Percentage change"
+msgstr "Foizli oʻzgarish"
+
+msgid "Percentage metric calculation"
+msgstr "Foizli koʻrsatkichni hisoblash"
+
+msgid "Percentage metrics"
+msgstr "Foizli koʻrsatkichlar"
+
+msgid "Percentages"
+msgstr "Foizlar"
+
+msgid "Periods"
+msgstr "Davrlar"
+
+msgid "Permissions"
+msgstr "Ruxsatlar"
+
+msgid "Person or group that has certified this metric"
+msgstr "Bu koʻrsatkichni tasdiqlagan shaxs yoki guruh"
+
+msgid "Personal info"
+msgstr "Shaxsiy maʼlumotlar"
+
+msgid "Physical"
+msgstr "Fizik"
+
+msgid "Pie Chart"
+msgstr "Doiraviy diagramma"
+
+msgid "Pin Column"
+msgstr "Ustunni mahkamlash"
+
+msgid "Pin Left"
+msgstr "Chapga mahkamlash"
+
+msgid "Pin Right"
+msgstr "Oʻngga mahkamlash"
+
+msgid "Pivot Mode"
+msgstr "Jamlama rejimi"
+
+msgid "Please choose a valid value"
+msgstr "Toʻgʻri qiymat tanlang"
+
+msgid "Please confirm"
+msgstr "Tasdiqlang"
+
+msgid "Please confirm your password"
+msgstr "Parolingizni tasdiqlang"
+
+msgid "Please enter a valid email"
+msgstr "Toʻgʻri email kiriting"
+
+msgid "Please enter your email"
+msgstr "Emailingizni kiriting"
+
+msgid "Please enter your first name"
+msgstr "Ismingizni kiriting"
+
+msgid "Please enter your last name"
+msgstr "Familiyangizni kiriting"
+
+msgid "Please enter your password"
+msgstr "Parolingizni kiriting"
+
+msgid "Please enter your username"
+msgstr "Foydalanuvchi nomingizni kiriting"
+
+msgid "Please fix the following errors"
+msgstr "Quyidagi xatolarni tuzating"
+
+msgid "Please reach out to the Chart Editor for assistance."
+msgid_plural "Please reach out to the Chart Editors for assistance."
+msgstr[0] "Yordam uchun diagramma muharririga murojaat qiling."
+msgstr[1] "Yordam uchun diagramma muharrirlariga murojaat qiling."
+
+msgid "Port"
+msgstr "Port"
+
+msgid "Powered by Apache Superset"
+msgstr "Apache Superset asosida ishlaydi"
+
+msgid "Pre-filter"
+msgstr "Oldindan filtrlash"
+
+msgid "Pre-filter available values"
+msgstr "Mavjud qiymatlarni oldindan filtrlash"
+
+msgid "Predictive Analytics"
+msgstr "Bashoratli tahlil"
+
+msgid "Preparing dashboard Excel export…"
+msgstr "Dashbordning Excel eksporti tayyorlanmoqda…"
+
+msgid "Preparing export…"
+msgstr "Eksport tayyorlanmoqda…"
+
+msgid "Preview"
+msgstr "Oldindan koʻrish"
+
+msgid "Previous"
+msgstr "Oldingi"
+
+msgid "previous calendar month"
+msgstr "oldingi kalendar oy"
+
+msgid "previous calendar quarter"
+msgstr "oldingi kalendar chorak"
+
+msgid "previous calendar week"
+msgstr "oldingi kalendar hafta"
+
+msgid "previous calendar year"
+msgstr "oldingi kalendar yil"
+
+msgid "Proceed"
+msgstr "Davom etish"
+
+#, python-format
+msgid "Processing export for %s"
+msgstr "%s eksporti tayyorlanmoqda"
+
+msgid "Processing export..."
+msgstr "Eksport tayyorlanmoqda..."
+
+msgid "Published"
+msgstr "Eʼlon qilingan"
+
+msgid "Quarter"
+msgstr "Chorak"
+
+msgid "quarter"
+msgstr "chorak"
+
+msgid "quarter to date"
+msgstr "chorak boshidan"
+
+#, python-format
+msgid "Quarters %s"
+msgstr "Chorak %s"
+
+msgid "Queries"
+msgstr "Soʻrovlar"
+
+msgid "Query"
+msgstr "Soʻrov"
+
+msgid "query"
+msgstr "soʻrov"
+
+#, python-format
+msgid "Query %s: %s"
+msgstr "Soʻrov %s: %s"
+
+msgid "Query History"
+msgstr "Soʻrovlar tarixi"
+
+msgid "Query history"
+msgstr "Soʻrovlar tarixi"
+
+msgid "Query inspector"
+msgstr "Soʻrov tafsilotlari"
+
+msgid "Query mode"
+msgstr "Soʻrov rejimi"
+
+msgid "Query preview"
+msgstr "Soʻrovni oldindan koʻrish"
+
+msgid "Radar Chart"
+msgstr "Radar diagrammasi"
+
+msgid "Range filter"
+msgstr "Oraliq filtri"
+
+msgid "Range not applied. Correct the highlighted dates."
+msgstr "Oraliq qoʻllanmadi. Belgilangan sanalarni toʻgʻrilang."
+
+msgid "Range Type"
+msgstr "Oraliq turi"
+
+msgid "Range type"
+msgstr "Oraliq turi"
+
+msgid "Ratio"
+msgstr "Nisbat"
+
+msgid "Recently Archived"
+msgstr "Yaqinda arxivlangan"
+
+msgid "Recently modified"
+msgstr "Yaqinda oʻzgartirilgan"
+
+msgid "Recents"
+msgstr "Yaqinda ochilganlar"
+
+msgid "Recipients are separated by \",\" or \";\""
+msgstr "Qabul qiluvchilar “,” yoki “;” bilan ajratiladi"
+
+msgid "Red for increase, green for decrease"
+msgstr "Oʻsish qizil, kamayish yashil"
+
+msgid "Redo the action"
+msgstr "Amalni qayta bajarish"
+
+msgid "Refresh dashboard"
+msgstr "Dashbordni yangilash"
+
+msgid "Refresh frequency"
+msgstr "Yangilash chastotasi"
+
+msgid "Refresh interval"
+msgstr "Yangilash oraligʻi"
+
+msgid "Refresh interval saved"
+msgstr "Yangilash oraligʻi saqlandi"
+
+msgid "Refresh settings"
+msgstr "Yangilash sozlamalari"
+
+msgid "Refresh table schema"
+msgstr "Jadval sxemasini yangilash"
+
+msgid "Refreshing charts"
+msgstr "Diagrammalar yangilanmoqda"
+
+msgid "Register"
+msgstr "Roʻyxatdan oʻtish"
+
+msgid "Registration date"
+msgstr "Roʻyxatdan oʻtgan sana"
+
+msgid "Registration successful"
+msgstr "Roʻyxatdan oʻtdingiz"
+
+msgid "Regular"
+msgstr "Oddiy"
+
+msgid "Relative Date/Time"
+msgstr "Nisbiy sana/vaqt"
+
+msgid "Relative period"
+msgstr "Nisbiy davr"
+
+msgid "Relative quantity"
+msgstr "Nisbiy miqdor"
+
+msgid "Reload"
+msgstr "Qayta yuklash"
+
+msgid "Remove color mapping"
+msgstr "Rang moslamasini olib tashlash"
+
+msgid "Remove cross-filter"
+msgstr "Kross-filtrni olib tashlash"
+
+msgid "Remove filter"
+msgstr "Filtrni olib tashlash"
+
+msgid "Remove from favorites"
+msgstr "Sevimlilardan olib tashlash"
+
+msgid "Rename tab"
+msgstr "Varaq nomini oʻzgartirish"
+
+msgid "Render columns in HTML format"
+msgstr "Ustunlarni HTML formatida koʻrsatish"
+
+msgid ""
+"Renders table cells as HTML when applicable. For example, HTML <a> tags will "
+"be rendered as hyperlinks."
+msgstr ""
+"Imkon boʻlganda jadval kataklarini HTML sifatida koʻrsatadi. Masalan, HTML "
+"<a> teglari giperhavola boʻlib chiqadi."
+
+msgid "Replace"
+msgstr "Almashtirish"
+
+msgid "Report"
+msgstr "Hisobot"
+
+msgid "report"
+msgstr "hisobot"
+
+msgid "Report a bug"
+msgstr "Xato haqida xabar berish"
+
+msgid "Report Name"
+msgstr "Hisobot nomi"
+
+msgid "Report updated"
+msgstr "Hisobot yangilandi"
+
+msgid "Reports"
+msgstr "Hisobotlar"
+
+msgid "reports"
+msgstr "hisobotlar"
+
+msgid "Request Access"
+msgstr "Kirish huquqini soʻrash"
+
+msgid "Request timed out"
+msgstr "Soʻrovni kutish vaqti tugadi"
+
+msgid "Required"
+msgstr "Majburiy"
+
+msgid "Resample"
+msgstr "Qayta namunalash"
+
+msgid "Reselect saved filter values"
+msgstr "Saqlangan filtr qiymatlarini qayta tanlang"
+
+msgid "Reset"
+msgstr "Asliga qaytarish"
+
+msgid "Reset and reselect values"
+msgstr "Asliga qaytarib, qiymatlarni qayta tanlash"
+
+msgid "Reset Columns"
+msgstr "Ustunlarni asliga qaytarish"
+
+msgid "Reset columns"
+msgstr "Ustunlarni asliga qaytarish"
+
+msgid "Reset my password"
+msgstr "Parolimni almashtirish"
+
+msgid "Reset password"
+msgstr "Parolni almashtirish"
+
+msgid "Resize"
+msgstr "Oʻlchamini oʻzgartirish"
+
+msgid "Restore default values"
+msgstr "Standart qiymatlarni tiklash"
+
+msgid "Restore filter"
+msgstr "Filtrni tiklash"
+
+msgid "Restore this version"
+msgstr "Bu versiyani tiklash"
+
+msgid "Results"
+msgstr "Natijalar"
+
+#, python-format
+msgid "Results %s"
+msgstr "Natijalar %s"
+
+msgid "Retry"
+msgstr "Qayta urinish"
+
+msgid "Retry filter"
+msgstr "Filtrni qayta yuklash"
+
+msgid "Return to specific datetime."
+msgstr "Aniq sana va vaqtga qaytaradi."
+
+msgid "Right"
+msgstr "Oʻng"
+
+msgid "Right-click on a dimension value to drill to detail by that value."
+msgstr ""
+"Qiymat boʻyicha tafsilotlarni ochish uchun kesim qiymatini sichqonchaning "
+"oʻng tugmasi bilan bosing."
+
+msgid "Role"
+msgstr "Rol"
+
+msgid "Roles"
+msgstr "Rollar"
+
+msgid "Row"
+msgstr "Qator"
+
+msgid "Row height"
+msgstr "Qator balandligi"
+
+msgid "Row Level Security"
+msgstr "Qator darajasidagi xavfsizlik"
+
+msgid "Row limit"
+msgstr "Qatorlar chegarasi"
+
+msgid "Rows"
+msgstr "Qatorlar"
+
+msgid "Rows per page, 0 means no pagination"
+msgstr "Sahifadagi qatorlar soni, 0 – sahifalarga boʻlmaslik"
+
+msgid "Rule"
+msgstr "Qoida"
+
+msgid "Run a new query using the \"Update chart\" button or"
+msgstr "“Diagrammani yangilash” tugmasi orqali yangi soʻrov yuboring yoki"
+
+msgid "Run query"
+msgstr "Soʻrovni bajarish"
+
+msgid "Running"
+msgstr "Bajarilmoqda"
+
+msgid "running"
+msgstr "bajarilmoqda"
+
+msgid "Samples"
+msgstr "Namuna qatorlar"
+
+msgid "Sankey Chart"
+msgstr "Sankey diagrammasi"
+
+msgid "SAT"
+msgstr "SHAN"
+
+msgid "Saturday"
+msgstr "Shanba"
+
+msgid "Save"
+msgstr "Saqlash"
+
+msgid "Save & Explore"
+msgstr "Saqlash va tahlil qilish"
+
+msgid "Save as"
+msgstr "Boshqa nom bilan saqlash"
+
+msgid "Save as dataset"
+msgstr "Maʼlumotlar toʻplami sifatida saqlash"
+
+msgid "Save as new"
+msgstr "Yangi sifatida saqlash"
+
+msgid "Save as:"
+msgstr "Boshqa nom bilan saqlash:"
+
+msgid "Save changes"
+msgstr "Oʻzgarishlarni saqlash"
+
+msgid "Save changes to your dashboard?"
+msgstr "Dashborddagi oʻzgarishlar saqlansinmi?"
+
+msgid "Save chart"
+msgstr "Diagrammani saqlash"
+
+msgid "Save dashboard"
+msgstr "Dashbordni saqlash"
+
+msgid "Save for this session"
+msgstr "Shu seans uchun saqlash"
+
+msgid "Save or Overwrite Dataset"
+msgstr "Maʼlumotlar toʻplamini saqlash yoki ustiga yozish"
+
+msgid "Save query"
+msgstr "Soʻrovni saqlash"
+
+msgid "Save the dataset before validating against data."
+msgstr "Maʼlumotlar bilan tekshirishdan oldin toʻplamni saqlang."
+
+msgid "Save this query as a virtual dataset to continue exploring"
+msgstr ""
+"Tahlilni davom ettirish uchun bu soʻrovni virtual maʼlumotlar toʻplami "
+"sifatida saqlang"
+
+msgid "Saved"
+msgstr "Saqlangan"
+
+msgid "Saved Queries"
+msgstr "Saqlangan soʻrovlar"
+
+msgid "Saved queries"
+msgstr "Saqlangan soʻrovlar"
+
+msgid "Saving..."
+msgstr "Saqlanmoqda..."
+
+msgid "Schedule"
+msgstr "Reja"
+
+msgid "Schedule a new email report"
+msgstr "Yangi email hisobotini rejalashtirish"
+
+msgid "Schedule type"
+msgstr "Reja turi"
+
+msgid "Scheduled"
+msgstr "Rejalashtirilgan"
+
+msgid "Schema"
+msgstr "Sxema"
+
+msgid "Scope"
+msgstr "Qamrov"
+
+msgid "Scoping"
+msgstr "Qamrov"
+
+msgid "Screenshot width"
+msgstr "Skrinshot kengligi"
+
+msgid "Search"
+msgstr "Qidirish"
+
+#, python-format
+msgid "Search %s record"
+msgid_plural "Search %s records"
+msgstr[0] "%s ta yozuvdan qidirish"
+msgstr[1] "%s ta yozuvdan qidirish"
+
+#, python-format
+msgid "Search %s records"
+msgstr "%s ta yozuvdan qidirish"
+
+msgid "Search / Filter"
+msgstr "Qidirish / filtrlash"
+
+msgid "Search all metrics & columns"
+msgstr "Barcha koʻrsatkich va ustunlardan qidirish"
+
+msgid "Search box"
+msgstr "Qidiruv maydoni"
+
+msgid "Search by"
+msgstr "Qidirish mezoni"
+
+msgid "Search columns"
+msgstr "Ustunlarni qidirish"
+
+msgid "Search columns..."
+msgstr "Ustunlarni qidirish..."
+
+msgid "Search Dashboards"
+msgstr "Dashbordlarni qidirish"
+
+msgid "Search editors"
+msgstr "Muharrirlarni qidirish"
+
+msgid "Search in filters"
+msgstr "Filtrlardan qidirish"
+
+msgid "Search owners"
+msgstr "Egalarni qidirish"
+
+msgid "Search roles"
+msgstr "Rollarni qidirish"
+
+msgid "Search tags"
+msgstr "Teglarni qidirish"
+
+msgid "Search viewers"
+msgstr "Koʻruvchilarni qidirish"
+
+msgid "Search..."
+msgstr "Qidirish..."
+
+msgid "Second"
+msgstr "Soniya"
+
+msgid "seconds"
+msgstr "soniya"
+
+#, python-format
+msgid "Seconds %s"
+msgstr "Soniya %s"
+
+msgid "Security"
+msgstr "Xavfsizlik"
+
+#, python-format
+msgid "See all %(tableName)s"
+msgstr "%(tableName)s ni toʻliq koʻrish"
+
+msgid "See less"
+msgstr "Kamroq koʻrsatish"
+
+msgid "See more"
+msgstr "Koʻproq koʻrsatish"
+
+msgid "Select"
+msgstr "Tanlash"
+
+#, python-format
+msgid "Select %s or type to search %s"
+msgstr "%s ni tanlang yoki %s ichidan qidirish uchun yozing"
+
+msgid "Select ..."
+msgstr "Tanlang ..."
+
+msgid "Select a column"
+msgstr "Ustunni tanlang"
+
+msgid "Select a CSS template"
+msgstr "CSS shablonini tanlang"
+
+msgid "Select a dataset"
+msgstr "Maʼlumotlar toʻplamini tanlang"
+
+msgid "Select a dimension"
+msgstr "Kesimni tanlang"
+
+msgid "Select a tab"
+msgstr "Varaqni tanlang"
+
+msgid "Select a theme"
+msgstr "Mavzuni tanlang"
+
+msgid "Select a time range within this dashboard's limits."
+msgstr "Bu dashbord cheklovlari doirasida vaqt oraligʻini tanlang."
+
+msgid "Select All"
+msgstr "Hammasini tanlash"
+
+msgid "Select all"
+msgstr "Hammasini tanlash"
+
+msgid "Select catalog or type to search catalogs"
+msgstr "Katalogni tanlang yoki qidirish uchun yozing"
+
+msgid "Select chart"
+msgstr "Diagrammani tanlang"
+
+msgid "Select charts"
+msgstr "Diagrammalarni tanlang"
+
+msgid "Select color scheme"
+msgstr "Ranglar sxemasini tanlang"
+
+msgid "Select column"
+msgstr "Ustunni tanlang"
+
+msgid ""
+"Select columns that will be displayed in the table. You can multiselect "
+"columns."
+msgstr ""
+"Jadvalda koʻrsatiladigan ustunlarni tanlang. Bir nechtasini tanlash mumkin."
+
+msgid "Select dashboards"
+msgstr "Dashbordlarni tanlang"
+
+msgid "Select Database and Schema"
+msgstr "Maʼlumotlar bazasi va sxemani tanlang"
+
+msgid "Select database or type to search databases"
+msgstr "Maʼlumotlar bazasini tanlang yoki qidirish uchun yozing"
+
+msgid "Select editors"
+msgstr "Muharrirlarni tanlang"
+
+msgid "Select Filter"
+msgstr "Filtrni tanlang"
+
+msgid "Select filter"
+msgstr "Filtrni tanlang"
+
+msgid "Select format"
+msgstr "Formatni tanlang"
+
+msgid "Select owners"
+msgstr "Egalarni tanlang"
+
+msgid "Select page size"
+msgstr "Sahifa hajmini tanlang"
+
+msgid "Select roles"
+msgstr "Rollarni tanlang"
+
+msgid "Select schema"
+msgstr "Sxemani tanlang"
+
+msgid "Select schema or type to search schemas"
+msgstr "Sxemani tanlang yoki qidirish uchun yozing"
+
+msgid "Select scheme"
+msgstr "Ranglar sxemasini tanlang"
+
+msgid "Select table or type to search tables"
+msgstr "Jadvalni tanlang yoki qidirish uchun yozing"
+
+msgid "Select Tags"
+msgstr "Teglarni tanlang"
+
+msgid "Select users"
+msgstr "Foydalanuvchilarni tanlang"
+
+msgid "Select Value"
+msgstr "Qiymatni tanlang"
+
+msgid "Selected"
+msgstr "Tanlangan"
+
+msgid "Semantic Layer"
+msgstr "Semantik qatlam"
+
+msgid "Semantic View"
+msgstr "Semantik koʻrinish"
+
+msgid "SEP"
+msgstr "SEN"
+
+msgid "September"
+msgstr "Sentabr"
+
+msgid "Sequential"
+msgstr "Ketma-ket"
+
+msgid "Series limit"
+msgstr "Seriyalar chegarasi"
+
+msgid "Server Page Length"
+msgstr "Server sahifasi hajmi"
+
+msgid "Server pagination"
+msgstr "Server tomonida sahifalash"
+
+msgid "Set auto-refresh"
+msgstr "Avtomatik yangilashni sozlash"
+
+msgid "Set filter mapping"
+msgstr "Filtr moslamasini sozlash"
+
+msgid "Set up an email report"
+msgstr "Email hisobotini sozlash"
+
+msgid "Settings"
+msgstr "Sozlamalar"
+
+msgid "Share"
+msgstr "Ulashish"
+
+msgid "Share canvas"
+msgstr "Kanvasni ulashish"
+
+msgid "Share chart by email"
+msgstr "Diagrammani email orqali ulashish"
+
+msgid "Share permalink by email"
+msgstr "Doimiy havolani email orqali ulashish"
+
+msgid "Show"
+msgstr "Koʻrsatish"
+
+#, python-format
+msgid "Show %s entries"
+msgstr "%s ta yozuvni koʻrsatish"
+
+msgid "Show cell bars for all columns"
+msgstr "Barcha ustunlarda katak ustunchalarini koʻrsatish"
+
+msgid "Show chart description"
+msgstr "Diagramma tavsifini koʻrsatish"
+
+msgid "Show columns total"
+msgstr "Ustunlar jamini koʻrsatish"
+
+msgid "Show CREATE VIEW statement"
+msgstr "CREATE VIEW buyrugʻini koʻrsatish"
+
+msgid "Show empty columns"
+msgstr "Boʻsh ustunlarni koʻrsatish"
+
+msgid "Show entries per page"
+msgstr "Sahifadagi yozuvlar soni"
+
+msgid "Show info tooltip"
+msgstr "Maʼlumot maslahatini koʻrsatish"
+
+msgid "Show only my charts"
+msgstr "Faqat mening diagrammalarim"
+
+msgid "Show password."
+msgstr "Parolni koʻrsatish."
+
+msgid "Show rows total"
+msgstr "Qatorlar jamini koʻrsatish"
+
+msgid "Show summary"
+msgstr "Yakuniy qatorni koʻrsatish"
+
+msgid ""
+"Show total aggregations of selected metrics. Note that row limit does not "
+"apply to the result."
+msgstr ""
+"Tanlangan koʻrsatkichlarning umumiy jamini koʻrsatadi. Qatorlar chegarasi "
+"natijaga taʼsir qilmaydi."
+
+msgid "Sign in"
+msgstr "Kirish"
+
+msgid "Sign in with"
+msgstr "Kirish usuli:"
+
+msgid "Simple"
+msgstr "Oddiy"
+
+msgid "Single Value"
+msgstr "Bitta qiymat"
+
+msgid "Single value"
+msgstr "Bitta qiymat"
+
+msgid "Small"
+msgstr "Kichik"
+
+msgid "Solid"
+msgstr "Yaxlit"
+
+msgid "Solid background"
+msgstr "Yaxlit fon"
+
+msgid "Some required filters on other tabs have values and will not be cleared"
+msgstr ""
+"Boshqa varaqlardagi ayrim majburiy filtrlarda qiymat bor, ular tozalanmaydi"
+
+msgid "Some roles do not exist"
+msgstr "Ayrim rollar mavjud emas"
+
+msgid "Something went wrong."
+msgstr "Nimadir xato ketdi."
+
+msgid "Sorry, an error occurred"
+msgstr "Kechirasiz, xato yuz berdi"
+
+msgid "Sorry, an unknown error occurred"
+msgstr "Kechirasiz, nomaʼlum xato yuz berdi"
+
+msgid "Sorry, an unknown error occurred."
+msgstr "Kechirasiz, nomaʼlum xato yuz berdi."
+
+msgid "Sorry, something went wrong. Try again later."
+msgstr "Kechirasiz, nimadir xato ketdi. Keyinroq qayta urinib koʻring."
+
+msgid "Sorry, your browser does not support copying."
+msgstr "Kechirasiz, brauzeringiz nusxalashni qoʻllab-quvvatlamaydi."
+
+msgid "Sort"
+msgstr "Saralash"
+
+msgid "Sort Ascending"
+msgstr "Oʻsish boʻyicha saralash"
+
+msgid "Sort ascending"
+msgstr "Oʻsish boʻyicha saralash"
+
+msgid "Sort by"
+msgstr "Saralash"
+
+#, python-format
+msgid "Sort by %s"
+msgstr "%s boʻyicha saralash"
+
+msgid "Sort Descending"
+msgstr "Kamayish boʻyicha saralash"
+
+msgid "Sort descending"
+msgstr "Kamayish boʻyicha saralash"
+
+msgid "Sort filter values"
+msgstr "Filtr qiymatlarini saralash"
+
+msgid "Sort Metric"
+msgstr "Saralash koʻrsatkichi"
+
+msgid "Sort metric"
+msgstr "Saralash koʻrsatkichi"
+
+msgid "Sort order"
+msgstr "Saralash tartibi"
+
+msgid "Sort query by"
+msgstr "Soʻrovni saralash"
+
+msgid "Sort type"
+msgstr "Saralash turi"
+
+msgid "Source"
+msgstr "Manba"
+
+msgid "Specific Date/Time"
+msgstr "Aniq sana/vaqt"
+
+msgid "SQL"
+msgstr "SQL"
+
+msgid "SQL expression"
+msgstr "SQL ifoda"
+
+msgid "SQL Lab"
+msgstr "SQL Lab"
+
+msgid "SQL Lab queries"
+msgstr "SQL Lab soʻrovlari"
+
+msgid "SQL Query"
+msgstr "SQL soʻrov"
+
+msgid "SQL query"
+msgstr "SQL soʻrov"
+
+msgid "Start (inclusive)"
+msgstr "Boshlanish (kiritilgan holda)"
+
+msgid "Start date included in time range"
+msgstr "Boshlanish sanasi vaqt oraligʻiga kiradi"
+
+msgid "Started"
+msgstr "Boshlangan"
+
+msgid "Starts With"
+msgstr "Shu bilan boshlanadi"
+
+msgid "Starts with (ILIKE x%)"
+msgstr "Shu bilan boshlanadi (ILIKE x%)"
+
+msgid "State"
+msgstr "Holat"
+
+msgid "Status"
+msgstr "Holat"
+
+msgid "Status: Draft"
+msgstr "Holat: qoralama"
+
+msgid "Status: Published"
+msgstr "Holat: eʼlon qilingan"
+
+#, python-format
+msgid "STEP %(stepCurr)s OF %(stepLast)s"
+msgstr "QADAM %(stepCurr)s / %(stepLast)s"
+
+msgid "Stop"
+msgstr "Toʻxtatish"
+
+msgid "Stop query"
+msgstr "Soʻrovni toʻxtatish"
+
+msgid "Style"
+msgstr "Uslub"
+
+msgid "Styling"
+msgstr "Uslub"
+
+msgid "Subjects"
+msgstr "Subyektlar"
+
+msgid "Subtotal"
+msgstr "Oraliq jami"
+
+msgid "Success"
+msgstr "Muvaffaqiyatli"
+
+msgid "success"
+msgstr "muvaffaqiyatli"
+
+msgid "Successfully changed dataset!"
+msgstr "Maʼlumotlar toʻplami almashtirildi!"
+
+msgid "Sum"
+msgstr "Yigʻindi"
+
+msgid "sum"
+msgstr "yigʻindi"
+
+msgid "Summary"
+msgstr "Xulosa"
+
+msgid "Summary aggregation"
+msgstr "Yakuniy jamlash"
+
+msgid "SUN"
+msgstr "YAK"
+
+msgid "Sunday"
+msgstr "Yakshanba"
+
+msgid "Superset Chart"
+msgstr "Superset diagrammasi"
+
+msgid "Superset chart"
+msgstr "Superset diagrammasi"
+
+#, python-format
+msgid "Swap %s"
+msgstr "%s ni almashtirish"
+
+msgid "Swap dataset"
+msgstr "Maʼlumotlar toʻplamini almashtirish"
+
+msgid "Syntax"
+msgstr "Sintaksis"
+
+msgid "System"
+msgstr "Tizim"
+
+msgid "Tab name"
+msgstr "Varaq nomi"
+
+msgid "Tab settings"
+msgstr "Varaq sozlamalari"
+
+msgid "Tab title"
+msgstr "Varaq sarlavhasi"
+
+msgid "Table"
+msgstr "Jadval"
+
+msgid "Table columns"
+msgstr "Jadval ustunlari"
+
+msgid "TABLES"
+msgstr "JADVALLAR"
+
+msgid "Tables"
+msgstr "Jadvallar"
+
+msgid "Tabs"
+msgstr "Varaqlar"
+
+msgid "Tabular"
+msgstr "Jadval koʻrinishida"
+
+msgid "Tag"
+msgstr "Teg"
+
+msgid "tag"
+msgstr "teg"
+
+msgid "Tag created"
+msgstr "Teg yaratildi"
+
+msgid "Tag name"
+msgstr "Teg nomi"
+
+msgid "Tag updated"
+msgstr "Teg yangilandi"
+
+msgid "Tags"
+msgstr "Teglar"
+
+msgid "tags"
+msgstr "teglar"
+
+msgid "Target value"
+msgstr "Maqsad qiymati"
+
+msgid "Template parameters"
+msgstr "Shablon parametrlari"
+
+msgid "Text / Markdown"
+msgstr "Matn / Markdown"
+
+msgid "Text embedded in email"
+msgstr "Emailga joylangan matn"
+
+msgid ""
+"The changes needed changed since you reviewed them. No changes are needed any"
+" more."
+msgstr ""
+"Kerakli oʻzgarishlar siz koʻrib chiqqaningizdan keyin yangilandi. Endi hech "
+"narsani oʻzgartirish shart emas."
+
+msgid ""
+"The changes needed changed since you reviewed them. Review the new list."
+msgstr ""
+"Kerakli oʻzgarishlar siz koʻrib chiqqaningizdan keyin yangilandi. Yangi "
+"roʻyxatni koʻrib chiqing."
+
+msgid ""
+"The chart data is too large to download. Please try reducing the date range, "
+"limiting rows, or using fewer columns."
+msgstr ""
+"Diagramma maʼlumotlari yuklab olish uchun juda katta. Sana oraligʻini "
+"qisqartiring, qatorlarni cheklang yoki kamroq ustun tanlang."
+
+msgid ""
+"The columns allowed for this control are no longer in the dataset. Ask the "
+"dashboard owner to update it."
+msgstr ""
+"Bu boshqaruv uchun ruxsat etilgan ustunlar endi maʼlumotlar toʻplamida yoʻq. "
+"Dashbord egasidan yangilashni soʻrang."
+
+msgid "The dashboard has been saved"
+msgstr "Dashbord saqlandi"
+
+msgid "The dataset associated with this chart no longer exists"
+msgstr "Bu diagrammaga bogʻlangan maʼlumotlar toʻplami endi mavjud emas"
+
+msgid "The dataset has been saved"
+msgstr "Maʼlumotlar toʻplami saqlandi"
+
+msgid "The datasource couldn't be loaded"
+msgstr "Maʼlumot manbaini yuklab boʻlmadi"
+
+msgid "The display name of your dashboard"
+msgstr "Dashbordingizning koʻrinadigan nomi"
+
+msgid ""
+"The filters from the link you opened could not be loaded, so this link shares"
+" the default view."
+msgstr ""
+"Siz ochgan havoladagi filtrlarni yuklab boʻlmadi, shuning uchun bu havola "
+"standart koʻrinishni ulashadi."
+
+msgid "The report has been created"
+msgstr "Hisobot yaratildi"
+
+msgid "Theme"
+msgstr "Mavzu"
+
+msgid "theme"
+msgstr "mavzu"
+
+msgid "Themes"
+msgstr "Mavzular"
+
+msgid "There are no components added to this tab"
+msgstr "Bu varaqqa komponent qoʻshilmagan"
+
+msgid "There are unsaved changes."
+msgstr "Saqlanmagan oʻzgarishlar bor."
+
+msgid "There was an error fetching dataset"
+msgstr "Maʼlumotlar toʻplamini olishda xato yuz berdi"
+
+msgid "There was an error loading the chart data"
+msgstr "Diagramma maʼlumotlarini yuklashda xato yuz berdi"
+
+#, python-format
+msgid "There was an issue archiving the selected dashboards: %s"
+msgstr "Tanlangan dashbordlarni arxivlashda muammo yuz berdi: %s"
+
+#, python-format
+msgid "There was an issue deleting %s"
+msgstr "%s ni oʻchirishda muammo yuz berdi"
+
+#, python-format
+msgid "There was an issue deleting %s: %s"
+msgstr "%s ni oʻchirishda muammo yuz berdi: %s"
+
+#, python-format
+msgid "There was an issue deleting the selected dashboards: %s"
+msgstr "Tanlangan dashbordlarni oʻchirishda muammo yuz berdi: %s"
+
+msgid "There was an issue exporting the selected charts"
+msgstr "Tanlangan diagrammalarni eksport qilishda muammo yuz berdi"
+
+msgid "There was an issue exporting the selected dashboards"
+msgstr "Tanlangan dashbordlarni eksport qilishda muammo yuz berdi"
+
+#, python-format
+msgid "There was an issue fetching your chart: %s"
+msgstr "Diagrammangizni olishda muammo yuz berdi: %s"
+
+#, python-format
+msgid "There was an issue fetching your dashboards: %s"
+msgstr "Dashbordlaringizni olishda muammo yuz berdi: %s"
+
+#, python-format
+msgid "There was an issue fetching your recent activity: %s"
+msgstr "Soʻnggi faolligingizni olishda muammo yuz berdi: %s"
+
+#, python-format
+msgid "There was an issue fetching your saved queries: %s"
+msgstr "Saqlangan soʻrovlaringizni olishda muammo yuz berdi: %s"
+
+#, python-format
+msgid "This action will permanently delete %s."
+msgstr "Bu amal %s ni butunlay oʻchiradi."
+
+msgid "This action will permanently delete the saved query."
+msgstr "Bu amal saqlangan soʻrovni butunlay oʻchiradi."
+
+msgid ""
+"This chart applies cross-filters to charts whose datasets contain columns "
+"with the same name."
+msgstr ""
+"Bu diagramma kross-filtrlarni maʼlumotlar toʻplamida xuddi shu nomli ustun "
+"bor diagrammalarga qoʻllaydi."
+
+msgid "This chart's cross-filtering scope doesn't include any other charts."
+msgstr "Bu diagrammaning kross-filtr qamrovida boshqa diagramma yoʻq."
+
+msgid "This dashboard is now hidden"
+msgstr "Bu dashbord endi yashirin"
+
+msgid "This dashboard is now published"
+msgstr "Bu dashbord endi eʼlon qilingan"
+
+msgid "this dashboard is unavailable or you no longer have access."
+msgstr "bu dashbord mavjud emas yoki sizda endi unga kirish huquqi yoʻq."
+
+msgid "This dashboard was saved successfully."
+msgstr "Dashbord saqlandi."
+
+msgid "This filter isn't applied to any charts yet"
+msgstr "Bu filtr hali hech qaysi diagrammaga qoʻllanmagan"
+
+#, python-format
+msgid "This filter needs a value before the changes can be applied: %s"
+msgid_plural "These filters need a value before the changes can be applied: %s"
+msgstr[0] "Oʻzgarishlarni qoʻllash uchun bu filtrga qiymat kerak: %s"
+msgstr[1] "Oʻzgarishlarni qoʻllash uchun bu filtrlarga qiymat kerak: %s"
+
+msgid "This may be triggered by:"
+msgstr "Buni quyidagilar keltirib chiqargan boʻlishi mumkin:"
+
+#, python-format
+msgid "This metric might be incompatible with current %s"
+msgstr "Bu koʻrsatkich joriy %s bilan mos kelmasligi mumkin"
+
+msgid ""
+"This saved filter state predates the member-ID format. Reset it and "
+"explicitly choose its values again."
+msgstr ""
+"Filtrning bu saqlangan holati eski ID formatida. Uni asliga qaytaring va "
+"qiymatlarni qayta tanlang."
+
+msgid "This semantic view does not support server pagination."
+msgstr ""
+"Bu semantik koʻrinish server tomonida sahifalashni qoʻllab-quvvatlamaydi."
+
+msgid "This table already has a dataset"
+msgstr "Bu jadvalda maʼlumotlar toʻplami allaqachon bor"
+
+msgid "This time range is empty. Choose an end time later than the start time."
+msgstr ""
+"Bu vaqt oraligʻi boʻsh. Boshlanish vaqtidan keyingi tugash vaqtini tanlang."
+
+msgid "This visualization type does not support cross-filtering."
+msgstr "Bu vizuallashtirish turi kross-filtrni qoʻllab-quvvatlamaydi."
+
+msgid "Threshold"
+msgstr "Chegara qiymat"
+
+msgid "THU"
+msgstr "PAY"
+
+msgid "Thumbnails"
+msgstr "Kichik rasmlar"
+
+msgid "Thursday"
+msgstr "Payshanba"
+
+msgid "Time"
+msgstr "Vaqt"
+
+msgid "Time column"
+msgstr "Vaqt ustuni"
+
+msgid "Time comparison"
+msgstr "Vaqt boʻyicha taqqoslash"
+
+msgid "Time filter"
+msgstr "Vaqt filtri"
+
+msgid "Time Grain"
+msgstr "Vaqt birligi"
+
+msgid "Time grain"
+msgstr "Vaqt birligi"
+
+msgid "Time Range"
+msgstr "Vaqt oraligʻi"
+
+msgid "Time range"
+msgstr "Vaqt oraligʻi"
+
+msgid "Time range could not be checked."
+msgstr "Vaqt oraligʻini tekshirib boʻlmadi."
+
+msgid "Time range limits"
+msgstr "Vaqt oraligʻi cheklovlari"
+
+msgid ""
+"Time range limits could not be loaded. Queries are paused to protect the "
+"database."
+msgstr ""
+"Vaqt oraligʻi cheklovlarini yuklab boʻlmadi. Maʼlumotlar bazasini himoya "
+"qilish uchun soʻrovlar toʻxtatib turildi."
+
+msgid "Time shift"
+msgstr "Vaqt siljishi"
+
+msgid "Timeout error"
+msgstr "Kutish vaqti tugadi"
+
+#, python-format
+msgid "Times in %(timezone)s."
+msgstr "Vaqtlar %(timezone)s boʻyicha."
+
+msgid "Timestamp format"
+msgstr "Vaqt belgisi formati"
+
+msgid "Timezone"
+msgstr "Vaqt mintaqasi"
+
+msgid "Timezone selector"
+msgstr "Vaqt mintaqasini tanlash"
+
+msgid "Tiny"
+msgstr "Juda kichik"
+
+msgid "Title"
+msgstr "Sarlavha"
+
+msgid "Title is required"
+msgstr "Sarlavhani kiritish shart"
+
+msgid "To entire row"
+msgstr "Butun qatorga"
+
+msgid "To text color"
+msgstr "Matn rangiga"
+
+msgid "Tool Panel"
+msgstr "Asboblar paneli"
+
+msgid "Top"
+msgstr "Yuqori"
+
+msgid "Total"
+msgstr "Jami"
+
+#, python-format
+msgid "Total (%(aggregatorName)s)"
+msgstr "Jami (%(aggregatorName)s)"
+
+msgid "Transparent"
+msgstr "Shaffof"
+
+msgid "Transparent background"
+msgstr "Shaffof fon"
+
+msgid "Tree Chart"
+msgstr "Daraxtsimon diagramma"
+
+msgid "Trend colors"
+msgstr "Trend ranglari"
+
+msgid "Truncate Metric"
+msgstr "Koʻrsatkich nomini qisqartirish"
+
+msgid ""
+"Truncates the specified date to the accuracy specified by the date unit."
+msgstr "Koʻrsatilgan sanani tanlangan sana birligi aniqligigacha qisqartiradi."
+
+msgid "Try again"
+msgstr "Qayta urinib koʻring"
+
+msgid "Try different criteria to display results."
+msgstr "Natijalarni koʻrish uchun boshqa shartlarni sinab koʻring."
+
+msgid "TUE"
+msgstr "SESH"
+
+msgid "Tuesday"
+msgstr "Seshanba"
+
+msgid "Turn off server pagination"
+msgstr "Server tomonida sahifalashni oʻchirish"
+
+msgid "Type"
+msgstr "Turi"
+
+#, python-format
+msgid "Type \"%s\" to confirm"
+msgstr "Tasdiqlash uchun “%s” deb yozing"
+
+msgid "Type a value"
+msgstr "Qiymat kiriting"
+
+msgid "Type is required"
+msgstr "Turini tanlash shart"
+
+msgid "UI Configuration"
+msgstr "Interfeys sozlamalari"
+
+msgid "Unable to generate download payload"
+msgstr "Yuklab olish maʼlumotlarini tayyorlab boʻlmadi"
+
+msgid "Unable to load dashboard"
+msgstr "Dashbordni yuklab boʻlmadi"
+
+msgid "Undefined"
+msgstr "Aniqlanmagan"
+
+msgid "Undo"
+msgstr "Ortga qaytarish"
+
+msgid "Undo the action"
+msgstr "Amalni ortga qaytarish"
+
+msgid "Undo?"
+msgstr "Ortga qaytarilsinmi?"
+
+msgid "Unexpected error"
+msgstr "Kutilmagan xato"
+
+msgid "Unexpected error: "
+msgstr "Kutilmagan xato: "
+
+msgid "Unhide"
+msgstr "Yashiringanini koʻrsatish"
+
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+msgid "Unknown Error"
+msgstr "Nomaʼlum xato"
+
+msgid "Unknown error"
+msgstr "Nomaʼlum xato"
+
+msgid "Unknown type"
+msgstr "Nomaʼlum tur"
+
+msgid "Unknown value"
+msgstr "Nomaʼlum qiymat"
+
+msgid "Unpin"
+msgstr "Mahkamlashni bekor qilish"
+
+msgid "Untitled chart"
+msgstr "Nomsiz diagramma"
+
+msgid "Untitled dashboard"
+msgstr "Nomsiz dashbord"
+
+msgid "Update auto-refresh"
+msgstr "Avtomatik yangilashni oʻzgartirish"
+
+msgid "Update chart"
+msgstr "Diagrammani yangilash"
+
+msgid "Updating chart was stopped"
+msgstr "Diagrammani yangilash toʻxtatildi"
+
+msgid "Upload"
+msgstr "Yuklash"
+
+msgid "Upload Columnar file to database"
+msgstr "Columnar faylni maʼlumotlar bazasiga yuklash"
+
+msgid "Upload CSV to database"
+msgstr "CSV faylni maʼlumotlar bazasiga yuklash"
+
+msgid "Upload Excel to database"
+msgstr "Excel faylni maʼlumotlar bazasiga yuklash"
+
+msgid "URL Filters"
+msgstr "URL filtrlari"
+
+msgid "URL name"
+msgstr "URL nomi"
+
+msgid "Usage"
+msgstr "Foydalanish"
+
+msgid "Use instance default"
+msgstr "Oʻrnatmaning standart qiymatidan foydalanish"
+
+msgid "Use only a single value."
+msgstr "Faqat bitta qiymatdan foydalaning."
+
+msgid "User"
+msgstr "Foydalanuvchi"
+
+msgid "User info"
+msgstr "Foydalanuvchi maʼlumotlari"
+
+msgid "User must select a value before applying the filter"
+msgstr "Filtrni qoʻllashdan oldin foydalanuvchi qiymat tanlashi shart"
+
+msgid "User Name"
+msgstr "Foydalanuvchi nomi"
+
+msgid "Username"
+msgstr "Foydalanuvchi nomi"
+
+msgid "Username:"
+msgstr "Foydalanuvchi nomi:"
+
+msgid "Users"
+msgstr "Foydalanuvchilar"
+
+msgid "Validate your expression"
+msgstr "Ifodani tekshirish"
+
+msgid "Validating..."
+msgstr "Tekshirilmoqda..."
+
+msgid "Value"
+msgstr "Qiymat"
+
+msgid "value ascending"
+msgstr "qiymat oʻsishi boʻyicha"
+
+#, python-format
+msgid "Value cannot exceed %s"
+msgstr "Qiymat %s dan oshmasligi kerak"
+
+msgid "value descending"
+msgstr "qiymat kamayishi boʻyicha"
+
+msgid "Value greater than"
+msgstr "Qiymat bundan katta"
+
+msgid "Value is required"
+msgstr "Qiymatni kiritish shart"
+
+msgid "Value less than"
+msgstr "Qiymat bundan kichik"
+
+msgid "Value transform"
+msgstr "Qiymatni oʻzgartirish"
+
+msgid "Values"
+msgstr "Qiymatlar"
+
+msgid "Version"
+msgstr "Versiya"
+
+msgid "Version history"
+msgstr "Versiyalar tarixi"
+
+msgid "Vertical (Left)"
+msgstr "Vertikal (chapda)"
+
+msgid "View"
+msgstr "Koʻrish"
+
+msgid "View all charts"
+msgstr "Barcha diagrammalarni koʻrish"
+
+msgid "View All »"
+msgstr "Hammasini koʻrish »"
+
+msgid "View as table"
+msgstr "Jadval sifatida koʻrish"
+
+msgid "View Dataset"
+msgstr "Maʼlumotlar toʻplamini koʻrish"
+
+msgid "View in SQL Lab"
+msgstr "SQL Lab da koʻrish"
+
+msgid "View query"
+msgstr "Soʻrovni koʻrish"
+
+msgid "View version history"
+msgstr "Versiyalar tarixini koʻrish"
+
+msgid "Viewed"
+msgstr "Koʻrilgan"
+
+#, python-format
+msgid "Viewed %s"
+msgstr "Koʻrilgan: %s"
+
+msgid "Viewer"
+msgstr "Koʻruvchi"
+
+msgid "Viewers"
+msgstr "Koʻruvchilar"
+
+msgid "Virtual"
+msgstr "Virtual"
+
+msgid "Visual formatting"
+msgstr "Vizual formatlash"
+
+msgid "Viz type"
+msgstr "Vizuallashtirish turi"
+
+msgid "viz type"
+msgstr "vizuallashtirish turi"
+
+#, python-format
+msgid "Waiting on %s"
+msgstr "%s kutilmoqda"
+
+msgid "Waiting on database..."
+msgstr "Maʼlumotlar bazasi kutilmoqda..."
+
+msgid "Warning"
+msgstr "Diqqat"
+
+msgid "Warning!"
+msgstr "Diqqat!"
+
+msgid "Waterfall Chart"
+msgstr "Sharsharali diagramma"
+
+msgid "We are working on your query"
+msgstr "Soʻrovingiz bajarilmoqda"
+
+msgid "WED"
+msgstr "CHOR"
+
+msgid "Wednesday"
+msgstr "Chorshanba"
+
+msgid "Week"
+msgstr "Hafta"
+
+msgid "week"
+msgstr "hafta"
+
+msgid "week ending Saturday"
+msgstr "shanba kuni tugaydigan hafta"
+
+msgid "week starting Sunday"
+msgstr "yakshanbadan boshlanadigan hafta"
+
+msgid "week to date"
+msgstr "hafta boshidan"
+
+msgid "Weekly Report"
+msgstr "Haftalik hisobot"
+
+#, python-format
+msgid "Weekly Report for %s"
+msgstr "%s uchun haftalik hisobot"
+
+#, python-format
+msgid "Weeks %s"
+msgstr "Hafta %s"
+
+msgid ""
+"Whether to align background charts with both positive and negative values at "
+"0"
+msgstr "Fon diagrammalarida musbat va manfiy qiymatlarni 0 ga tekislash"
+
+msgid ""
+"Whether to colorize numeric values by whether they are positive or negative"
+msgstr "Sonli qiymatlarni musbat yoki manfiyligiga qarab ranglash"
+
+msgid "Whether to display a bar chart background in table columns"
+msgstr "Jadval ustunlari fonida ustunli diagramma koʻrsatish"
+
+msgid "Whether to include a client-side search box"
+msgstr "Mijoz tomonida ishlaydigan qidiruv maydonini qoʻshish"
+
+msgid "Width"
+msgstr "Kenglik"
+
+msgid "Working"
+msgstr "Bajarilmoqda"
+
+msgid "X Axis"
+msgstr "X oʻqi"
+
+msgid "X-axis"
+msgstr "X oʻqi"
+
+msgid "Y Axis"
+msgstr "Y oʻqi"
+
+msgid "Y Axis Format"
+msgstr "Y oʻqi formati"
+
+msgid "Year"
+msgstr "Yil"
+
+msgid "year"
+msgstr "yil"
+
+msgid "year to date"
+msgstr "yil boshidan"
+
+#, python-format
+msgid "Years %s"
+msgstr "Yil %s"
+
+msgid "Yes"
+msgstr "Ha"
+
+msgid "Yes, cancel"
+msgstr "Ha, bekor qilinsin"
+
+msgid "Yes, overwrite changes"
+msgstr "Ha, oʻzgarishlar ustiga yozilsin"
+
+msgid "You can also just click on the chart to apply cross-filter."
+msgstr "Kross-filtr qoʻllash uchun diagrammaning oʻzini bosish ham kifoya."
+
+msgid ""
+"You can create a new chart or use existing ones from the panel on the right"
+msgstr ""
+"Yangi diagramma yaratishingiz yoki oʻngdagi paneldan mavjudini tanlashingiz "
+"mumkin"
+
+msgid "You can't apply cross-filter on this data point."
+msgstr "Bu nuqtaga kross-filtr qoʻllab boʻlmaydi."
+
+msgid "You do not have permission to edit this dashboard"
+msgstr "Sizda bu dashbordni tahrirlash huquqi yoʻq"
+
+msgid "you do not have permission to edit this dashboard."
+msgstr "sizda bu dashbordni tahrirlash huquqi yoʻq."
+
+msgid "You do not have permission to modify this semantic view."
+msgstr "Sizda bu semantik koʻrinishni oʻzgartirish huquqi yoʻq."
+
+msgid "You do not have sufficient permissions to edit the chart"
+msgstr "Sizda diagrammani tahrirlash uchun yetarli huquq yoʻq"
+
+msgid "You don't have access to this chart."
+msgstr "Sizda bu diagrammaga kirish huquqi yoʻq."
+
+msgid "You don't have permission to copy to clipboard"
+msgstr "Sizda buferga nusxalash huquqi yoʻq"
+
+msgid "You don't have permission to export images"
+msgstr "Sizda rasmlarni eksport qilish huquqi yoʻq"
+
+msgid "You don't have the rights to download as csv"
+msgstr "Sizda CSV yuklab olish huquqi yoʻq"
+
+msgid "You have removed this filter."
+msgstr "Siz bu filtrni olib tashladingiz."
+
+msgid "You have unsaved changes."
+msgstr "Saqlanmagan oʻzgarishlaringiz bor."
+
+msgid ""
+"You must be a chart editor in order to archive. Please reach out to a chart "
+"editor to request modifications or edit access."
+msgstr ""
+"Arxivlash uchun diagramma muharriri boʻlishingiz kerak. Oʻzgartirish kiritish"
+" yoki tahrirlash huquqini olish uchun diagramma muharririga murojaat qiling."
+
+msgid ""
+"You must be a chart editor in order to delete. Please reach out to a chart "
+"editor to request modifications or edit access."
+msgstr ""
+"Oʻchirish uchun diagramma muharriri boʻlishingiz kerak. Oʻzgartirish kiritish"
+" yoki tahrirlash huquqini olish uchun diagramma muharririga murojaat qiling."
+
+msgid ""
+"You must be a chart editor in order to edit. Please reach out to a chart "
+"editor to request modifications or edit access."
+msgstr ""
+"Tahrirlash uchun diagramma muharriri boʻlishingiz kerak. Oʻzgartirish "
+"kiritish yoki tahrirlash huquqini olish uchun diagramma muharririga murojaat "
+"qiling."
+
+msgid ""
+"You must be a dashboard editor in order to delete. Please reach out to a "
+"dashboard editor to request modifications or edit access."
+msgstr ""
+"Oʻchirish uchun dashbord muharriri boʻlishingiz kerak. Oʻzgartirish kiritish "
+"yoki tahrirlash huquqini olish uchun dashbord muharririga murojaat qiling."
+
+msgid ""
+"You must be a dashboard editor in order to edit. Please reach out to a "
+"dashboard editor to request modifications or edit access."
+msgstr ""
+"Tahrirlash uchun dashbord muharriri boʻlishingiz kerak. Oʻzgartirish kiritish"
+" yoki tahrirlash huquqini olish uchun dashbord muharririga murojaat qiling."
+
+msgid "You must pick a name for the new dashboard"
+msgstr "Yangi dashbord uchun nom tanlang"
+
+msgid "Your chart is ready to go!"
+msgstr "Diagrammangiz tayyor!"
+
+msgid "Your dashboard is near the size limit."
+msgstr "Dashbordingiz hajm chegarasiga yaqinlashdi."
+
+msgid ""
+"Your export is being generated and will download automatically when ready. "
+"We'll also email you a download link."
+msgstr ""
+"Eksport tayyorlanmoqda, tayyor boʻlgach avtomatik yuklab olinadi. Yuklab "
+"olish havolasini emailingizga ham yuboramiz."
+
+msgid "Your export is being generated. Please, do not leave the page."
+msgstr "Eksport tayyorlanmoqda. Iltimos, sahifadan chiqmang."
+
+msgid "Your export is ready and downloading."
+msgstr "Eksport tayyor, yuklab olinmoqda."
+
+msgid "Your export is taking longer than expected. Try again later."
+msgstr ""
+"Eksport kutilganidan uzoq davom etmoqda. Keyinroq qayta urinib koʻring."
+
+msgid "Your user information"
+msgstr "Foydalanuvchi maʼlumotlaringiz"

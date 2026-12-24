@@ -1,0 +1,4453 @@
+{
+ "domain": "superset",
+ "locale_data": {
+  "superset": {
+   "": {
+    "domain": "superset",
+    "lang": "uz",
+    "plural_forms": "nplurals=2; plural=(n != 1);"
+   },
+   " (excluded)": [
+    " (chiqarib tashlangan)"
+   ],
+   "%(chart)s (%(range)s)": [
+    "%(chart)s (%(range)s)"
+   ],
+   "%s column(s)": [
+    "%s ta ustun"
+   ],
+   "%s Error": [
+    "%s xatosi"
+   ],
+   "%s item": [
+    "%s ta element",
+    "%s ta element"
+   ],
+   "%s item(s)": [
+    "%s ta element"
+   ],
+   "%s option": [
+    "%s ta variant",
+    "%s ta variant"
+   ],
+   "%s PASSWORD": [
+    "%s PAROLI"
+   ],
+   "%s record": [
+    "%s ta yozuv",
+    "%s ta yozuv"
+   ],
+   "%s record...": [
+    "%s ta yozuv...",
+    "%s ta yozuv..."
+   ],
+   "%s row": [
+    "%s ta qator",
+    "%s ta qator"
+   ],
+   "%s Selected": [
+    "%s ta tanlandi"
+   ],
+   "%s Selected (%s Physical, %s Virtual)": [
+    "%s ta tanlandi (%s fizik, %s virtual)"
+   ],
+   "%s Selected (Physical)": [
+    "%s ta tanlandi (fizik)"
+   ],
+   "%s Selected (Virtual)": [
+    "%s ta tanlandi (virtual)"
+   ],
+   "%s SSH TUNNEL PASSWORD": [
+    "%s SSH TUNNEL PAROLI"
+   ],
+   "%s SSH TUNNEL PRIVATE KEY": [
+    "%s SSH TUNNEL MAXFIY KALITI"
+   ],
+   "%s SSH TUNNEL PRIVATE KEY PASSWORD": [
+    "%s SSH TUNNEL MAXFIY KALITI PAROLI"
+   ],
+   "%s updated": [
+    "%s yangilandi"
+   ],
+   "(Removed)": [
+    "(Olib tashlangan)"
+   ],
+   "+ %s more": [
+    "+ yana %s ta"
+   ],
+   "... and %s others": [
+    "... va yana %s ta"
+   ],
+   "0 Selected": [
+    "Hech narsa tanlanmagan"
+   ],
+   "1 day": [
+    "1 kun"
+   ],
+   "1 day ago": [
+    "1 kun oldin"
+   ],
+   "1 hour": [
+    "1 soat"
+   ],
+   "1 minute": [
+    "1 daqiqa"
+   ],
+   "1 month ago": [
+    "1 oy oldin"
+   ],
+   "1 week": [
+    "1 hafta"
+   ],
+   "1 week ago": [
+    "1 hafta oldin"
+   ],
+   "1 year": [
+    "1 yil"
+   ],
+   "1 year ago": [
+    "1 yil oldin"
+   ],
+   "10 minute": [
+    "10 daqiqa"
+   ],
+   "10 seconds": [
+    "10 soniya"
+   ],
+   "104 weeks": [
+    "104 hafta"
+   ],
+   "104 weeks ago": [
+    "104 hafta oldin"
+   ],
+   "12 hours": [
+    "12 soat"
+   ],
+   "15 minute": [
+    "15 daqiqa"
+   ],
+   "156 weeks": [
+    "156 hafta"
+   ],
+   "156 weeks ago": [
+    "156 hafta oldin"
+   ],
+   "2 years": [
+    "2 yil"
+   ],
+   "2 years ago": [
+    "2 yil oldin"
+   ],
+   "24 hours": [
+    "24 soat"
+   ],
+   "28 days": [
+    "28 kun"
+   ],
+   "28 days ago": [
+    "28 kun oldin"
+   ],
+   "3 years": [
+    "3 yil"
+   ],
+   "3 years ago": [
+    "3 yil oldin"
+   ],
+   "30 days": [
+    "30 kun"
+   ],
+   "30 days ago": [
+    "30 kun oldin"
+   ],
+   "30 minute": [
+    "30 daqiqa"
+   ],
+   "30 minutes": [
+    "30 daqiqa"
+   ],
+   "30 second": [
+    "30 soniya"
+   ],
+   "30 seconds": [
+    "30 soniya"
+   ],
+   "5 minute": [
+    "5 daqiqa"
+   ],
+   "5 minutes": [
+    "5 daqiqa"
+   ],
+   "5 second": [
+    "5 soniya"
+   ],
+   "5 seconds": [
+    "5 soniya"
+   ],
+   "52 weeks": [
+    "52 hafta"
+   ],
+   "52 weeks ago": [
+    "52 hafta oldin"
+   ],
+   "6 hour": [
+    "6 soat"
+   ],
+   "6 hours": [
+    "6 soat"
+   ],
+   "60 days": [
+    "60 kun"
+   ],
+   "7 days": [
+    "7 kun"
+   ],
+   "90 days": [
+    "90 kun"
+   ],
+   "<new column>": [
+    "<yangi ustun>"
+   ],
+   "<new metric>": [
+    "<yangi koʻrsatkich>"
+   ],
+   "<no type>": [
+    "<turi yoʻq>"
+   ],
+   "[ untitled dashboard ]": [
+    "[ nomsiz dashbord ]"
+   ],
+   "[dashboard name]": [
+    "[dashbord nomi]"
+   ],
+   "[Untitled]": [
+    "[Nomsiz]"
+   ],
+   "About": [
+    "Dastur haqida"
+   ],
+   "Access": [
+    "Kirish huquqi"
+   ],
+   "Access & ownership": [
+    "Kirish huquqi va egalik"
+   ],
+   "Account": [
+    "Hisob"
+   ],
+   "Action": [
+    "Amal"
+   ],
+   "Action Log": [
+    "Amallar jurnali"
+   ],
+   "Actions": [
+    "Amallar"
+   ],
+   "Active": [
+    "Faol"
+   ],
+   "Actual time range": [
+    "Haqiqiy vaqt oraligʻi"
+   ],
+   "Actual values": [
+    "Haqiqiy qiymatlar"
+   ],
+   "Adaptive formatting": [
+    "Moslashuvchan formatlash"
+   ],
+   "Add": [
+    "Qoʻshish"
+   ],
+   "Add a new tab": [
+    "Yangi varaq qoʻshish"
+   ],
+   "Add a new tab to create SQL Query": [
+    "SQL soʻrov yaratish uchun yangi varaq qoʻshing"
+   ],
+   "Add annotation": [
+    "Izoh qoʻshish"
+   ],
+   "Add annotation layer": [
+    "Izoh qatlami qoʻshish"
+   ],
+   "Add colors to cell bars for +/-": [
+    "Katak ustunchalarini +/- boʻyicha ranglash"
+   ],
+   "Add colors to cell bars for +/- for all columns": [
+    "Barcha ustunlarda katak ustunchalarini +/- boʻyicha ranglash"
+   ],
+   "Add cross-filter": [
+    "Kross-filtr qoʻshish"
+   ],
+   "Add custom scoping": [
+    "Maxsus qamrov qoʻshish"
+   ],
+   "Add description of your tag": [
+    "Teg tavsifini kiriting"
+   ],
+   "Add display control": [
+    "Koʻrinish boshqaruvi qoʻshish"
+   ],
+   "Add divider": [
+    "Ajratgich qoʻshish"
+   ],
+   "Add filter": [
+    "Filtr qoʻshish"
+   ],
+   "Add folder": [
+    "Papka qoʻshish"
+   ],
+   "Add item": [
+    "Element qoʻshish"
+   ],
+   "Add or edit display controls": [
+    "Koʻrinish boshqaruvlarini qoʻshish yoki tahrirlash"
+   ],
+   "Add or edit filters and controls": [
+    "Filtr va boshqaruvlarni qoʻshish yoki tahrirlash"
+   ],
+   "Add required control values to preview chart": [
+    "Diagrammani oldindan koʻrish uchun majburiy qiymatlarni kiriting"
+   ],
+   "Add Tag": [
+    "Teg qoʻshish"
+   ],
+   "Add the name of the dashboard": [
+    "Dashbord nomini kiriting"
+   ],
+   "Add to favorites": [
+    "Sevimlilarga qoʻshish"
+   ],
+   "Added": [
+    "Qoʻshilgan"
+   ],
+   "Added to 1 dashboard": [
+    "1 ta dashbordga qoʻshilgan",
+    "%s ta dashbordga qoʻshilgan"
+   ],
+   "Additive": [
+    "Additiv"
+   ],
+   "Adjust time ranges?": [
+    "Vaqt oraliqlari moslashtirilsinmi?"
+   ],
+   "Advanced": [
+    "Kengaytirilgan"
+   ],
+   "Advanced analytics": [
+    "Kengaytirilgan tahlil"
+   ],
+   "Advanced data type": [
+    "Kengaytirilgan maʼlumot turi"
+   ],
+   "Advanced settings": [
+    "Kengaytirilgan sozlamalar"
+   ],
+   "Advanced-Analytics": [
+    "Kengaytirilgan tahlil"
+   ],
+   "Affected Charts": [
+    "Taʼsir koʻradigan diagrammalar"
+   ],
+   "Affected Dashboards": [
+    "Taʼsir koʻradigan dashbordlar"
+   ],
+   "After": [
+    "Keyin"
+   ],
+   "Alert": [
+    "Ogohlantirish"
+   ],
+   "Alerts": [
+    "Ogohlantirishlar"
+   ],
+   "alerts": [
+    "ogohlantirishlar"
+   ],
+   "Alerts & reports": [
+    "Ogohlantirishlar va hisobotlar"
+   ],
+   "Align +/- for all columns": [
+    "Barcha ustunlarda +/- ni tekislash"
+   ],
+   "All": [
+    "Barchasi"
+   ],
+   "all": [
+    "barchasi"
+   ],
+   "All charts": [
+    "Barcha diagrammalar"
+   ],
+   "All charts/global scoping": [
+    "Barcha diagrammalar / umumiy qamrov"
+   ],
+   "All filters": [
+    "Barcha filtrlar"
+   ],
+   "All panels": [
+    "Barcha panellar"
+   ],
+   "All records": [
+    "Barcha yozuvlar"
+   ],
+   "All selected tables already have datasets.": [
+    "Tanlangan barcha jadvallarda maʼlumotlar toʻplami allaqachon bor."
+   ],
+   "Allow columns to be rearranged": [
+    "Ustunlar tartibini oʻzgartirishga ruxsat berish"
+   ],
+   "Alphabetical": [
+    "Alifbo boʻyicha"
+   ],
+   "also copy (duplicate) charts": [
+    "diagrammalardan ham nusxa olish"
+   ],
+   "Altered": [
+    "Oʻzgartirilgan"
+   ],
+   "An error has occurred": [
+    "Xato yuz berdi"
+   ],
+   "An Error Occurred": [
+    "Xato yuz berdi"
+   ],
+   "An error occurred": [
+    "Xato yuz berdi"
+   ],
+   "An error occurred while fetching %s values: %s": [
+    "%s qiymatlarini olishda xato yuz berdi: %s"
+   ],
+   "An error occurred while fetching %ss: %s": [
+    "%s obyektlarini olishda xato yuz berdi: %s"
+   ],
+   "An error occurred while fetching created by values: %s": [
+    "“Yaratgan” qiymatlarini olishda xato yuz berdi: %s"
+   ],
+   "An error occurred while fetching dashboard editor values: %s": [
+    "Dashbord muharrirlari roʻyxatini olishda xato yuz berdi: %s"
+   ],
+   "An error occurred while fetching dashboard viewer values: %s": [
+    "Dashbord koʻruvchilari roʻyxatini olishda xato yuz berdi: %s"
+   ],
+   "An error occurred while fetching dashboards: %s": [
+    "Dashbordlarni olishda xato yuz berdi: %s"
+   ],
+   "An error occurred while fetching dataset datasource values: %s": [
+    "Maʼlumotlar toʻplami manbalarini olishda xato yuz berdi: %s"
+   ],
+   "An error occurred while fetching datasets: %s": [
+    "Maʼlumotlar toʻplamlarini olishda xato yuz berdi: %s"
+   ],
+   "An error occurred while fetching schema values: %s": [
+    "Sxema qiymatlarini olishda xato yuz berdi: %s"
+   ],
+   "An error occurred while importing %s: %s": [
+    "%s ni import qilishda xato yuz berdi: %s"
+   ],
+   "An error occurred while loading the SQL": [
+    "SQL ni yuklashda xato yuz berdi"
+   ],
+   "An error occurred while rendering the visualization: %s": [
+    "Vizuallashtirishni chizishda xato yuz berdi: %s"
+   ],
+   "An export for this dashboard is already in progress.": [
+    "Bu dashbord eksporti allaqachon bajarilmoqda."
+   ],
+   "Anchor to": [
+    "Tayanch nuqta"
+   ],
+   "Annotation": [
+    "Izoh"
+   ],
+   "annotation": [
+    "izoh"
+   ],
+   "Annotation layer": [
+    "Izoh qatlami"
+   ],
+   "Annotation Layers": [
+    "Izoh qatlamlari"
+   ],
+   "Annotation layers": [
+    "Izoh qatlamlari"
+   ],
+   "Annotation layers are still loading.": [
+    "Izoh qatlamlari hali yuklanmoqda."
+   ],
+   "Annotations and Layers": [
+    "Izohlar va qatlamlar"
+   ],
+   "Any": [
+    "Istalgan"
+   ],
+   "Any additional detail to show in the certification tooltip.": [
+    "Tasdiq maslahatida koʻrsatiladigan qoʻshimcha maʼlumot."
+   ],
+   "Any color palette selected here will override the colors applied to this dashboard's individual charts": [
+    "Bu yerda tanlangan ranglar palitrasi dashborddagi alohida diagrammalarga berilgan ranglar oʻrniga qoʻllanadi"
+   ],
+   "Applied cross-filters (%d)": [
+    "Qoʻllangan kross-filtrlar (%d)"
+   ],
+   "Applied filters (%d)": [
+    "Qoʻllangan filtrlar (%d)"
+   ],
+   "Applied filters (%s)": [
+    "Qoʻllangan filtrlar (%s)"
+   ],
+   "Applied filters: %s": [
+    "Qoʻllangan filtrlar: %s"
+   ],
+   "APPLY": [
+    "QOʻLLASH"
+   ],
+   "Apply": [
+    "Qoʻllash"
+   ],
+   "Apply Filter": [
+    "Filtrni qoʻllash"
+   ],
+   "Apply filters": [
+    "Filtrlarni qoʻllash"
+   ],
+   "APR": [
+    "APR"
+   ],
+   "April": [
+    "Aprel"
+   ],
+   "Archive selected dashboards?": [
+    "Tanlangan dashbordlar arxivlansinmi?"
+   ],
+   "Archived": [
+    "Arxivlangan"
+   ],
+   "Archived %s item(s)": [
+    "%s ta element arxivlandi"
+   ],
+   "Are you sure you want to cancel?": [
+    "Rostdan ham bekor qilmoqchimisiz?"
+   ],
+   "Are you sure you want to delete": [
+    "Quyidagini rostdan ham oʻchirmoqchimisiz:"
+   ],
+   "Are you sure you want to delete the selected %s?": [
+    "Tanlangan %s rostdan ham oʻchirilsinmi?"
+   ],
+   "Are you sure you want to delete the selected dashboards?": [
+    "Tanlangan dashbordlar rostdan ham oʻchirilsinmi?"
+   ],
+   "Are you sure you want to proceed?": [
+    "Rostdan ham davom etmoqchimisiz?"
+   ],
+   "Area Chart": [
+    "Sohali diagramma"
+   ],
+   "Area chart": [
+    "Sohali diagramma"
+   ],
+   "Ascending": [
+    "Oʻsish boʻyicha"
+   ],
+   "Asynchronous query execution": [
+    "Asinxron soʻrov bajarish"
+   ],
+   "AUG": [
+    "AVG"
+   ],
+   "August": [
+    "Avgust"
+   ],
+   "Average": [
+    "Oʻrtacha"
+   ],
+   "Awaiting filter selection": [
+    "Filtr tanlanishi kutilmoqda"
+   ],
+   "Back": [
+    "Orqaga"
+   ],
+   "Back to all": [
+    "Barchasiga qaytish"
+   ],
+   "Back to sign in": [
+    "Kirish sahifasiga qaytish"
+   ],
+   "background": [
+    "fon"
+   ],
+   "Bar Chart": [
+    "Ustunli diagramma"
+   ],
+   "Basic": [
+    "Asosiy"
+   ],
+   "Basic conditional formatting": [
+    "Asosiy shartli formatlash"
+   ],
+   "Be careful.": [
+    "Ehtiyot boʻling."
+   ],
+   "Before": [
+    "Oldin"
+   ],
+   "Big Number": [
+    "Katta raqam"
+   ],
+   "Blanks": [
+    "Boʻsh qiymatlar"
+   ],
+   "Both": [
+    "Ikkalasi"
+   ],
+   "Bubble Chart": [
+    "Pufakchali diagramma"
+   ],
+   "Bulk select": [
+    "Ommaviy tanlash"
+   ],
+   "Business": [
+    "Biznes"
+   ],
+   "Cache timeout": [
+    "Kesh muddati"
+   ],
+   "Cached": [
+    "Keshlangan"
+   ],
+   "Cached %s": [
+    "Keshlangan: %s"
+   ],
+   "Cached %s, expires %s": [
+    "Keshlangan: %s, muddati tugaydi: %s"
+   ],
+   "Cached %s, no expiry set": [
+    "Keshlangan: %s, muddat belgilanmagan"
+   ],
+   "Calculated columns": [
+    "Hisoblangan ustunlar"
+   ],
+   "Calculation type": [
+    "Hisoblash turi"
+   ],
+   "Can select multiple values": [
+    "Bir nechta qiymat tanlash mumkin"
+   ],
+   "CANCEL": [
+    "BEKOR QILISH"
+   ],
+   "Cancel": [
+    "Bekor qilish"
+   ],
+   "cannot be empty": [
+    "boʻsh boʻlishi mumkin emas"
+   ],
+   "Cannot load filter": [
+    "Filtrni yuklab boʻlmadi"
+   ],
+   "Cannot nest folders in default folders": [
+    "Standart papkalar ichiga papka joylab boʻlmaydi"
+   ],
+   "Canvas title": [
+    "Kanvas nomi"
+   ],
+   "Catalog": [
+    "Katalog"
+   ],
+   "Cell content": [
+    "Katak mazmuni"
+   ],
+   "Certification": [
+    "Tasdiq"
+   ],
+   "Certification details": [
+    "Tasdiq tafsilotlari"
+   ],
+   "Certified": [
+    "Tasdiqlangan"
+   ],
+   "Certified By": [
+    "Tasdiqlagan"
+   ],
+   "Certified by": [
+    "Tasdiqlagan"
+   ],
+   "Certified by %s": [
+    "Tasdiqlagan: %s"
+   ],
+   "Changed '%s'": [
+    "“%s” oʻzgartirildi"
+   ],
+   "Changed by": [
+    "Oʻzgartirgan"
+   ],
+   "Changed on": [
+    "Oʻzgartirilgan sana"
+   ],
+   "Changes saved.": [
+    "Oʻzgarishlar saqlandi."
+   ],
+   "Chart": [
+    "Diagramma"
+   ],
+   "chart": [
+    "diagramma"
+   ],
+   "Chart changes": [
+    "Diagrammadagi oʻzgarishlar"
+   ],
+   "Chart Data: %s": [
+    "Diagramma maʼlumotlari: %s"
+   ],
+   "Chart description": [
+    "Diagramma tavsifi"
+   ],
+   "Chart Editor: %s": [
+    "Diagramma muharriri: %s",
+    "Diagramma muharrirlari: %s"
+   ],
+   "Chart height": [
+    "Diagramma balandligi"
+   ],
+   "Chart ID": [
+    "Diagramma ID raqami"
+   ],
+   "Chart imported": [
+    "Diagramma import qilindi"
+   ],
+   "Chart name": [
+    "Diagramma nomi"
+   ],
+   "Chart name is required": [
+    "Diagramma nomini kiritish shart"
+   ],
+   "Chart not found": [
+    "Diagramma topilmadi"
+   ],
+   "Chart Options": [
+    "Diagramma parametrlari"
+   ],
+   "Chart options": [
+    "Diagramma parametrlari"
+   ],
+   "Chart Owner: %s": [
+    "Diagramma egasi: %s",
+    "Diagramma egasi: %s"
+   ],
+   "Chart owners": [
+    "Diagramma egalari"
+   ],
+   "Chart properties": [
+    "Diagramma xususiyatlari"
+   ],
+   "Chart size": [
+    "Diagramma oʻlchami"
+   ],
+   "Chart Source": [
+    "Diagramma manbai"
+   ],
+   "Chart Title": [
+    "Diagramma sarlavhasi"
+   ],
+   "Chart title": [
+    "Diagramma sarlavhasi"
+   ],
+   "Chart Type": [
+    "Diagramma turi"
+   ],
+   "Chart type": [
+    "Diagramma turi"
+   ],
+   "Chart width": [
+    "Diagramma kengligi"
+   ],
+   "Charts": [
+    "Diagrammalar"
+   ],
+   "charts": [
+    "diagrammalar"
+   ],
+   "Check out this chart in dashboard:": [
+    "Dashborddagi bu diagrammani koʻring:"
+   ],
+   "Check out this chart: ": [
+    "Bu diagrammani koʻring: "
+   ],
+   "Check out this dashboard: ": [
+    "Bu dashbordni koʻring: "
+   ],
+   "Checking for affected charts and dashboards…": [
+    "Taʼsir koʻradigan diagramma va dashbordlar tekshirilmoqda…"
+   ],
+   "Choose a dataset": [
+    "Maʼlumotlar toʻplamini tanlang"
+   ],
+   "Choose a start and an end date. Time range limits are on.": [
+    "Boshlanish va tugash sanasini tanlang. Vaqt oraligʻi cheklovlari yoqilgan."
+   ],
+   "Choose chart type": [
+    "Diagramma turini tanlang"
+   ],
+   "Choose current semantic filter fields": [
+    "Joriy semantik filtr maydonlarini tanlang"
+   ],
+   "Choose layers to hide from all deck.gl Multiple Layer charts in this dashboard.": [
+    "Bu dashborddagi barcha deck.gl Multiple Layer diagrammalarida yashiriladigan qatlamlarni tanlang."
+   ],
+   "Choose...": [
+    "Tanlang..."
+   ],
+   "Clause": [
+    "Shart"
+   ],
+   "Clear": [
+    "Tozalash"
+   ],
+   "Clear %s filter": [
+    "%s filtrini tozalash"
+   ],
+   "Clear all": [
+    "Hammasini tozalash"
+   ],
+   "Clear all data": [
+    "Barcha maʼlumotlarni tozalash"
+   ],
+   "Clear all filters": [
+    "Barcha filtrlarni tozalash"
+   ],
+   "Clear Sort": [
+    "Saralashni bekor qilish"
+   ],
+   "click here": [
+    "shu yerni bosing"
+   ],
+   "Click on \"Add or edit filters and controls\" option in Settings to create new dashboard filters": [
+    "Yangi dashbord filtrlarini yaratish uchun Sozlamalarda “Filtr va boshqaruvlarni qoʻshish yoki tahrirlash” bandini bosing"
+   ],
+   "Click on \"Create chart\" button in the control panel on the left to preview a visualization or": [
+    "Vizuallashtirishni oldindan koʻrish uchun chapdagi boshqaruv panelida “Diagramma yaratish” tugmasini bosing yoki"
+   ],
+   "Click to cancel sorting": [
+    "Saralashni bekor qilish uchun bosing"
+   ],
+   "Click to edit": [
+    "Tahrirlash uchun bosing"
+   ],
+   "Click to edit %s.": [
+    "%s ni tahrirlash uchun bosing."
+   ],
+   "Click to edit chart.": [
+    "Diagrammani tahrirlash uchun bosing."
+   ],
+   "Click to edit label": [
+    "Yorliqni tahrirlash uchun bosing"
+   ],
+   "Click to favorite/unfavorite": [
+    "Sevimlilarga qoʻshish yoki olib tashlash uchun bosing"
+   ],
+   "Click to force-refresh": [
+    "Majburiy yangilash uchun bosing"
+   ],
+   "Click to see difference": [
+    "Farqni koʻrish uchun bosing"
+   ],
+   "Click to sort ascending": [
+    "Oʻsish boʻyicha saralash uchun bosing"
+   ],
+   "Click to sort descending": [
+    "Kamayish boʻyicha saralash uchun bosing"
+   ],
+   "Close": [
+    "Yopish"
+   ],
+   "Code": [
+    "Kod"
+   ],
+   "Collapse %s": [
+    "%s ni yigʻish"
+   ],
+   "Collapse All": [
+    "Hammasini yigʻish"
+   ],
+   "Collapse all": [
+    "Hammasini yigʻish"
+   ],
+   "Collapse row": [
+    "Qatorni yigʻish"
+   ],
+   "Color": [
+    "Rang"
+   ],
+   "Color Scheme": [
+    "Ranglar sxemasi"
+   ],
+   "Color scheme": [
+    "Ranglar sxemasi"
+   ],
+   "color type": [
+    "rang turi"
+   ],
+   "Column": [
+    "Ustun"
+   ],
+   "column": [
+    "ustun"
+   ],
+   "Column groups": [
+    "Ustun guruhlari"
+   ],
+   "Column Settings": [
+    "Ustun sozlamalari"
+   ],
+   "Columns": [
+    "Ustunlar"
+   ],
+   "Columns to display": [
+    "Koʻrsatiladigan ustunlar"
+   ],
+   "Condition": [
+    "Shart"
+   ],
+   "Configuration": [
+    "Konfiguratsiya"
+   ],
+   "Configure Advanced Time Range ": [
+    "Kengaytirilgan vaqt oraligʻini sozlash "
+   ],
+   "Configure chart title": [
+    "Diagramma nomini sozlash"
+   ],
+   "Configure custom time range": [
+    "Maxsus vaqt oraligʻini sozlash"
+   ],
+   "Configure Time Range: Current...": [
+    "Vaqt oraligʻini sozlash: joriy..."
+   ],
+   "Configure Time Range: Last...": [
+    "Vaqt oraligʻini sozlash: oxirgi..."
+   ],
+   "Configure Time Range: Previous...": [
+    "Vaqt oraligʻini sozlash: oldingi..."
+   ],
+   "Configured time grain %(value)s is no longer available. Select a supported unit.": [
+    "Sozlangan vaqt birligi (%(value)s) endi mavjud emas. Qoʻllab-quvvatlanadigan birlikni tanlang."
+   ],
+   "Confirm": [
+    "Tasdiqlash"
+   ],
+   "Confirm overwrite": [
+    "Ustiga yozishni tasdiqlash"
+   ],
+   "Confirm Password": [
+    "Parolni tasdiqlang"
+   ],
+   "Confirm password": [
+    "Parolni tasdiqlang"
+   ],
+   "Confirm save": [
+    "Saqlashni tasdiqlash"
+   ],
+   "Connect": [
+    "Ulash"
+   ],
+   "Connect a database": [
+    "Maʼlumotlar bazasini ulash"
+   ],
+   "Connect data": [
+    "Maʼlumotlarni ulash"
+   ],
+   "Connect database": [
+    "Maʼlumotlar bazasini ulash"
+   ],
+   "Connect Google Sheet": [
+    "Google Sheet ulash"
+   ],
+   "Connection": [
+    "Ulanish"
+   ],
+   "Contains": [
+    "Oʻz ichiga oladi"
+   ],
+   "Contains text (ILIKE %x%)": [
+    "Matnni oʻz ichiga oladi (ILIKE %x%)"
+   ],
+   "Continue": [
+    "Davom etish"
+   ],
+   "Contribution Mode": [
+    "Ulush rejimi"
+   ],
+   "Control": [
+    "Boshqaruv"
+   ],
+   "Copied": [
+    "Nusxalandi"
+   ],
+   "Copied link to the \"%s\" tab": [
+    "“%s” varagʻiga havola nusxalandi"
+   ],
+   "Copied to clipboard!": [
+    "Buferga nusxalandi!"
+   ],
+   "Copied!": [
+    "Nusxalandi!"
+   ],
+   "Copy": [
+    "Nusxalash"
+   ],
+   "Copy link to this tab": [
+    "Shu varaqqa havolani nusxalash"
+   ],
+   "Copy link with current filters": [
+    "Joriy filtrlar bilan havolani nusxalash"
+   ],
+   "Copy of %s": [
+    "%s nusxasi"
+   ],
+   "Copy permalink to clipboard": [
+    "Doimiy havolani buferga nusxalash"
+   ],
+   "Copy the current data": [
+    "Joriy maʼlumotlarni nusxalash"
+   ],
+   "Copy to Clipboard": [
+    "Buferga nusxalash"
+   ],
+   "Copy to clipboard": [
+    "Buferga nusxalash"
+   ],
+   "Copy URL": [
+    "Havolani nusxalash"
+   ],
+   "Could not fetch all saved charts": [
+    "Saqlangan diagrammalarning hammasini olib boʻlmadi"
+   ],
+   "Could not find %s": [
+    "%s topilmadi"
+   ],
+   "Count": [
+    "Soni"
+   ],
+   "Create": [
+    "Yaratish"
+   ],
+   "Create a dataset": [
+    "Maʼlumotlar toʻplami yaratish"
+   ],
+   "Create a new chart": [
+    "Yangi diagramma yaratish"
+   ],
+   "create a new chart": [
+    "yangi diagramma yarating"
+   ],
+   "Create a new Tag": [
+    "Yangi teg yaratish"
+   ],
+   "Create canvas from dashboard": [
+    "Dashborddan kanvas yaratish"
+   ],
+   "Create chart": [
+    "Diagramma yaratish"
+   ],
+   "Create dataset": [
+    "Maʼlumotlar toʻplami yaratish"
+   ],
+   "Create new chart": [
+    "Yangi diagramma yaratish"
+   ],
+   "Create Tag": [
+    "Teg yaratish"
+   ],
+   "Created": [
+    "Yaratilgan"
+   ],
+   "Created by": [
+    "Yaratgan"
+   ],
+   "Created on": [
+    "Yaratilgan sana"
+   ],
+   "Cross-filter will be applied to the charts in this chart's cross-filtering scope.": [
+    "Kross-filtr shu diagrammaning kross-filtr qamroviga kirgan diagrammalarga qoʻllanadi."
+   ],
+   "Cross-filtering is not enabled for this dashboard.": [
+    "Bu dashbord uchun kross-filtr yoqilmagan."
+   ],
+   "Cross-filtering is not enabled in this dashboard": [
+    "Bu dashbordda kross-filtr yoqilmagan"
+   ],
+   "Cross-filtering scoping": [
+    "Kross-filtr qamrovi"
+   ],
+   "Cross-filters": [
+    "Kross-filtrlar"
+   ],
+   "CSS Templates": [
+    "CSS shablonlari"
+   ],
+   "CSS templates": [
+    "CSS shablonlari"
+   ],
+   "CSV Export": [
+    "CSV ga eksport"
+   ],
+   "CSV file downloaded successfully": [
+    "CSV fayl yuklab olindi"
+   ],
+   "Currency code column": [
+    "Valyuta kodi ustuni"
+   ],
+   "Currency format": [
+    "Valyuta formati"
+   ],
+   "Current": [
+    "Joriy"
+   ],
+   "Current day": [
+    "Joriy kun"
+   ],
+   "Current month": [
+    "Joriy oy"
+   ],
+   "Current quarter": [
+    "Joriy chorak"
+   ],
+   "Current week": [
+    "Joriy hafta"
+   ],
+   "Current year": [
+    "Joriy yil"
+   ],
+   "CUSTOM": [
+    "MAXSUS"
+   ],
+   "Custom": [
+    "Maxsus"
+   ],
+   "Custom color palettes": [
+    "Maxsus ranglar palitralari"
+   ],
+   "Custom conditional formatting": [
+    "Maxsus shartli formatlash"
+   ],
+   "Custom SQL": [
+    "Maxsus SQL"
+   ],
+   "Custom time presets": [
+    "Maxsus vaqt shablonlari"
+   ],
+   "Customizations out of scope (%d)": [
+    "Qamrovdan tashqari moslashtirishlar (%d)"
+   ],
+   "Customize": [
+    "Moslashtirish"
+   ],
+   "Customize columns": [
+    "Ustunlarni moslashtirish"
+   ],
+   "D3 format": [
+    "D3 formati"
+   ],
+   "D3 time format for datetime columns": [
+    "Sana va vaqt ustunlari uchun D3 vaqt formati"
+   ],
+   "Dark mode is turned off for this deployment, so a dark theme cannot be applied": [
+    "Bu oʻrnatmada tungi rejim oʻchirilgan, shuning uchun tungi mavzuni qoʻllab boʻlmaydi"
+   ],
+   "Dashboard": [
+    "Dashbord"
+   ],
+   "dashboard": [
+    "dashbord"
+   ],
+   "Dashboard data exported to Excel": [
+    "Dashbord maʼlumotlari Excel ga eksport qilindi"
+   ],
+   "Dashboard exported as example successfully": [
+    "Dashbord namuna sifatida eksport qilindi"
+   ],
+   "Dashboard exported successfully": [
+    "Dashbord eksport qilindi"
+   ],
+   "Dashboard imported": [
+    "Dashbord import qilindi"
+   ],
+   "Dashboard name is required": [
+    "Dashbord nomini kiritish shart"
+   ],
+   "Dashboard properties": [
+    "Dashbord xususiyatlari"
+   ],
+   "Dashboard properties updated": [
+    "Dashbord xususiyatlari yangilandi"
+   ],
+   "Dashboard title": [
+    "Dashbord nomi"
+   ],
+   "Dashboard usage": [
+    "Dashbordlarda ishlatilishi"
+   ],
+   "Dashboards": [
+    "Dashbordlar"
+   ],
+   "dashboards": [
+    "dashbordlar"
+   ],
+   "Data": [
+    "Maʼlumotlar"
+   ],
+   "Data error": [
+    "Maʼlumot xatosi"
+   ],
+   "Data preview": [
+    "Maʼlumotlarni oldindan koʻrish"
+   ],
+   "Data refreshed": [
+    "Maʼlumotlar yangilandi"
+   ],
+   "Data type": [
+    "Maʼlumot turi"
+   ],
+   "Database": [
+    "Maʼlumotlar bazasi"
+   ],
+   "database": [
+    "maʼlumotlar bazasi"
+   ],
+   "Database connected": [
+    "Maʼlumotlar bazasi ulandi"
+   ],
+   "Database Connections": [
+    "Maʼlumotlar bazasi ulanishlari"
+   ],
+   "Databases": [
+    "Maʼlumotlar bazalari"
+   ],
+   "Dataset": [
+    "Maʼlumotlar toʻplami"
+   ],
+   "dataset": [
+    "maʼlumotlar toʻplami"
+   ],
+   "Dataset imported": [
+    "Maʼlumotlar toʻplami import qilindi"
+   ],
+   "Dataset is required": [
+    "Maʼlumotlar toʻplamini tanlash shart"
+   ],
+   "Dataset Name": [
+    "Maʼlumotlar toʻplami nomi"
+   ],
+   "Dataset name": [
+    "Maʼlumotlar toʻplami nomi"
+   ],
+   "dataset name": [
+    "maʼlumotlar toʻplami nomi"
+   ],
+   "Datasets": [
+    "Maʼlumotlar toʻplamlari"
+   ],
+   "Datasource": [
+    "Maʼlumot manbai"
+   ],
+   "Date format": [
+    "Sana formati"
+   ],
+   "Date/Time": [
+    "Sana/vaqt"
+   ],
+   "Datetime format": [
+    "Sana va vaqt formati"
+   ],
+   "Day": [
+    "Kun"
+   ],
+   "day": [
+    "kun"
+   ],
+   "day of the month": [
+    "oy kuni"
+   ],
+   "day of the week": [
+    "hafta kuni"
+   ],
+   "Days %s": [
+    "Kun %s"
+   ],
+   "Deactivate": [
+    "Faolsizlantirish"
+   ],
+   "DEC": [
+    "DEK"
+   ],
+   "December": [
+    "Dekabr"
+   ],
+   "Decrease": [
+    "Kamayish"
+   ],
+   "Default": [
+    "Standart"
+   ],
+   "default": [
+    "standart"
+   ],
+   "Default datetime column": [
+    "Standart sana va vaqt ustuni"
+   ],
+   "Default URL": [
+    "Standart URL"
+   ],
+   "Default Value": [
+    "Standart qiymat"
+   ],
+   "Delete": [
+    "Oʻchirish"
+   ],
+   "Delete %s?": [
+    "%s oʻchirilsinmi?"
+   ],
+   "Delete dashboard tab?": [
+    "Dashbord varagʻi oʻchirilsinmi?"
+   ],
+   "Delete database": [
+    "Maʼlumotlar bazasini oʻchirish"
+   ],
+   "Delete Database?": [
+    "Maʼlumotlar bazasi oʻchirilsinmi?"
+   ],
+   "Delete Dataset?": [
+    "Maʼlumotlar toʻplami oʻchirilsinmi?"
+   ],
+   "Delete email report": [
+    "Email hisobotini oʻchirish"
+   ],
+   "Delete Query?": [
+    "Soʻrov oʻchirilsinmi?"
+   ],
+   "Delete Report?": [
+    "Hisobot oʻchirilsinmi?"
+   ],
+   "Delete template": [
+    "Shablonni oʻchirish"
+   ],
+   "Deleted %s item(s)": [
+    "%s ta element oʻchirildi"
+   ],
+   "Deleted: %s": [
+    "Oʻchirildi: %s"
+   ],
+   "Descending": [
+    "Kamayish boʻyicha"
+   ],
+   "Description": [
+    "Tavsif"
+   ],
+   "description": [
+    "tavsif"
+   ],
+   "Deselect all": [
+    "Hammasini tanlovdan chiqarish"
+   ],
+   "Details": [
+    "Tafsilotlar"
+   ],
+   "Details of the certification": [
+    "Tasdiq tafsilotlari"
+   ],
+   "Did you mean:": [
+    "Balki shuni nazarda tutgandirsiz:"
+   ],
+   "Difference": [
+    "Farq"
+   ],
+   "Dimension": [
+    "Kesim"
+   ],
+   "Dimensions": [
+    "Kesimlar"
+   ],
+   "Discard": [
+    "Saqlamaslik"
+   ],
+   "Display all": [
+    "Hammasini koʻrsatish"
+   ],
+   "Display controls": [
+    "Koʻrinish boshqaruvlari"
+   ],
+   "Display format": [
+    "Koʻrsatish formati"
+   ],
+   "Display Name": [
+    "Koʻrsatiladigan nom"
+   ],
+   "Divider": [
+    "Ajratgich"
+   ],
+   "Documentation": [
+    "Hujjatlar"
+   ],
+   "Don't refresh": [
+    "Yangilamaslik"
+   ],
+   "Download": [
+    "Yuklab olish"
+   ],
+   "Download as Image": [
+    "Rasm sifatida yuklab olish"
+   ],
+   "Download as image": [
+    "Rasm sifatida yuklab olish"
+   ],
+   "Download to CSV": [
+    "CSV ga yuklab olish"
+   ],
+   "Draft": [
+    "Qoralama"
+   ],
+   "Drag and drop components to this tab": [
+    "Komponentlarni shu varaqqa sudrab tashlang"
+   ],
+   "Drill by": [
+    "Kesim boʻyicha ochish"
+   ],
+   "Drill by is not available for this data point": [
+    "Bu nuqta uchun kesim boʻyicha ochib boʻlmaydi"
+   ],
+   "Drill by is not yet supported for this chart type": [
+    "Bu diagramma turida kesim boʻyicha ochish hali qoʻllab-quvvatlanmaydi"
+   ],
+   "Drill by: %s": [
+    "Kesim boʻyicha ochish: %s"
+   ],
+   "Drill to detail": [
+    "Tafsilotlarni ochish"
+   ],
+   "Drill to detail by": [
+    "Qiymat boʻyicha tafsilotlarni ochish"
+   ],
+   "Drill to detail by value is not yet supported for this chart type.": [
+    "Bu diagramma turida qiymat boʻyicha tafsilotlarni ochish hali qoʻllab-quvvatlanmaydi."
+   ],
+   "Drill to detail is disabled because this chart does not group data by dimension value.": [
+    "Tafsilotlarni ochish oʻchirilgan, chunki bu diagramma maʼlumotlarni kesim qiymati boʻyicha guruhlamaydi."
+   ],
+   "Drill to detail is disabled for this database. Change the database settings to enable it.": [
+    "Bu maʼlumotlar bazasi uchun tafsilotlarni ochish oʻchirilgan. Yoqish uchun baza sozlamalarini oʻzgartiring."
+   ],
+   "Drill to detail is not available for this datasource type.": [
+    "Bu turdagi maʼlumot manbai uchun tafsilotlarni ochib boʻlmaydi."
+   ],
+   "Drill to detail: %s": [
+    "Tafsilotlar: %s"
+   ],
+   "Drop a column here or click": [
+    "Ustunni shu yerga tashlang yoki bosing",
+    "Ustunni shu yerga tashlang yoki bosing"
+   ],
+   "Drop a column/metric here or click": [
+    "Ustun yoki koʻrsatkichni shu yerga tashlang yoki bosing",
+    "Ustun yoki koʻrsatkichni shu yerga tashlang yoki bosing"
+   ],
+   "Drop a temporal column here or click": [
+    "Vaqt ustunini shu yerga tashlang yoki bosing"
+   ],
+   "Drop columns/metrics here or click": [
+    "Ustun yoki koʻrsatkichlarni shu yerga tashlang yoki bosing"
+   ],
+   "Duplicate": [
+    "Nusxa yaratish"
+   ],
+   "Duplicate dataset": [
+    "Maʼlumotlar toʻplamidan nusxa yaratish"
+   ],
+   "Duration": [
+    "Davomiylik"
+   ],
+   "Dynamic group by": [
+    "Dinamik guruhlash"
+   ],
+   "e.g. 127.0.0.1": [
+    "masalan, 127.0.0.1"
+   ],
+   "Each metric's own": [
+    "Har bir koʻrsatkichning oʻziniki"
+   ],
+   "Edit": [
+    "Tahrirlash"
+   ],
+   "Edit annotation": [
+    "Izohni tahrirlash"
+   ],
+   "Edit chart": [
+    "Diagrammani tahrirlash"
+   ],
+   "Edit dashboard": [
+    "Dashbordni tahrirlash"
+   ],
+   "Edit dataset": [
+    "Maʼlumotlar toʻplamini tahrirlash"
+   ],
+   "Edit Dataset ": [
+    "Maʼlumotlar toʻplamini tahrirlash "
+   ],
+   "Edit email report": [
+    "Email hisobotini tahrirlash"
+   ],
+   "Edit properties": [
+    "Xususiyatlarni tahrirlash"
+   ],
+   "Edit Role": [
+    "Rolni tahrirlash"
+   ],
+   "Edit Tag": [
+    "Tegni tahrirlash"
+   ],
+   "Edit template": [
+    "Shablonni tahrirlash"
+   ],
+   "Edit the dashboard": [
+    "Dashbordni tahrirlash"
+   ],
+   "Edit time range": [
+    "Vaqt oraligʻini tahrirlash"
+   ],
+   "Edit user": [
+    "Foydalanuvchini tahrirlash"
+   ],
+   "Edited": [
+    "Tahrirlangan"
+   ],
+   "Editor": [
+    "Muharrir"
+   ],
+   "Editors": [
+    "Muharrirlar"
+   ],
+   "Email": [
+    "Email"
+   ],
+   "Embed": [
+    "Saytga joylash"
+   ],
+   "Embed code": [
+    "Saytga joylash kodi"
+   ],
+   "Embed dashboard": [
+    "Dashbordni saytga joylash"
+   ],
+   "Empty column": [
+    "Boʻsh ustun"
+   ],
+   "Empty row": [
+    "Boʻsh qator"
+   ],
+   "Enable 'Allow file uploads to database' in any database's settings": [
+    "Istalgan maʼlumotlar bazasi sozlamalarida “Allow file uploads to database” ni yoqing"
+   ],
+   "Enable cross-filtering": [
+    "Kross-filtrni yoqish"
+   ],
+   "Enable server side pagination of results (experimental feature)": [
+    "Natijalarni server tomonida sahifalashni yoqish (sinov funksiyasi)"
+   ],
+   "End (exclusive)": [
+    "Tugash (kiritilmagan holda)"
+   ],
+   "End date excluded from time range": [
+    "Tugash sanasi vaqt oraligʻiga kirmaydi"
+   ],
+   "Ends With": [
+    "Shu bilan tugaydi"
+   ],
+   "Ends with (ILIKE %x)": [
+    "Shu bilan tugaydi (ILIKE %x)"
+   ],
+   "Enter duration in seconds": [
+    "Davomiylikni soniyalarda kiriting"
+   ],
+   "Enter fullscreen": [
+    "Toʻliq ekranga oʻtish"
+   ],
+   "Enter your login and password below:": [
+    "Login va parolingizni kiriting:"
+   ],
+   "entire row": [
+    "butun qator"
+   ],
+   "entries": [
+    "yozuvlar"
+   ],
+   "entries per page": [
+    "ta yozuv har sahifada"
+   ],
+   "Equals": [
+    "Teng"
+   ],
+   "ERROR": [
+    "XATO"
+   ],
+   "Error": [
+    "Xato"
+   ],
+   "error": [
+    "xato"
+   ],
+   "Error disabling fullscreen: %s": [
+    "Toʻliq ekran rejimidan chiqishda xato: %s"
+   ],
+   "Error enabling fullscreen: %s": [
+    "Toʻliq ekran rejimini yoqishda xato: %s"
+   ],
+   "Error: %s": [
+    "Xato: %s"
+   ],
+   "Every": [
+    "Har"
+   ],
+   "every": [
+    "har"
+   ],
+   "every day of the month": [
+    "oyning har kuni"
+   ],
+   "every day of the week": [
+    "haftaning har kuni"
+   ],
+   "every hour": [
+    "har soat"
+   ],
+   "every minute": [
+    "har daqiqa"
+   ],
+   "every month": [
+    "har oy"
+   ],
+   "Exact": [
+    "Aniq"
+   ],
+   "Exact match (IN)": [
+    "Aniq moslik (IN)"
+   ],
+   "Example": [
+    "Namuna"
+   ],
+   "Examples": [
+    "Namunalar"
+   ],
+   "Excel Export": [
+    "Excel ga eksport"
+   ],
+   "Exclude selected values": [
+    "Tanlangan qiymatlarni chiqarib tashlash"
+   ],
+   "Execution log": [
+    "Bajarilish jurnali"
+   ],
+   "Exit edit mode": [
+    "Tahrirlash rejimidan chiqish"
+   ],
+   "Exit fullscreen": [
+    "Toʻliq ekrandan chiqish"
+   ],
+   "Expand": [
+    "Yoyish"
+   ],
+   "Expand %s": [
+    "%s ni yoyish"
+   ],
+   "Expand All": [
+    "Hammasini yoyish"
+   ],
+   "Expand all": [
+    "Hammasini yoyish"
+   ],
+   "Expand row": [
+    "Qatorni yoyish"
+   ],
+   "Experimental": [
+    "Sinov"
+   ],
+   "Explore": [
+    "Tahlil qilish"
+   ],
+   "Export": [
+    "Eksport"
+   ],
+   "Export as Example": [
+    "Namuna sifatida eksport qilish"
+   ],
+   "Export as PDF": [
+    "PDF ga eksport qilish"
+   ],
+   "Export cancelled": [
+    "Eksport bekor qilindi"
+   ],
+   "Export Data to Excel": [
+    "Maʼlumotlarni Excel ga eksport qilish"
+   ],
+   "Export failed": [
+    "Eksport qilib boʻlmadi"
+   ],
+   "Export failed - please try again": [
+    "Eksport qilib boʻlmadi, qayta urinib koʻring"
+   ],
+   "Export Images to Excel": [
+    "Rasmlarni Excel ga eksport qilish"
+   ],
+   "Export screenshot (jpeg)": [
+    "Skrinshotni eksport qilish (jpeg)"
+   ],
+   "Export screenshot (png)": [
+    "Skrinshotni eksport qilish (png)"
+   ],
+   "Export successful: %s": [
+    "Eksport qilindi: %s"
+   ],
+   "Export to .CSV": [
+    ".CSV ga eksport qilish"
+   ],
+   "Export to .JSON": [
+    ".JSON ga eksport qilish"
+   ],
+   "Export to CSV": [
+    "CSV ga eksport qilish"
+   ],
+   "Export to Excel": [
+    "Excel ga eksport qilish"
+   ],
+   "Export to full .CSV": [
+    "Toʻliq .CSV ga eksport qilish"
+   ],
+   "Export to full Excel": [
+    "Toʻliq Excel ga eksport qilish"
+   ],
+   "Export to PDF": [
+    "PDF ga eksport qilish"
+   ],
+   "Export to Pivoted .CSV": [
+    "Jamlama .CSV ga eksport qilish"
+   ],
+   "Export to Pivoted Excel": [
+    "Jamlama Excel ga eksport qilish"
+   ],
+   "Export YAML": [
+    "YAML ga eksport qilish"
+   ],
+   "Fail login count": [
+    "Muvaffaqiyatsiz kirishlar soni"
+   ],
+   "Failed": [
+    "Bajarilmadi"
+   ],
+   "failed": [
+    "bajarilmadi"
+   ],
+   "Failed to create report": [
+    "Hisobotni yaratib boʻlmadi"
+   ],
+   "Failed to export chart data. Please try again or contact your administrator.": [
+    "Diagramma maʼlumotlarini eksport qilib boʻlmadi. Qayta urinib koʻring yoki administratorga murojaat qiling."
+   ],
+   "Failed to fetch user info:": [
+    "Foydalanuvchi maʼlumotlarini olib boʻlmadi:"
+   ],
+   "Failed to generate chart edit URL": [
+    "Diagrammani tahrirlash havolasini yaratib boʻlmadi"
+   ],
+   "Failed to generate download: %s": [
+    "Yuklab olish faylini yaratib boʻlmadi: %s"
+   ],
+   "Failed to load chart data.": [
+    "Diagramma maʼlumotlarini yuklab boʻlmadi."
+   ],
+   "Failed to load columns for %s %s": [
+    "%s %s uchun ustunlarni yuklab boʻlmadi"
+   ],
+   "Failed to load dimensions for semantic view %s": [
+    "%s semantik koʻrinishi uchun kesimlarni yuklab boʻlmadi"
+   ],
+   "Failed to load drill-to-detail rows": [
+    "Tafsilot qatorlarini yuklab boʻlmadi"
+   ],
+   "Failed to stop query.": [
+    "Soʻrovni toʻxtatib boʻlmadi."
+   ],
+   "Failed to update report": [
+    "Hisobotni yangilab boʻlmadi"
+   ],
+   "Favorite": [
+    "Sevimli"
+   ],
+   "Featured": [
+    "Tavsiya etilgan"
+   ],
+   "Featured color palettes": [
+    "Tavsiya etilgan ranglar palitralari"
+   ],
+   "FEB": [
+    "FEV"
+   ],
+   "February": [
+    "Fevral"
+   ],
+   "Fetched %s": [
+    "Olingan: %s"
+   ],
+   "File name": [
+    "Fayl nomi"
+   ],
+   "File name (optional)": [
+    "Fayl nomi (ixtiyoriy)"
+   ],
+   "Filter": [
+    "Filtr"
+   ],
+   "Filter by": [
+    "Filtrlash"
+   ],
+   "Filter charts": [
+    "Diagrammalarni filtrlash"
+   ],
+   "Filter Configuration": [
+    "Filtr konfiguratsiyasi"
+   ],
+   "Filter has default value": [
+    "Filtrda standart qiymat bor"
+   ],
+   "Filter menu": [
+    "Filtr menyusi"
+   ],
+   "Filter name": [
+    "Filtr nomi"
+   ],
+   "Filter options": [
+    "Filtr parametrlari"
+   ],
+   "Filter Settings": [
+    "Filtr sozlamalari"
+   ],
+   "Filter Type": [
+    "Filtr turi"
+   ],
+   "Filter type": [
+    "Filtr turi"
+   ],
+   "Filter value is required": [
+    "Filtr qiymatini kiritish shart"
+   ],
+   "Filter your charts": [
+    "Diagrammalaringizni filtrlang"
+   ],
+   "Filters": [
+    "Filtrlar"
+   ],
+   "Filters and controls": [
+    "Filtrlar va boshqaruvlar"
+   ],
+   "Filters out of scope (%d)": [
+    "Qamrovdan tashqari filtrlar (%d)"
+   ],
+   "Filters will not be mirrored": [
+    "Filtrlar aks ettirilmaydi"
+   ],
+   "Find": [
+    "Topish"
+   ],
+   "Finish": [
+    "Yakunlash"
+   ],
+   "First": [
+    "Birinchi"
+   ],
+   "First Name": [
+    "Ism"
+   ],
+   "First name": [
+    "Ism"
+   ],
+   "First name is required": [
+    "Ismni kiritish shart"
+   ],
+   "Folders": [
+    "Papkalar"
+   ],
+   "Font size": [
+    "Shrift oʻlchami"
+   ],
+   "Forbidden": [
+    "Taqiqlangan"
+   ],
+   "Force date format": [
+    "Sana formatini majburiy qoʻllash"
+   ],
+   "Force refresh": [
+    "Majburiy yangilash"
+   ],
+   "Force refresh schema list": [
+    "Sxemalar roʻyxatini majburiy yangilash"
+   ],
+   "Force refresh table list": [
+    "Jadvallar roʻyxatini majburiy yangilash"
+   ],
+   "Forgot password?": [
+    "Parolni unutdingizmi?"
+   ],
+   "Format SQL": [
+    "SQL ni formatlash"
+   ],
+   "Format SQL query": [
+    "SQL soʻrovni formatlash"
+   ],
+   "Formatted CSV attached in email": [
+    "Emailga biriktirilgan CSV"
+   ],
+   "Formatted date": [
+    "Formatlangan sana"
+   ],
+   "Formatted value": [
+    "Formatlangan qiymat"
+   ],
+   "Formatting": [
+    "Formatlash"
+   ],
+   "Formula": [
+    "Formula"
+   ],
+   "FRI": [
+    "JUM"
+   ],
+   "Friday": [
+    "Juma"
+   ],
+   "Fullscreen is not supported in this browser.": [
+    "Bu brauzer toʻliq ekran rejimini qoʻllab-quvvatlamaydi."
+   ],
+   "Funnel Chart": [
+    "Voronka diagrammasi"
+   ],
+   "Further customize how to display each column": [
+    "Har bir ustun koʻrinishini qoʻshimcha moslashtirish"
+   ],
+   "Gantt Chart": [
+    "Gantt diagrammasi"
+   ],
+   "Gauge Chart": [
+    "Shkalali diagramma"
+   ],
+   "General information": [
+    "Umumiy maʼlumot"
+   ],
+   "General settings": [
+    "Umumiy sozlamalar"
+   ],
+   "Get the last date by the date unit.": [
+    "Sana birligi boʻyicha oxirgi sanani oladi."
+   ],
+   "Get the specified date for the holiday": [
+    "Bayram uchun koʻrsatilgan sanani oladi"
+   ],
+   "Get the specify date for the holiday": [
+    "Bayram uchun koʻrsatilgan sanani oladi"
+   ],
+   "Graph Chart": [
+    "Graf diagrammasi"
+   ],
+   "Greater Than": [
+    "Katta"
+   ],
+   "Greater Than or Equal": [
+    "Katta yoki teng"
+   ],
+   "Green for increase, red for decrease": [
+    "Oʻsish yashil, kamayish qizil"
+   ],
+   "Grid view": [
+    "Kartochkalar koʻrinishi"
+   ],
+   "Group": [
+    "Guruh"
+   ],
+   "Group By": [
+    "Guruhlash"
+   ],
+   "Group by": [
+    "Guruhlash"
+   ],
+   "Group By, Metrics or Percentage Metrics must have a value": [
+    "Guruhlash, koʻrsatkichlar yoki foizli koʻrsatkichlardan biri toʻldirilishi shart"
+   ],
+   "Groups": [
+    "Guruhlar"
+   ],
+   "Header": [
+    "Sarlavha"
+   ],
+   "Header row": [
+    "Sarlavha qatori"
+   ],
+   "Height": [
+    "Balandlik"
+   ],
+   "Hide chart description": [
+    "Diagramma tavsifini yashirish"
+   ],
+   "Hide Column": [
+    "Ustunni yashirish"
+   ],
+   "Hide password.": [
+    "Parolni yashirish."
+   ],
+   "Home": [
+    "Bosh sahifa"
+   ],
+   "Horizontal (Top)": [
+    "Gorizontal (yuqorida)"
+   ],
+   "Hour": [
+    "Soat"
+   ],
+   "hour": [
+    "soat"
+   ],
+   "Hours %s": [
+    "Soat %s"
+   ],
+   "Huge": [
+    "Juda katta"
+   ],
+   "ID column": [
+    "ID ustuni"
+   ],
+   "If enabled, this control sorts the results/values descending, otherwise it sorts the results ascending.": [
+    "Yoqilsa, natijalar kamayish tartibida, aks holda oʻsish tartibida saralanadi."
+   ],
+   "If you don't save, changes will be lost.": [
+    "Saqlamasangiz, oʻzgarishlar yoʻqoladi."
+   ],
+   "Image (PNG) embedded in email": [
+    "Emailga joylangan rasm (PNG)"
+   ],
+   "Import": [
+    "Import"
+   ],
+   "Import %s": [
+    "%s ni import qilish"
+   ],
+   "Import charts": [
+    "Diagrammalarni import qilish"
+   ],
+   "Import CSS templates": [
+    "CSS shablonlarini import qilish"
+   ],
+   "Import dashboards": [
+    "Dashbordlarni import qilish"
+   ],
+   "Import datasets": [
+    "Maʼlumotlar toʻplamlarini import qilish"
+   ],
+   "Import queries": [
+    "Soʻrovlarni import qilish"
+   ],
+   "In Range": [
+    "Oraliqda"
+   ],
+   "Increase": [
+    "Oʻsish"
+   ],
+   "Info": [
+    "Maʼlumot"
+   ],
+   "Insert token": [
+    "Token qoʻyish"
+   ],
+   "Invalid expression": [
+    "Notoʻgʻri ifoda"
+   ],
+   "Invalid input": [
+    "Notoʻgʻri qiymat kiritildi"
+   ],
+   "Invalid JSON metadata": [
+    "Notoʻgʻri JSON metamaʼlumotlari"
+   ],
+   "Invalid username or password": [
+    "Foydalanuvchi nomi yoki parol notoʻgʻri"
+   ],
+   "Inverse selection": [
+    "Tanlovni teskari qilish"
+   ],
+   "Is Active?": [
+    "Faolmi?"
+   ],
+   "Is active?": [
+    "Faolmi?"
+   ],
+   "Is dimension": [
+    "Kesimmi"
+   ],
+   "is expected to be a number": [
+    "son boʻlishi kerak"
+   ],
+   "is expected to be an integer": [
+    "butun son boʻlishi kerak"
+   ],
+   "Is filterable": [
+    "Filtrlanadimi"
+   ],
+   "Is temporal": [
+    "Vaqt ustunimi"
+   ],
+   "Item updated: %s": [
+    "Element yangilandi: %s"
+   ],
+   "JAN": [
+    "YAN"
+   ],
+   "January": [
+    "Yanvar"
+   ],
+   "JSON": [
+    "JSON"
+   ],
+   "JSON Metadata": [
+    "JSON metamaʼlumotlari"
+   ],
+   "JSON metadata is invalid!": [
+    "JSON metamaʼlumotlari notoʻgʻri!"
+   ],
+   "JUL": [
+    "IYL"
+   ],
+   "July": [
+    "Iyul"
+   ],
+   "JUN": [
+    "IYN"
+   ],
+   "June": [
+    "Iyun"
+   ],
+   "Keep editing": [
+    "Tahrirlashda davom etish"
+   ],
+   "Keyboard shortcuts": [
+    "Tezkor tugmalar"
+   ],
+   "KPI": [
+    "KPI"
+   ],
+   "Label": [
+    "Yorliq"
+   ],
+   "Label Colors": [
+    "Yorliq ranglari"
+   ],
+   "Languages": [
+    "Tillar"
+   ],
+   "Large": [
+    "Katta"
+   ],
+   "Last": [
+    "Oxirgi"
+   ],
+   "Last day": [
+    "Oxirgi kun"
+   ],
+   "Last login": [
+    "Oxirgi kirish"
+   ],
+   "Last modified": [
+    "Oxirgi oʻzgarish"
+   ],
+   "Last month": [
+    "Oxirgi oy"
+   ],
+   "Last Name": [
+    "Familiya"
+   ],
+   "Last name": [
+    "Familiya"
+   ],
+   "Last name is required": [
+    "Familiyani kiritish shart"
+   ],
+   "Last quarter": [
+    "Oxirgi chorak"
+   ],
+   "Last queried at": [
+    "Oxirgi soʻrov vaqti"
+   ],
+   "Last run": [
+    "Oxirgi ishga tushirish"
+   ],
+   "Last Updated %s": [
+    "Oxirgi yangilanish: %s"
+   ],
+   "Last Updated %s by %s": [
+    "Oxirgi yangilanish: %s, %s"
+   ],
+   "Last week": [
+    "Oxirgi hafta"
+   ],
+   "Last year": [
+    "Oxirgi yil"
+   ],
+   "Layout elements": [
+    "Joylashuv elementlari"
+   ],
+   "Least recently modified": [
+    "Eng avval oʻzgartirilgan"
+   ],
+   "Left": [
+    "Chap"
+   ],
+   "Less Than": [
+    "Kichik"
+   ],
+   "Less Than or Equal": [
+    "Kichik yoki teng"
+   ],
+   "Level %(number)s: %(field)s can't be the level's own ID column.": [
+    "%(number)s-daraja: %(field)s shu darajaning oʻz ID ustuni boʻla olmaydi."
+   ],
+   "Limit": [
+    "Chegara"
+   ],
+   "Limit type": [
+    "Chegara turi"
+   ],
+   "Limits the number of the rows that are computed in the query that is the source of the data used for this chart.": [
+    "Bu diagramma maʼlumotlari olinadigan soʻrovda hisoblanadigan qatorlar sonini cheklaydi."
+   ],
+   "Line Chart": [
+    "Chiziqli diagramma"
+   ],
+   "Link Copied!": [
+    "Havola nusxalandi!"
+   ],
+   "Linked to %(parent)s by": [
+    "%(parent)s bilan bogʻlovchi ustun"
+   ],
+   "Linked to parent by": [
+    "Yuqori daraja bilan bogʻlovchi ustun"
+   ],
+   "List Groups": [
+    "Guruhlar roʻyxati"
+   ],
+   "List Roles": [
+    "Rollar roʻyxati"
+   ],
+   "List updated": [
+    "Roʻyxat yangilandi"
+   ],
+   "List Users": [
+    "Foydalanuvchilar roʻyxati"
+   ],
+   "List view": [
+    "Roʻyxat koʻrinishi"
+   ],
+   "Loaded data cached": [
+    "Yuklangan maʼlumotlar keshlandi"
+   ],
+   "Loaded from cache": [
+    "Keshdan yuklandi"
+   ],
+   "Loaded from semantic cache": [
+    "Semantik keshdan yuklandi"
+   ],
+   "Loading": [
+    "Yuklanmoqda"
+   ],
+   "Loading filter values": [
+    "Filtr qiymatlari yuklanmoqda"
+   ],
+   "Loading timezones...": [
+    "Vaqt mintaqalari yuklanmoqda..."
+   ],
+   "Loading...": [
+    "Yuklanmoqda..."
+   ],
+   "Locate the chart": [
+    "Diagrammani topish"
+   ],
+   "Log retention": [
+    "Jurnalni saqlash muddati"
+   ],
+   "Login": [
+    "Kirish"
+   ],
+   "Login count": [
+    "Kirishlar soni"
+   ],
+   "Logout": [
+    "Chiqish"
+   ],
+   "Longer than %(limit)s": [
+    "%(limit)s dan uzun"
+   ],
+   "Lower the row limit to SQL_MAX_ROW (%s) or less.": [
+    "Qatorlar chegarasini SQL_MAX_ROW (%s) yoki undan kamroqqa tushiring."
+   ],
+   "Main": [
+    "Asosiy"
+   ],
+   "Main navigation": [
+    "Asosiy navigatsiya"
+   ],
+   "Make sure that the controls are configured properly and the datasource contains data for the selected time range": [
+    "Boshqaruvlar toʻgʻri sozlanganini va tanlangan vaqt oraligʻida manbada maʼlumot borligini tekshiring"
+   ],
+   "Manage": [
+    "Boshqarish"
+   ],
+   "Manage dashboard owners and access permissions": [
+    "Dashbord egalari va kirish huquqlarini boshqarish"
+   ],
+   "Manage email report": [
+    "Email hisobotini boshqarish"
+   ],
+   "Manage your databases": [
+    "Maʼlumotlar bazalarini boshqarish"
+   ],
+   "Mandatory": [
+    "Majburiy"
+   ],
+   "MAR": [
+    "MAR"
+   ],
+   "March": [
+    "Mart"
+   ],
+   "Match type": [
+    "Moslik turi"
+   ],
+   "Matrixify": [
+    "Matritsaga aylantirish"
+   ],
+   "Max": [
+    "Maks."
+   ],
+   "Maximum": [
+    "Maksimum"
+   ],
+   "Maximum folder nesting depth reached": [
+    "Papkalar joylashuvining eng chuqur darajasiga yetildi"
+   ],
+   "Maximum value": [
+    "Maksimal qiymat"
+   ],
+   "MAY": [
+    "MAY"
+   ],
+   "May": [
+    "May"
+   ],
+   "mean": [
+    "oʻrtacha"
+   ],
+   "Medium": [
+    "Oʻrta"
+   ],
+   "Menu": [
+    "Menyu"
+   ],
+   "Message content": [
+    "Xabar matni"
+   ],
+   "Metadata has been synced": [
+    "Metamaʼlumotlar sinxronlandi"
+   ],
+   "Metric": [
+    "Koʻrsatkich"
+   ],
+   "metric": [
+    "koʻrsatkich"
+   ],
+   "Metrics": [
+    "Koʻrsatkichlar"
+   ],
+   "Midnight": [
+    "Yarim tun"
+   ],
+   "Min": [
+    "Min."
+   ],
+   "Mine": [
+    "Meniki"
+   ],
+   "Minimum": [
+    "Minimum"
+   ],
+   "Minimum must be strictly less than maximum": [
+    "Minimum maksimumdan qatʼiy kichik boʻlishi kerak"
+   ],
+   "Minimum value": [
+    "Minimal qiymat"
+   ],
+   "Minute": [
+    "Daqiqa"
+   ],
+   "minute": [
+    "daqiqa"
+   ],
+   "minute(s)": [
+    "daqiqa"
+   ],
+   "minutes": [
+    "daqiqa"
+   ],
+   "Minutes %s": [
+    "Daqiqa %s"
+   ],
+   "Missing %s": [
+    "%s yetishmayapti"
+   ],
+   "Mixed Chart": [
+    "Aralash diagramma"
+   ],
+   "Modified": [
+    "Oʻzgartirilgan"
+   ],
+   "Modified %(date)s by %(user)s": [
+    "Oʻzgartirilgan: %(date)s, %(user)s"
+   ],
+   "Modified %s": [
+    "Oʻzgartirilgan: %s"
+   ],
+   "Modified by": [
+    "Oʻzgartirgan"
+   ],
+   "MON": [
+    "DUSH"
+   ],
+   "Monday": [
+    "Dushanba"
+   ],
+   "Month": [
+    "Oy"
+   ],
+   "month": [
+    "oy"
+   ],
+   "month to date": [
+    "oy boshidan"
+   ],
+   "Months %s": [
+    "Oy %s"
+   ],
+   "More": [
+    "Yana"
+   ],
+   "More filters": [
+    "Boshqa filtrlar"
+   ],
+   "More Options": [
+    "Boshqa parametrlar"
+   ],
+   "Moves the given set of dates by a specified interval.": [
+    "Berilgan sanalarni koʻrsatilgan oraliqqa siljitadi."
+   ],
+   "Multi-level header": [
+    "Koʻp darajali sarlavha"
+   ],
+   "must have a value": [
+    "qiymati boʻlishi shart"
+   ],
+   "N/A": [
+    "N/A"
+   ],
+   "Name": [
+    "Nomi"
+   ],
+   "name": [
+    "nomi"
+   ],
+   "Name is required": [
+    "Nomini kiritish shart"
+   ],
+   "Network Error": [
+    "Tarmoq xatosi"
+   ],
+   "Network error": [
+    "Tarmoq xatosi"
+   ],
+   "Network error while attempting to fetch resource": [
+    "Resursni olishda tarmoq xatosi"
+   ],
+   "Network error.": [
+    "Tarmoq xatosi."
+   ],
+   "New": [
+    "Yangi"
+   ],
+   "New chart": [
+    "Yangi diagramma"
+   ],
+   "New dataset": [
+    "Yangi maʼlumotlar toʻplami"
+   ],
+   "New dataset name": [
+    "Yangi maʼlumotlar toʻplami nomi"
+   ],
+   "New header": [
+    "Yangi sarlavha"
+   ],
+   "New password": [
+    "Yangi parol"
+   ],
+   "New tab": [
+    "Yangi varaq"
+   ],
+   "Next": [
+    "Keyingi"
+   ],
+   "No": [
+    "Yoʻq"
+   ],
+   "No %s yet": [
+    "Hali %s yoʻq"
+   ],
+   "No actions": [
+    "Amallar yoʻq"
+   ],
+   "No applied filters": [
+    "Qoʻllangan filtr yoʻq"
+   ],
+   "No available filters.": [
+    "Mavjud filtr yoʻq."
+   ],
+   "No charts or dashboards depend on the selected %s.": [
+    "Tanlangan %s ga bogʻliq diagramma yoki dashbord yoʻq."
+   ],
+   "No columns found": [
+    "Ustun topilmadi"
+   ],
+   "No Data": [
+    "Maʼlumot yoʻq"
+   ],
+   "No data": [
+    "Maʼlumot yoʻq"
+   ],
+   "No eligible time grains configured": [
+    "Mos vaqt birliklari sozlanmagan"
+   ],
+   "No filter": [
+    "Filtrsiz"
+   ],
+   "No filter is selected.": [
+    "Filtr tanlanmagan."
+   ],
+   "No filter isn't offered while time range limits are on.": [
+    "Vaqt oraligʻi cheklovlari yoqilganda “Filtrsiz” varianti mavjud emas."
+   ],
+   "No filters": [
+    "Filtr yoʻq"
+   ],
+   "No filters applied": [
+    "Filtr qoʻllanmagan"
+   ],
+   "No filters are currently added to this dashboard.": [
+    "Bu dashbordga hozircha filtr qoʻshilmagan."
+   ],
+   "No global filters are currently added": [
+    "Hozircha umumiy filtr qoʻshilmagan"
+   ],
+   "No items": [
+    "Elementlar yoʻq"
+   ],
+   "No limit": [
+    "Cheklovsiz"
+   ],
+   "No matching records found": [
+    "Mos yozuv topilmadi"
+   ],
+   "No records found": [
+    "Yozuv topilmadi"
+   ],
+   "No Results": [
+    "Natija yoʻq"
+   ],
+   "No results": [
+    "Natija yoʻq"
+   ],
+   "No results match your filter criteria": [
+    "Filtr shartlaringizga mos natija yoʻq"
+   ],
+   "No results were returned for this query": [
+    "Bu soʻrov natija qaytarmadi"
+   ],
+   "No roles": [
+    "Rol yoʻq"
+   ],
+   "No rows were returned for this %s": [
+    "Bu %s uchun qator qaytmadi"
+   ],
+   "No rows were returned for this dataset": [
+    "Bu maʼlumotlar toʻplami uchun qator qaytmadi"
+   ],
+   "No SQL query found": [
+    "SQL soʻrov topilmadi"
+   ],
+   "No Tags created": [
+    "Teg yaratilmagan"
+   ],
+   "No temporal columns found": [
+    "Vaqt ustunlari topilmadi"
+   ],
+   "No time columns": [
+    "Vaqt ustuni yoʻq"
+   ],
+   "None": [
+    "Hech biri"
+   ],
+   "Normal": [
+    "Normal"
+   ],
+   "Not available": [
+    "Mavjud emas"
+   ],
+   "Not available while editing. Save or discard your changes to export.": [
+    "Tahrirlash vaqtida mavjud emas. Eksport qilish uchun oʻzgarishlarni saqlang yoki bekor qiling."
+   ],
+   "Not Contains": [
+    "Oʻz ichiga olmaydi"
+   ],
+   "Not defined": [
+    "Aniqlanmagan"
+   ],
+   "Not Equal": [
+    "Teng emas"
+   ],
+   "Not set": [
+    "Belgilanmagan"
+   ],
+   "Nothing here yet": [
+    "Hozircha boʻsh"
+   ],
+   "Notification method": [
+    "Xabar yuborish usuli"
+   ],
+   "NOV": [
+    "NOY"
+   ],
+   "November": [
+    "Noyabr"
+   ],
+   "Now": [
+    "Hozir"
+   ],
+   "Number format": [
+    "Son formati"
+   ],
+   "OCT": [
+    "OKT"
+   ],
+   "October": [
+    "Oktabr"
+   ],
+   "Offline": [
+    "Oflayn"
+   ],
+   "offline": [
+    "oflayn"
+   ],
+   "OK": [
+    "OK"
+   ],
+   "On dashboards": [
+    "Dashbordlarda"
+   ],
+   "One or more annotation layers failed loading.": [
+    "Bir yoki bir nechta izoh qatlami yuklanmadi."
+   ],
+   "Oops! An error occurred!": [
+    "Xato yuz berdi!"
+   ],
+   "Open filters": [
+    "Filtrlarni ochish"
+   ],
+   "Open in SQL Lab": [
+    "SQL Lab da ochish"
+   ],
+   "Open in SQL lab": [
+    "SQL Lab da ochish"
+   ],
+   "Open SQL Lab in a new tab": [
+    "SQL Lab ni yangi varaqda ochish"
+   ],
+   "Operator": [
+    "Operator"
+   ],
+   "Options": [
+    "Parametrlar"
+   ],
+   "Options outside the time range limit are disabled.": [
+    "Vaqt oraligʻi cheklovidan tashqaridagi variantlar oʻchirilgan."
+   ],
+   "or": [
+    "yoki"
+   ],
+   "Order results by selected columns": [
+    "Natijalarni tanlangan ustunlar boʻyicha tartiblash"
+   ],
+   "Ordering": [
+    "Tartiblash"
+   ],
+   "Orientation of filter bar": [
+    "Filtr paneli joylashuvi"
+   ],
+   "Original value": [
+    "Asl qiymat"
+   ],
+   "Other": [
+    "Boshqa"
+   ],
+   "Other color palettes": [
+    "Boshqa ranglar palitralari"
+   ],
+   "Overwrite": [
+    "Ustiga yozish"
+   ],
+   "Owner": [
+    "Egasi"
+   ],
+   "Owner: %(names)s": [
+    "Egasi: %(names)s"
+   ],
+   "Owners": [
+    "Egalari"
+   ],
+   "owners": [
+    "egalari"
+   ],
+   "Owners are invalid": [
+    "Egalar notoʻgʻri koʻrsatilgan"
+   ],
+   "Page": [
+    "Sahifa"
+   ],
+   "Page length": [
+    "Sahifa hajmi"
+   ],
+   "Page navigation": [
+    "Sahifalar boʻylab oʻtish"
+   ],
+   "Page not found": [
+    "Sahifa topilmadi"
+   ],
+   "Page Size:": [
+    "Sahifa hajmi:"
+   ],
+   "Pandas resample method": [
+    "Pandas qayta namunalash usuli"
+   ],
+   "Pandas resample rule": [
+    "Pandas qayta namunalash qoidasi"
+   ],
+   "Partition column": [
+    "Boʻlinma ustuni"
+   ],
+   "Partition filter mapping": [
+    "Boʻlinma filtri moslamasi"
+   ],
+   "Password": [
+    "Parol"
+   ],
+   "Password is required": [
+    "Parolni kiritish shart"
+   ],
+   "Password:": [
+    "Parol:"
+   ],
+   "Passwords do not match!": [
+    "Parollar mos kelmadi!"
+   ],
+   "Paste": [
+    "Joylashtirish"
+   ],
+   "Pattern": [
+    "Andoza"
+   ],
+   "pending": [
+    "kutilmoqda"
+   ],
+   "Percentage change": [
+    "Foizli oʻzgarish"
+   ],
+   "Percentage metric calculation": [
+    "Foizli koʻrsatkichni hisoblash"
+   ],
+   "Percentage metrics": [
+    "Foizli koʻrsatkichlar"
+   ],
+   "Percentages": [
+    "Foizlar"
+   ],
+   "Periods": [
+    "Davrlar"
+   ],
+   "Permissions": [
+    "Ruxsatlar"
+   ],
+   "Person or group that has certified this metric": [
+    "Bu koʻrsatkichni tasdiqlagan shaxs yoki guruh"
+   ],
+   "Personal info": [
+    "Shaxsiy maʼlumotlar"
+   ],
+   "Physical": [
+    "Fizik"
+   ],
+   "Pie Chart": [
+    "Doiraviy diagramma"
+   ],
+   "Pin Column": [
+    "Ustunni mahkamlash"
+   ],
+   "Pin Left": [
+    "Chapga mahkamlash"
+   ],
+   "Pin Right": [
+    "Oʻngga mahkamlash"
+   ],
+   "Pivot Mode": [
+    "Jamlama rejimi"
+   ],
+   "Please choose a valid value": [
+    "Toʻgʻri qiymat tanlang"
+   ],
+   "Please confirm": [
+    "Tasdiqlang"
+   ],
+   "Please confirm your password": [
+    "Parolingizni tasdiqlang"
+   ],
+   "Please enter a valid email": [
+    "Toʻgʻri email kiriting"
+   ],
+   "Please enter your email": [
+    "Emailingizni kiriting"
+   ],
+   "Please enter your first name": [
+    "Ismingizni kiriting"
+   ],
+   "Please enter your last name": [
+    "Familiyangizni kiriting"
+   ],
+   "Please enter your password": [
+    "Parolingizni kiriting"
+   ],
+   "Please enter your username": [
+    "Foydalanuvchi nomingizni kiriting"
+   ],
+   "Please fix the following errors": [
+    "Quyidagi xatolarni tuzating"
+   ],
+   "Please reach out to the Chart Editor for assistance.": [
+    "Yordam uchun diagramma muharririga murojaat qiling.",
+    "Yordam uchun diagramma muharrirlariga murojaat qiling."
+   ],
+   "Port": [
+    "Port"
+   ],
+   "Powered by Apache Superset": [
+    "Apache Superset asosida ishlaydi"
+   ],
+   "Pre-filter": [
+    "Oldindan filtrlash"
+   ],
+   "Pre-filter available values": [
+    "Mavjud qiymatlarni oldindan filtrlash"
+   ],
+   "Predictive Analytics": [
+    "Bashoratli tahlil"
+   ],
+   "Preparing dashboard Excel export…": [
+    "Dashbordning Excel eksporti tayyorlanmoqda…"
+   ],
+   "Preparing export…": [
+    "Eksport tayyorlanmoqda…"
+   ],
+   "Preview": [
+    "Oldindan koʻrish"
+   ],
+   "Previous": [
+    "Oldingi"
+   ],
+   "previous calendar month": [
+    "oldingi kalendar oy"
+   ],
+   "previous calendar quarter": [
+    "oldingi kalendar chorak"
+   ],
+   "previous calendar week": [
+    "oldingi kalendar hafta"
+   ],
+   "previous calendar year": [
+    "oldingi kalendar yil"
+   ],
+   "Proceed": [
+    "Davom etish"
+   ],
+   "Processing export for %s": [
+    "%s eksporti tayyorlanmoqda"
+   ],
+   "Processing export...": [
+    "Eksport tayyorlanmoqda..."
+   ],
+   "Published": [
+    "Eʼlon qilingan"
+   ],
+   "Quarter": [
+    "Chorak"
+   ],
+   "quarter": [
+    "chorak"
+   ],
+   "quarter to date": [
+    "chorak boshidan"
+   ],
+   "Quarters %s": [
+    "Chorak %s"
+   ],
+   "Queries": [
+    "Soʻrovlar"
+   ],
+   "Query": [
+    "Soʻrov"
+   ],
+   "query": [
+    "soʻrov"
+   ],
+   "Query %s: %s": [
+    "Soʻrov %s: %s"
+   ],
+   "Query History": [
+    "Soʻrovlar tarixi"
+   ],
+   "Query history": [
+    "Soʻrovlar tarixi"
+   ],
+   "Query inspector": [
+    "Soʻrov tafsilotlari"
+   ],
+   "Query mode": [
+    "Soʻrov rejimi"
+   ],
+   "Query preview": [
+    "Soʻrovni oldindan koʻrish"
+   ],
+   "Radar Chart": [
+    "Radar diagrammasi"
+   ],
+   "Range filter": [
+    "Oraliq filtri"
+   ],
+   "Range not applied. Correct the highlighted dates.": [
+    "Oraliq qoʻllanmadi. Belgilangan sanalarni toʻgʻrilang."
+   ],
+   "Range Type": [
+    "Oraliq turi"
+   ],
+   "Range type": [
+    "Oraliq turi"
+   ],
+   "Ratio": [
+    "Nisbat"
+   ],
+   "Recently Archived": [
+    "Yaqinda arxivlangan"
+   ],
+   "Recently modified": [
+    "Yaqinda oʻzgartirilgan"
+   ],
+   "Recents": [
+    "Yaqinda ochilganlar"
+   ],
+   "Recipients are separated by \",\" or \";\"": [
+    "Qabul qiluvchilar “,” yoki “;” bilan ajratiladi"
+   ],
+   "Red for increase, green for decrease": [
+    "Oʻsish qizil, kamayish yashil"
+   ],
+   "Redo the action": [
+    "Amalni qayta bajarish"
+   ],
+   "Refresh dashboard": [
+    "Dashbordni yangilash"
+   ],
+   "Refresh frequency": [
+    "Yangilash chastotasi"
+   ],
+   "Refresh interval": [
+    "Yangilash oraligʻi"
+   ],
+   "Refresh interval saved": [
+    "Yangilash oraligʻi saqlandi"
+   ],
+   "Refresh settings": [
+    "Yangilash sozlamalari"
+   ],
+   "Refresh table schema": [
+    "Jadval sxemasini yangilash"
+   ],
+   "Refreshing charts": [
+    "Diagrammalar yangilanmoqda"
+   ],
+   "Register": [
+    "Roʻyxatdan oʻtish"
+   ],
+   "Registration date": [
+    "Roʻyxatdan oʻtgan sana"
+   ],
+   "Registration successful": [
+    "Roʻyxatdan oʻtdingiz"
+   ],
+   "Regular": [
+    "Oddiy"
+   ],
+   "Relative Date/Time": [
+    "Nisbiy sana/vaqt"
+   ],
+   "Relative period": [
+    "Nisbiy davr"
+   ],
+   "Relative quantity": [
+    "Nisbiy miqdor"
+   ],
+   "Reload": [
+    "Qayta yuklash"
+   ],
+   "Remove color mapping": [
+    "Rang moslamasini olib tashlash"
+   ],
+   "Remove cross-filter": [
+    "Kross-filtrni olib tashlash"
+   ],
+   "Remove filter": [
+    "Filtrni olib tashlash"
+   ],
+   "Remove from favorites": [
+    "Sevimlilardan olib tashlash"
+   ],
+   "Rename tab": [
+    "Varaq nomini oʻzgartirish"
+   ],
+   "Render columns in HTML format": [
+    "Ustunlarni HTML formatida koʻrsatish"
+   ],
+   "Renders table cells as HTML when applicable. For example, HTML <a> tags will be rendered as hyperlinks.": [
+    "Imkon boʻlganda jadval kataklarini HTML sifatida koʻrsatadi. Masalan, HTML <a> teglari giperhavola boʻlib chiqadi."
+   ],
+   "Replace": [
+    "Almashtirish"
+   ],
+   "Report": [
+    "Hisobot"
+   ],
+   "report": [
+    "hisobot"
+   ],
+   "Report a bug": [
+    "Xato haqida xabar berish"
+   ],
+   "Report Name": [
+    "Hisobot nomi"
+   ],
+   "Report updated": [
+    "Hisobot yangilandi"
+   ],
+   "Reports": [
+    "Hisobotlar"
+   ],
+   "reports": [
+    "hisobotlar"
+   ],
+   "Request Access": [
+    "Kirish huquqini soʻrash"
+   ],
+   "Request timed out": [
+    "Soʻrovni kutish vaqti tugadi"
+   ],
+   "Required": [
+    "Majburiy"
+   ],
+   "Resample": [
+    "Qayta namunalash"
+   ],
+   "Reselect saved filter values": [
+    "Saqlangan filtr qiymatlarini qayta tanlang"
+   ],
+   "Reset": [
+    "Asliga qaytarish"
+   ],
+   "Reset and reselect values": [
+    "Asliga qaytarib, qiymatlarni qayta tanlash"
+   ],
+   "Reset Columns": [
+    "Ustunlarni asliga qaytarish"
+   ],
+   "Reset columns": [
+    "Ustunlarni asliga qaytarish"
+   ],
+   "Reset my password": [
+    "Parolimni almashtirish"
+   ],
+   "Reset password": [
+    "Parolni almashtirish"
+   ],
+   "Resize": [
+    "Oʻlchamini oʻzgartirish"
+   ],
+   "Restore default values": [
+    "Standart qiymatlarni tiklash"
+   ],
+   "Restore filter": [
+    "Filtrni tiklash"
+   ],
+   "Restore this version": [
+    "Bu versiyani tiklash"
+   ],
+   "Results": [
+    "Natijalar"
+   ],
+   "Results %s": [
+    "Natijalar %s"
+   ],
+   "Retry": [
+    "Qayta urinish"
+   ],
+   "Retry filter": [
+    "Filtrni qayta yuklash"
+   ],
+   "Return to specific datetime.": [
+    "Aniq sana va vaqtga qaytaradi."
+   ],
+   "Right": [
+    "Oʻng"
+   ],
+   "Right-click on a dimension value to drill to detail by that value.": [
+    "Qiymat boʻyicha tafsilotlarni ochish uchun kesim qiymatini sichqonchaning oʻng tugmasi bilan bosing."
+   ],
+   "Role": [
+    "Rol"
+   ],
+   "Roles": [
+    "Rollar"
+   ],
+   "Row": [
+    "Qator"
+   ],
+   "Row height": [
+    "Qator balandligi"
+   ],
+   "Row Level Security": [
+    "Qator darajasidagi xavfsizlik"
+   ],
+   "Row limit": [
+    "Qatorlar chegarasi"
+   ],
+   "Rows": [
+    "Qatorlar"
+   ],
+   "Rows per page, 0 means no pagination": [
+    "Sahifadagi qatorlar soni, 0 – sahifalarga boʻlmaslik"
+   ],
+   "Rule": [
+    "Qoida"
+   ],
+   "Run a new query using the \"Update chart\" button or": [
+    "“Diagrammani yangilash” tugmasi orqali yangi soʻrov yuboring yoki"
+   ],
+   "Run query": [
+    "Soʻrovni bajarish"
+   ],
+   "Running": [
+    "Bajarilmoqda"
+   ],
+   "running": [
+    "bajarilmoqda"
+   ],
+   "Samples": [
+    "Namuna qatorlar"
+   ],
+   "Sankey Chart": [
+    "Sankey diagrammasi"
+   ],
+   "SAT": [
+    "SHAN"
+   ],
+   "Saturday": [
+    "Shanba"
+   ],
+   "Save": [
+    "Saqlash"
+   ],
+   "Save & Explore": [
+    "Saqlash va tahlil qilish"
+   ],
+   "Save as": [
+    "Boshqa nom bilan saqlash"
+   ],
+   "Save as dataset": [
+    "Maʼlumotlar toʻplami sifatida saqlash"
+   ],
+   "Save as new": [
+    "Yangi sifatida saqlash"
+   ],
+   "Save as:": [
+    "Boshqa nom bilan saqlash:"
+   ],
+   "Save changes": [
+    "Oʻzgarishlarni saqlash"
+   ],
+   "Save changes to your dashboard?": [
+    "Dashborddagi oʻzgarishlar saqlansinmi?"
+   ],
+   "Save chart": [
+    "Diagrammani saqlash"
+   ],
+   "Save dashboard": [
+    "Dashbordni saqlash"
+   ],
+   "Save for this session": [
+    "Shu seans uchun saqlash"
+   ],
+   "Save or Overwrite Dataset": [
+    "Maʼlumotlar toʻplamini saqlash yoki ustiga yozish"
+   ],
+   "Save query": [
+    "Soʻrovni saqlash"
+   ],
+   "Save the dataset before validating against data.": [
+    "Maʼlumotlar bilan tekshirishdan oldin toʻplamni saqlang."
+   ],
+   "Save this query as a virtual dataset to continue exploring": [
+    "Tahlilni davom ettirish uchun bu soʻrovni virtual maʼlumotlar toʻplami sifatida saqlang"
+   ],
+   "Saved": [
+    "Saqlangan"
+   ],
+   "Saved Queries": [
+    "Saqlangan soʻrovlar"
+   ],
+   "Saved queries": [
+    "Saqlangan soʻrovlar"
+   ],
+   "Saving...": [
+    "Saqlanmoqda..."
+   ],
+   "Schedule": [
+    "Reja"
+   ],
+   "Schedule a new email report": [
+    "Yangi email hisobotini rejalashtirish"
+   ],
+   "Schedule type": [
+    "Reja turi"
+   ],
+   "Scheduled": [
+    "Rejalashtirilgan"
+   ],
+   "Schema": [
+    "Sxema"
+   ],
+   "Scope": [
+    "Qamrov"
+   ],
+   "Scoping": [
+    "Qamrov"
+   ],
+   "Screenshot width": [
+    "Skrinshot kengligi"
+   ],
+   "Search": [
+    "Qidirish"
+   ],
+   "Search %s record": [
+    "%s ta yozuvdan qidirish",
+    "%s ta yozuvdan qidirish"
+   ],
+   "Search %s records": [
+    "%s ta yozuvdan qidirish"
+   ],
+   "Search / Filter": [
+    "Qidirish / filtrlash"
+   ],
+   "Search all metrics & columns": [
+    "Barcha koʻrsatkich va ustunlardan qidirish"
+   ],
+   "Search box": [
+    "Qidiruv maydoni"
+   ],
+   "Search by": [
+    "Qidirish mezoni"
+   ],
+   "Search columns": [
+    "Ustunlarni qidirish"
+   ],
+   "Search columns...": [
+    "Ustunlarni qidirish..."
+   ],
+   "Search Dashboards": [
+    "Dashbordlarni qidirish"
+   ],
+   "Search editors": [
+    "Muharrirlarni qidirish"
+   ],
+   "Search in filters": [
+    "Filtrlardan qidirish"
+   ],
+   "Search owners": [
+    "Egalarni qidirish"
+   ],
+   "Search roles": [
+    "Rollarni qidirish"
+   ],
+   "Search tags": [
+    "Teglarni qidirish"
+   ],
+   "Search viewers": [
+    "Koʻruvchilarni qidirish"
+   ],
+   "Search...": [
+    "Qidirish..."
+   ],
+   "Second": [
+    "Soniya"
+   ],
+   "seconds": [
+    "soniya"
+   ],
+   "Seconds %s": [
+    "Soniya %s"
+   ],
+   "Security": [
+    "Xavfsizlik"
+   ],
+   "See all %(tableName)s": [
+    "%(tableName)s ni toʻliq koʻrish"
+   ],
+   "See less": [
+    "Kamroq koʻrsatish"
+   ],
+   "See more": [
+    "Koʻproq koʻrsatish"
+   ],
+   "Select": [
+    "Tanlash"
+   ],
+   "Select %s or type to search %s": [
+    "%s ni tanlang yoki %s ichidan qidirish uchun yozing"
+   ],
+   "Select ...": [
+    "Tanlang ..."
+   ],
+   "Select a column": [
+    "Ustunni tanlang"
+   ],
+   "Select a CSS template": [
+    "CSS shablonini tanlang"
+   ],
+   "Select a dataset": [
+    "Maʼlumotlar toʻplamini tanlang"
+   ],
+   "Select a dimension": [
+    "Kesimni tanlang"
+   ],
+   "Select a tab": [
+    "Varaqni tanlang"
+   ],
+   "Select a theme": [
+    "Mavzuni tanlang"
+   ],
+   "Select a time range within this dashboard's limits.": [
+    "Bu dashbord cheklovlari doirasida vaqt oraligʻini tanlang."
+   ],
+   "Select All": [
+    "Hammasini tanlash"
+   ],
+   "Select all": [
+    "Hammasini tanlash"
+   ],
+   "Select catalog or type to search catalogs": [
+    "Katalogni tanlang yoki qidirish uchun yozing"
+   ],
+   "Select chart": [
+    "Diagrammani tanlang"
+   ],
+   "Select charts": [
+    "Diagrammalarni tanlang"
+   ],
+   "Select color scheme": [
+    "Ranglar sxemasini tanlang"
+   ],
+   "Select column": [
+    "Ustunni tanlang"
+   ],
+   "Select columns that will be displayed in the table. You can multiselect columns.": [
+    "Jadvalda koʻrsatiladigan ustunlarni tanlang. Bir nechtasini tanlash mumkin."
+   ],
+   "Select dashboards": [
+    "Dashbordlarni tanlang"
+   ],
+   "Select Database and Schema": [
+    "Maʼlumotlar bazasi va sxemani tanlang"
+   ],
+   "Select database or type to search databases": [
+    "Maʼlumotlar bazasini tanlang yoki qidirish uchun yozing"
+   ],
+   "Select editors": [
+    "Muharrirlarni tanlang"
+   ],
+   "Select Filter": [
+    "Filtrni tanlang"
+   ],
+   "Select filter": [
+    "Filtrni tanlang"
+   ],
+   "Select format": [
+    "Formatni tanlang"
+   ],
+   "Select owners": [
+    "Egalarni tanlang"
+   ],
+   "Select page size": [
+    "Sahifa hajmini tanlang"
+   ],
+   "Select roles": [
+    "Rollarni tanlang"
+   ],
+   "Select schema": [
+    "Sxemani tanlang"
+   ],
+   "Select schema or type to search schemas": [
+    "Sxemani tanlang yoki qidirish uchun yozing"
+   ],
+   "Select scheme": [
+    "Ranglar sxemasini tanlang"
+   ],
+   "Select table or type to search tables": [
+    "Jadvalni tanlang yoki qidirish uchun yozing"
+   ],
+   "Select Tags": [
+    "Teglarni tanlang"
+   ],
+   "Select users": [
+    "Foydalanuvchilarni tanlang"
+   ],
+   "Select Value": [
+    "Qiymatni tanlang"
+   ],
+   "Selected": [
+    "Tanlangan"
+   ],
+   "Semantic Layer": [
+    "Semantik qatlam"
+   ],
+   "Semantic View": [
+    "Semantik koʻrinish"
+   ],
+   "SEP": [
+    "SEN"
+   ],
+   "September": [
+    "Sentabr"
+   ],
+   "Sequential": [
+    "Ketma-ket"
+   ],
+   "Series limit": [
+    "Seriyalar chegarasi"
+   ],
+   "Server Page Length": [
+    "Server sahifasi hajmi"
+   ],
+   "Server pagination": [
+    "Server tomonida sahifalash"
+   ],
+   "Set auto-refresh": [
+    "Avtomatik yangilashni sozlash"
+   ],
+   "Set filter mapping": [
+    "Filtr moslamasini sozlash"
+   ],
+   "Set up an email report": [
+    "Email hisobotini sozlash"
+   ],
+   "Settings": [
+    "Sozlamalar"
+   ],
+   "Share": [
+    "Ulashish"
+   ],
+   "Share canvas": [
+    "Kanvasni ulashish"
+   ],
+   "Share chart by email": [
+    "Diagrammani email orqali ulashish"
+   ],
+   "Share permalink by email": [
+    "Doimiy havolani email orqali ulashish"
+   ],
+   "Show": [
+    "Koʻrsatish"
+   ],
+   "Show %s entries": [
+    "%s ta yozuvni koʻrsatish"
+   ],
+   "Show cell bars for all columns": [
+    "Barcha ustunlarda katak ustunchalarini koʻrsatish"
+   ],
+   "Show chart description": [
+    "Diagramma tavsifini koʻrsatish"
+   ],
+   "Show columns total": [
+    "Ustunlar jamini koʻrsatish"
+   ],
+   "Show CREATE VIEW statement": [
+    "CREATE VIEW buyrugʻini koʻrsatish"
+   ],
+   "Show empty columns": [
+    "Boʻsh ustunlarni koʻrsatish"
+   ],
+   "Show entries per page": [
+    "Sahifadagi yozuvlar soni"
+   ],
+   "Show info tooltip": [
+    "Maʼlumot maslahatini koʻrsatish"
+   ],
+   "Show only my charts": [
+    "Faqat mening diagrammalarim"
+   ],
+   "Show password.": [
+    "Parolni koʻrsatish."
+   ],
+   "Show rows total": [
+    "Qatorlar jamini koʻrsatish"
+   ],
+   "Show summary": [
+    "Yakuniy qatorni koʻrsatish"
+   ],
+   "Show total aggregations of selected metrics. Note that row limit does not apply to the result.": [
+    "Tanlangan koʻrsatkichlarning umumiy jamini koʻrsatadi. Qatorlar chegarasi natijaga taʼsir qilmaydi."
+   ],
+   "Sign in": [
+    "Kirish"
+   ],
+   "Sign in with": [
+    "Kirish usuli:"
+   ],
+   "Simple": [
+    "Oddiy"
+   ],
+   "Single Value": [
+    "Bitta qiymat"
+   ],
+   "Single value": [
+    "Bitta qiymat"
+   ],
+   "Small": [
+    "Kichik"
+   ],
+   "Solid": [
+    "Yaxlit"
+   ],
+   "Solid background": [
+    "Yaxlit fon"
+   ],
+   "Some required filters on other tabs have values and will not be cleared": [
+    "Boshqa varaqlardagi ayrim majburiy filtrlarda qiymat bor, ular tozalanmaydi"
+   ],
+   "Some roles do not exist": [
+    "Ayrim rollar mavjud emas"
+   ],
+   "Something went wrong.": [
+    "Nimadir xato ketdi."
+   ],
+   "Sorry, an error occurred": [
+    "Kechirasiz, xato yuz berdi"
+   ],
+   "Sorry, an unknown error occurred": [
+    "Kechirasiz, nomaʼlum xato yuz berdi"
+   ],
+   "Sorry, an unknown error occurred.": [
+    "Kechirasiz, nomaʼlum xato yuz berdi."
+   ],
+   "Sorry, something went wrong. Try again later.": [
+    "Kechirasiz, nimadir xato ketdi. Keyinroq qayta urinib koʻring."
+   ],
+   "Sorry, your browser does not support copying.": [
+    "Kechirasiz, brauzeringiz nusxalashni qoʻllab-quvvatlamaydi."
+   ],
+   "Sort": [
+    "Saralash"
+   ],
+   "Sort Ascending": [
+    "Oʻsish boʻyicha saralash"
+   ],
+   "Sort ascending": [
+    "Oʻsish boʻyicha saralash"
+   ],
+   "Sort by": [
+    "Saralash"
+   ],
+   "Sort by %s": [
+    "%s boʻyicha saralash"
+   ],
+   "Sort Descending": [
+    "Kamayish boʻyicha saralash"
+   ],
+   "Sort descending": [
+    "Kamayish boʻyicha saralash"
+   ],
+   "Sort filter values": [
+    "Filtr qiymatlarini saralash"
+   ],
+   "Sort Metric": [
+    "Saralash koʻrsatkichi"
+   ],
+   "Sort metric": [
+    "Saralash koʻrsatkichi"
+   ],
+   "Sort order": [
+    "Saralash tartibi"
+   ],
+   "Sort query by": [
+    "Soʻrovni saralash"
+   ],
+   "Sort type": [
+    "Saralash turi"
+   ],
+   "Source": [
+    "Manba"
+   ],
+   "Specific Date/Time": [
+    "Aniq sana/vaqt"
+   ],
+   "SQL": [
+    "SQL"
+   ],
+   "SQL expression": [
+    "SQL ifoda"
+   ],
+   "SQL Lab": [
+    "SQL Lab"
+   ],
+   "SQL Lab queries": [
+    "SQL Lab soʻrovlari"
+   ],
+   "SQL Query": [
+    "SQL soʻrov"
+   ],
+   "SQL query": [
+    "SQL soʻrov"
+   ],
+   "Start (inclusive)": [
+    "Boshlanish (kiritilgan holda)"
+   ],
+   "Start date included in time range": [
+    "Boshlanish sanasi vaqt oraligʻiga kiradi"
+   ],
+   "Started": [
+    "Boshlangan"
+   ],
+   "Starts With": [
+    "Shu bilan boshlanadi"
+   ],
+   "Starts with (ILIKE x%)": [
+    "Shu bilan boshlanadi (ILIKE x%)"
+   ],
+   "State": [
+    "Holat"
+   ],
+   "Status": [
+    "Holat"
+   ],
+   "Status: Draft": [
+    "Holat: qoralama"
+   ],
+   "Status: Published": [
+    "Holat: eʼlon qilingan"
+   ],
+   "STEP %(stepCurr)s OF %(stepLast)s": [
+    "QADAM %(stepCurr)s / %(stepLast)s"
+   ],
+   "Stop": [
+    "Toʻxtatish"
+   ],
+   "Stop query": [
+    "Soʻrovni toʻxtatish"
+   ],
+   "Style": [
+    "Uslub"
+   ],
+   "Styling": [
+    "Uslub"
+   ],
+   "Subjects": [
+    "Subyektlar"
+   ],
+   "Subtotal": [
+    "Oraliq jami"
+   ],
+   "Success": [
+    "Muvaffaqiyatli"
+   ],
+   "success": [
+    "muvaffaqiyatli"
+   ],
+   "Successfully changed dataset!": [
+    "Maʼlumotlar toʻplami almashtirildi!"
+   ],
+   "Sum": [
+    "Yigʻindi"
+   ],
+   "sum": [
+    "yigʻindi"
+   ],
+   "Summary": [
+    "Xulosa"
+   ],
+   "Summary aggregation": [
+    "Yakuniy jamlash"
+   ],
+   "SUN": [
+    "YAK"
+   ],
+   "Sunday": [
+    "Yakshanba"
+   ],
+   "Superset Chart": [
+    "Superset diagrammasi"
+   ],
+   "Superset chart": [
+    "Superset diagrammasi"
+   ],
+   "Swap %s": [
+    "%s ni almashtirish"
+   ],
+   "Swap dataset": [
+    "Maʼlumotlar toʻplamini almashtirish"
+   ],
+   "Syntax": [
+    "Sintaksis"
+   ],
+   "System": [
+    "Tizim"
+   ],
+   "Tab name": [
+    "Varaq nomi"
+   ],
+   "Tab settings": [
+    "Varaq sozlamalari"
+   ],
+   "Tab title": [
+    "Varaq sarlavhasi"
+   ],
+   "Table": [
+    "Jadval"
+   ],
+   "Table columns": [
+    "Jadval ustunlari"
+   ],
+   "TABLES": [
+    "JADVALLAR"
+   ],
+   "Tables": [
+    "Jadvallar"
+   ],
+   "Tabs": [
+    "Varaqlar"
+   ],
+   "Tabular": [
+    "Jadval koʻrinishida"
+   ],
+   "Tag": [
+    "Teg"
+   ],
+   "tag": [
+    "teg"
+   ],
+   "Tag created": [
+    "Teg yaratildi"
+   ],
+   "Tag name": [
+    "Teg nomi"
+   ],
+   "Tag updated": [
+    "Teg yangilandi"
+   ],
+   "Tags": [
+    "Teglar"
+   ],
+   "tags": [
+    "teglar"
+   ],
+   "Target value": [
+    "Maqsad qiymati"
+   ],
+   "Template parameters": [
+    "Shablon parametrlari"
+   ],
+   "Text / Markdown": [
+    "Matn / Markdown"
+   ],
+   "Text embedded in email": [
+    "Emailga joylangan matn"
+   ],
+   "The changes needed changed since you reviewed them. No changes are needed any more.": [
+    "Kerakli oʻzgarishlar siz koʻrib chiqqaningizdan keyin yangilandi. Endi hech narsani oʻzgartirish shart emas."
+   ],
+   "The changes needed changed since you reviewed them. Review the new list.": [
+    "Kerakli oʻzgarishlar siz koʻrib chiqqaningizdan keyin yangilandi. Yangi roʻyxatni koʻrib chiqing."
+   ],
+   "The chart data is too large to download. Please try reducing the date range, limiting rows, or using fewer columns.": [
+    "Diagramma maʼlumotlari yuklab olish uchun juda katta. Sana oraligʻini qisqartiring, qatorlarni cheklang yoki kamroq ustun tanlang."
+   ],
+   "The columns allowed for this control are no longer in the dataset. Ask the dashboard owner to update it.": [
+    "Bu boshqaruv uchun ruxsat etilgan ustunlar endi maʼlumotlar toʻplamida yoʻq. Dashbord egasidan yangilashni soʻrang."
+   ],
+   "The dashboard has been saved": [
+    "Dashbord saqlandi"
+   ],
+   "The dataset associated with this chart no longer exists": [
+    "Bu diagrammaga bogʻlangan maʼlumotlar toʻplami endi mavjud emas"
+   ],
+   "The dataset has been saved": [
+    "Maʼlumotlar toʻplami saqlandi"
+   ],
+   "The datasource couldn't be loaded": [
+    "Maʼlumot manbaini yuklab boʻlmadi"
+   ],
+   "The display name of your dashboard": [
+    "Dashbordingizning koʻrinadigan nomi"
+   ],
+   "The filters from the link you opened could not be loaded, so this link shares the default view.": [
+    "Siz ochgan havoladagi filtrlarni yuklab boʻlmadi, shuning uchun bu havola standart koʻrinishni ulashadi."
+   ],
+   "The report has been created": [
+    "Hisobot yaratildi"
+   ],
+   "Theme": [
+    "Mavzu"
+   ],
+   "theme": [
+    "mavzu"
+   ],
+   "Themes": [
+    "Mavzular"
+   ],
+   "There are no components added to this tab": [
+    "Bu varaqqa komponent qoʻshilmagan"
+   ],
+   "There are unsaved changes.": [
+    "Saqlanmagan oʻzgarishlar bor."
+   ],
+   "There was an error fetching dataset": [
+    "Maʼlumotlar toʻplamini olishda xato yuz berdi"
+   ],
+   "There was an error loading the chart data": [
+    "Diagramma maʼlumotlarini yuklashda xato yuz berdi"
+   ],
+   "There was an issue archiving the selected dashboards: %s": [
+    "Tanlangan dashbordlarni arxivlashda muammo yuz berdi: %s"
+   ],
+   "There was an issue deleting %s": [
+    "%s ni oʻchirishda muammo yuz berdi"
+   ],
+   "There was an issue deleting %s: %s": [
+    "%s ni oʻchirishda muammo yuz berdi: %s"
+   ],
+   "There was an issue deleting the selected dashboards: %s": [
+    "Tanlangan dashbordlarni oʻchirishda muammo yuz berdi: %s"
+   ],
+   "There was an issue exporting the selected charts": [
+    "Tanlangan diagrammalarni eksport qilishda muammo yuz berdi"
+   ],
+   "There was an issue exporting the selected dashboards": [
+    "Tanlangan dashbordlarni eksport qilishda muammo yuz berdi"
+   ],
+   "There was an issue fetching your chart: %s": [
+    "Diagrammangizni olishda muammo yuz berdi: %s"
+   ],
+   "There was an issue fetching your dashboards: %s": [
+    "Dashbordlaringizni olishda muammo yuz berdi: %s"
+   ],
+   "There was an issue fetching your recent activity: %s": [
+    "Soʻnggi faolligingizni olishda muammo yuz berdi: %s"
+   ],
+   "There was an issue fetching your saved queries: %s": [
+    "Saqlangan soʻrovlaringizni olishda muammo yuz berdi: %s"
+   ],
+   "This action will permanently delete %s.": [
+    "Bu amal %s ni butunlay oʻchiradi."
+   ],
+   "This action will permanently delete the saved query.": [
+    "Bu amal saqlangan soʻrovni butunlay oʻchiradi."
+   ],
+   "This chart applies cross-filters to charts whose datasets contain columns with the same name.": [
+    "Bu diagramma kross-filtrlarni maʼlumotlar toʻplamida xuddi shu nomli ustun bor diagrammalarga qoʻllaydi."
+   ],
+   "This chart's cross-filtering scope doesn't include any other charts.": [
+    "Bu diagrammaning kross-filtr qamrovida boshqa diagramma yoʻq."
+   ],
+   "This dashboard is now hidden": [
+    "Bu dashbord endi yashirin"
+   ],
+   "This dashboard is now published": [
+    "Bu dashbord endi eʼlon qilingan"
+   ],
+   "this dashboard is unavailable or you no longer have access.": [
+    "bu dashbord mavjud emas yoki sizda endi unga kirish huquqi yoʻq."
+   ],
+   "This dashboard was saved successfully.": [
+    "Dashbord saqlandi."
+   ],
+   "This filter isn't applied to any charts yet": [
+    "Bu filtr hali hech qaysi diagrammaga qoʻllanmagan"
+   ],
+   "This filter needs a value before the changes can be applied: %s": [
+    "Oʻzgarishlarni qoʻllash uchun bu filtrga qiymat kerak: %s",
+    "Oʻzgarishlarni qoʻllash uchun bu filtrlarga qiymat kerak: %s"
+   ],
+   "This may be triggered by:": [
+    "Buni quyidagilar keltirib chiqargan boʻlishi mumkin:"
+   ],
+   "This metric might be incompatible with current %s": [
+    "Bu koʻrsatkich joriy %s bilan mos kelmasligi mumkin"
+   ],
+   "This saved filter state predates the member-ID format. Reset it and explicitly choose its values again.": [
+    "Filtrning bu saqlangan holati eski ID formatida. Uni asliga qaytaring va qiymatlarni qayta tanlang."
+   ],
+   "This semantic view does not support server pagination.": [
+    "Bu semantik koʻrinish server tomonida sahifalashni qoʻllab-quvvatlamaydi."
+   ],
+   "This table already has a dataset": [
+    "Bu jadvalda maʼlumotlar toʻplami allaqachon bor"
+   ],
+   "This time range is empty. Choose an end time later than the start time.": [
+    "Bu vaqt oraligʻi boʻsh. Boshlanish vaqtidan keyingi tugash vaqtini tanlang."
+   ],
+   "This visualization type does not support cross-filtering.": [
+    "Bu vizuallashtirish turi kross-filtrni qoʻllab-quvvatlamaydi."
+   ],
+   "Threshold": [
+    "Chegara qiymat"
+   ],
+   "THU": [
+    "PAY"
+   ],
+   "Thumbnails": [
+    "Kichik rasmlar"
+   ],
+   "Thursday": [
+    "Payshanba"
+   ],
+   "Time": [
+    "Vaqt"
+   ],
+   "Time column": [
+    "Vaqt ustuni"
+   ],
+   "Time comparison": [
+    "Vaqt boʻyicha taqqoslash"
+   ],
+   "Time filter": [
+    "Vaqt filtri"
+   ],
+   "Time Grain": [
+    "Vaqt birligi"
+   ],
+   "Time grain": [
+    "Vaqt birligi"
+   ],
+   "Time Range": [
+    "Vaqt oraligʻi"
+   ],
+   "Time range": [
+    "Vaqt oraligʻi"
+   ],
+   "Time range could not be checked.": [
+    "Vaqt oraligʻini tekshirib boʻlmadi."
+   ],
+   "Time range limits": [
+    "Vaqt oraligʻi cheklovlari"
+   ],
+   "Time range limits could not be loaded. Queries are paused to protect the database.": [
+    "Vaqt oraligʻi cheklovlarini yuklab boʻlmadi. Maʼlumotlar bazasini himoya qilish uchun soʻrovlar toʻxtatib turildi."
+   ],
+   "Time shift": [
+    "Vaqt siljishi"
+   ],
+   "Timeout error": [
+    "Kutish vaqti tugadi"
+   ],
+   "Times in %(timezone)s.": [
+    "Vaqtlar %(timezone)s boʻyicha."
+   ],
+   "Timestamp format": [
+    "Vaqt belgisi formati"
+   ],
+   "Timezone": [
+    "Vaqt mintaqasi"
+   ],
+   "Timezone selector": [
+    "Vaqt mintaqasini tanlash"
+   ],
+   "Tiny": [
+    "Juda kichik"
+   ],
+   "Title": [
+    "Sarlavha"
+   ],
+   "Title is required": [
+    "Sarlavhani kiritish shart"
+   ],
+   "To entire row": [
+    "Butun qatorga"
+   ],
+   "To text color": [
+    "Matn rangiga"
+   ],
+   "Tool Panel": [
+    "Asboblar paneli"
+   ],
+   "Top": [
+    "Yuqori"
+   ],
+   "Total": [
+    "Jami"
+   ],
+   "Total (%(aggregatorName)s)": [
+    "Jami (%(aggregatorName)s)"
+   ],
+   "Transparent": [
+    "Shaffof"
+   ],
+   "Transparent background": [
+    "Shaffof fon"
+   ],
+   "Tree Chart": [
+    "Daraxtsimon diagramma"
+   ],
+   "Trend colors": [
+    "Trend ranglari"
+   ],
+   "Truncate Metric": [
+    "Koʻrsatkich nomini qisqartirish"
+   ],
+   "Truncates the specified date to the accuracy specified by the date unit.": [
+    "Koʻrsatilgan sanani tanlangan sana birligi aniqligigacha qisqartiradi."
+   ],
+   "Try again": [
+    "Qayta urinib koʻring"
+   ],
+   "Try different criteria to display results.": [
+    "Natijalarni koʻrish uchun boshqa shartlarni sinab koʻring."
+   ],
+   "TUE": [
+    "SESH"
+   ],
+   "Tuesday": [
+    "Seshanba"
+   ],
+   "Turn off server pagination": [
+    "Server tomonida sahifalashni oʻchirish"
+   ],
+   "Type": [
+    "Turi"
+   ],
+   "Type \"%s\" to confirm": [
+    "Tasdiqlash uchun “%s” deb yozing"
+   ],
+   "Type a value": [
+    "Qiymat kiriting"
+   ],
+   "Type is required": [
+    "Turini tanlash shart"
+   ],
+   "UI Configuration": [
+    "Interfeys sozlamalari"
+   ],
+   "Unable to generate download payload": [
+    "Yuklab olish maʼlumotlarini tayyorlab boʻlmadi"
+   ],
+   "Unable to load dashboard": [
+    "Dashbordni yuklab boʻlmadi"
+   ],
+   "Undefined": [
+    "Aniqlanmagan"
+   ],
+   "Undo": [
+    "Ortga qaytarish"
+   ],
+   "Undo the action": [
+    "Amalni ortga qaytarish"
+   ],
+   "Undo?": [
+    "Ortga qaytarilsinmi?"
+   ],
+   "Unexpected error": [
+    "Kutilmagan xato"
+   ],
+   "Unexpected error: ": [
+    "Kutilmagan xato: "
+   ],
+   "Unhide": [
+    "Yashiringanini koʻrsatish"
+   ],
+   "Unknown": [
+    "Nomaʼlum"
+   ],
+   "Unknown Error": [
+    "Nomaʼlum xato"
+   ],
+   "Unknown error": [
+    "Nomaʼlum xato"
+   ],
+   "Unknown type": [
+    "Nomaʼlum tur"
+   ],
+   "Unknown value": [
+    "Nomaʼlum qiymat"
+   ],
+   "Unpin": [
+    "Mahkamlashni bekor qilish"
+   ],
+   "Untitled chart": [
+    "Nomsiz diagramma"
+   ],
+   "Untitled dashboard": [
+    "Nomsiz dashbord"
+   ],
+   "Update auto-refresh": [
+    "Avtomatik yangilashni oʻzgartirish"
+   ],
+   "Update chart": [
+    "Diagrammani yangilash"
+   ],
+   "Updating chart was stopped": [
+    "Diagrammani yangilash toʻxtatildi"
+   ],
+   "Upload": [
+    "Yuklash"
+   ],
+   "Upload Columnar file to database": [
+    "Columnar faylni maʼlumotlar bazasiga yuklash"
+   ],
+   "Upload CSV to database": [
+    "CSV faylni maʼlumotlar bazasiga yuklash"
+   ],
+   "Upload Excel to database": [
+    "Excel faylni maʼlumotlar bazasiga yuklash"
+   ],
+   "URL Filters": [
+    "URL filtrlari"
+   ],
+   "URL name": [
+    "URL nomi"
+   ],
+   "Usage": [
+    "Foydalanish"
+   ],
+   "Use instance default": [
+    "Oʻrnatmaning standart qiymatidan foydalanish"
+   ],
+   "Use only a single value.": [
+    "Faqat bitta qiymatdan foydalaning."
+   ],
+   "User": [
+    "Foydalanuvchi"
+   ],
+   "User info": [
+    "Foydalanuvchi maʼlumotlari"
+   ],
+   "User must select a value before applying the filter": [
+    "Filtrni qoʻllashdan oldin foydalanuvchi qiymat tanlashi shart"
+   ],
+   "User Name": [
+    "Foydalanuvchi nomi"
+   ],
+   "Username": [
+    "Foydalanuvchi nomi"
+   ],
+   "Username:": [
+    "Foydalanuvchi nomi:"
+   ],
+   "Users": [
+    "Foydalanuvchilar"
+   ],
+   "Validate your expression": [
+    "Ifodani tekshirish"
+   ],
+   "Validating...": [
+    "Tekshirilmoqda..."
+   ],
+   "Value": [
+    "Qiymat"
+   ],
+   "value ascending": [
+    "qiymat oʻsishi boʻyicha"
+   ],
+   "Value cannot exceed %s": [
+    "Qiymat %s dan oshmasligi kerak"
+   ],
+   "value descending": [
+    "qiymat kamayishi boʻyicha"
+   ],
+   "Value greater than": [
+    "Qiymat bundan katta"
+   ],
+   "Value is required": [
+    "Qiymatni kiritish shart"
+   ],
+   "Value less than": [
+    "Qiymat bundan kichik"
+   ],
+   "Value transform": [
+    "Qiymatni oʻzgartirish"
+   ],
+   "Values": [
+    "Qiymatlar"
+   ],
+   "Version": [
+    "Versiya"
+   ],
+   "Version history": [
+    "Versiyalar tarixi"
+   ],
+   "Vertical (Left)": [
+    "Vertikal (chapda)"
+   ],
+   "View": [
+    "Koʻrish"
+   ],
+   "View all charts": [
+    "Barcha diagrammalarni koʻrish"
+   ],
+   "View All »": [
+    "Hammasini koʻrish »"
+   ],
+   "View as table": [
+    "Jadval sifatida koʻrish"
+   ],
+   "View Dataset": [
+    "Maʼlumotlar toʻplamini koʻrish"
+   ],
+   "View in SQL Lab": [
+    "SQL Lab da koʻrish"
+   ],
+   "View query": [
+    "Soʻrovni koʻrish"
+   ],
+   "View version history": [
+    "Versiyalar tarixini koʻrish"
+   ],
+   "Viewed": [
+    "Koʻrilgan"
+   ],
+   "Viewed %s": [
+    "Koʻrilgan: %s"
+   ],
+   "Viewer": [
+    "Koʻruvchi"
+   ],
+   "Viewers": [
+    "Koʻruvchilar"
+   ],
+   "Virtual": [
+    "Virtual"
+   ],
+   "Visual formatting": [
+    "Vizual formatlash"
+   ],
+   "Viz type": [
+    "Vizuallashtirish turi"
+   ],
+   "viz type": [
+    "vizuallashtirish turi"
+   ],
+   "Waiting on %s": [
+    "%s kutilmoqda"
+   ],
+   "Waiting on database...": [
+    "Maʼlumotlar bazasi kutilmoqda..."
+   ],
+   "Warning": [
+    "Diqqat"
+   ],
+   "Warning!": [
+    "Diqqat!"
+   ],
+   "Waterfall Chart": [
+    "Sharsharali diagramma"
+   ],
+   "We are working on your query": [
+    "Soʻrovingiz bajarilmoqda"
+   ],
+   "WED": [
+    "CHOR"
+   ],
+   "Wednesday": [
+    "Chorshanba"
+   ],
+   "Week": [
+    "Hafta"
+   ],
+   "week": [
+    "hafta"
+   ],
+   "week ending Saturday": [
+    "shanba kuni tugaydigan hafta"
+   ],
+   "week starting Sunday": [
+    "yakshanbadan boshlanadigan hafta"
+   ],
+   "week to date": [
+    "hafta boshidan"
+   ],
+   "Weekly Report": [
+    "Haftalik hisobot"
+   ],
+   "Weekly Report for %s": [
+    "%s uchun haftalik hisobot"
+   ],
+   "Weeks %s": [
+    "Hafta %s"
+   ],
+   "Whether to align background charts with both positive and negative values at 0": [
+    "Fon diagrammalarida musbat va manfiy qiymatlarni 0 ga tekislash"
+   ],
+   "Whether to colorize numeric values by whether they are positive or negative": [
+    "Sonli qiymatlarni musbat yoki manfiyligiga qarab ranglash"
+   ],
+   "Whether to display a bar chart background in table columns": [
+    "Jadval ustunlari fonida ustunli diagramma koʻrsatish"
+   ],
+   "Whether to include a client-side search box": [
+    "Mijoz tomonida ishlaydigan qidiruv maydonini qoʻshish"
+   ],
+   "Width": [
+    "Kenglik"
+   ],
+   "Working": [
+    "Bajarilmoqda"
+   ],
+   "X Axis": [
+    "X oʻqi"
+   ],
+   "X-axis": [
+    "X oʻqi"
+   ],
+   "Y Axis": [
+    "Y oʻqi"
+   ],
+   "Y Axis Format": [
+    "Y oʻqi formati"
+   ],
+   "Year": [
+    "Yil"
+   ],
+   "year": [
+    "yil"
+   ],
+   "year to date": [
+    "yil boshidan"
+   ],
+   "Years %s": [
+    "Yil %s"
+   ],
+   "Yes": [
+    "Ha"
+   ],
+   "Yes, cancel": [
+    "Ha, bekor qilinsin"
+   ],
+   "Yes, overwrite changes": [
+    "Ha, oʻzgarishlar ustiga yozilsin"
+   ],
+   "You can also just click on the chart to apply cross-filter.": [
+    "Kross-filtr qoʻllash uchun diagrammaning oʻzini bosish ham kifoya."
+   ],
+   "You can create a new chart or use existing ones from the panel on the right": [
+    "Yangi diagramma yaratishingiz yoki oʻngdagi paneldan mavjudini tanlashingiz mumkin"
+   ],
+   "You can't apply cross-filter on this data point.": [
+    "Bu nuqtaga kross-filtr qoʻllab boʻlmaydi."
+   ],
+   "You do not have permission to edit this dashboard": [
+    "Sizda bu dashbordni tahrirlash huquqi yoʻq"
+   ],
+   "you do not have permission to edit this dashboard.": [
+    "sizda bu dashbordni tahrirlash huquqi yoʻq."
+   ],
+   "You do not have permission to modify this semantic view.": [
+    "Sizda bu semantik koʻrinishni oʻzgartirish huquqi yoʻq."
+   ],
+   "You do not have sufficient permissions to edit the chart": [
+    "Sizda diagrammani tahrirlash uchun yetarli huquq yoʻq"
+   ],
+   "You don't have access to this chart.": [
+    "Sizda bu diagrammaga kirish huquqi yoʻq."
+   ],
+   "You don't have permission to copy to clipboard": [
+    "Sizda buferga nusxalash huquqi yoʻq"
+   ],
+   "You don't have permission to export images": [
+    "Sizda rasmlarni eksport qilish huquqi yoʻq"
+   ],
+   "You don't have the rights to download as csv": [
+    "Sizda CSV yuklab olish huquqi yoʻq"
+   ],
+   "You have removed this filter.": [
+    "Siz bu filtrni olib tashladingiz."
+   ],
+   "You have unsaved changes.": [
+    "Saqlanmagan oʻzgarishlaringiz bor."
+   ],
+   "You must be a chart editor in order to archive. Please reach out to a chart editor to request modifications or edit access.": [
+    "Arxivlash uchun diagramma muharriri boʻlishingiz kerak. Oʻzgartirish kiritish yoki tahrirlash huquqini olish uchun diagramma muharririga murojaat qiling."
+   ],
+   "You must be a chart editor in order to delete. Please reach out to a chart editor to request modifications or edit access.": [
+    "Oʻchirish uchun diagramma muharriri boʻlishingiz kerak. Oʻzgartirish kiritish yoki tahrirlash huquqini olish uchun diagramma muharririga murojaat qiling."
+   ],
+   "You must be a chart editor in order to edit. Please reach out to a chart editor to request modifications or edit access.": [
+    "Tahrirlash uchun diagramma muharriri boʻlishingiz kerak. Oʻzgartirish kiritish yoki tahrirlash huquqini olish uchun diagramma muharririga murojaat qiling."
+   ],
+   "You must be a dashboard editor in order to delete. Please reach out to a dashboard editor to request modifications or edit access.": [
+    "Oʻchirish uchun dashbord muharriri boʻlishingiz kerak. Oʻzgartirish kiritish yoki tahrirlash huquqini olish uchun dashbord muharririga murojaat qiling."
+   ],
+   "You must be a dashboard editor in order to edit. Please reach out to a dashboard editor to request modifications or edit access.": [
+    "Tahrirlash uchun dashbord muharriri boʻlishingiz kerak. Oʻzgartirish kiritish yoki tahrirlash huquqini olish uchun dashbord muharririga murojaat qiling."
+   ],
+   "You must pick a name for the new dashboard": [
+    "Yangi dashbord uchun nom tanlang"
+   ],
+   "Your chart is ready to go!": [
+    "Diagrammangiz tayyor!"
+   ],
+   "Your dashboard is near the size limit.": [
+    "Dashbordingiz hajm chegarasiga yaqinlashdi."
+   ],
+   "Your export is being generated and will download automatically when ready. We'll also email you a download link.": [
+    "Eksport tayyorlanmoqda, tayyor boʻlgach avtomatik yuklab olinadi. Yuklab olish havolasini emailingizga ham yuboramiz."
+   ],
+   "Your export is being generated. Please, do not leave the page.": [
+    "Eksport tayyorlanmoqda. Iltimos, sahifadan chiqmang."
+   ],
+   "Your export is ready and downloading.": [
+    "Eksport tayyor, yuklab olinmoqda."
+   ],
+   "Your export is taking longer than expected. Try again later.": [
+    "Eksport kutilganidan uzoq davom etmoqda. Keyinroq qayta urinib koʻring."
+   ],
+   "Your user information": [
+    "Foydalanuvchi maʼlumotlaringiz"
+   ]
+  }
+ }
+}
